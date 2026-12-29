@@ -1,0 +1,66 @@
+{
+  "E01": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E01",
+    "bundle_sha256": "ce4d45d18772b94414ba1684677e58df6bcbf10e7a01b31fe75eb1c98829cfaf",
+    "candidate_sha256": "8d6a887136fe1fb05106e9a2dd93167778abef1417cbd6a77ce0e6ee5f7ecbeb",
+    "reviewer": "ChatGPT author-assisted demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Демонстрационное подтверждение автором прототипа: проверены цитаты и узкая интерпретация; не независимая или юридическая экспертиза.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "e49853c28bc076f90e47bf5824bf1f229b210308c0ce7f489d11b7fd76999811"
+  },
+  "E02": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E02",
+    "bundle_sha256": "ce4d45d18772b94414ba1684677e58df6bcbf10e7a01b31fe75eb1c98829cfaf",
+    "candidate_sha256": "a4472c9a06a8f983b81150480e1dfe0ef391c731dec5bc4b627f67411f06259e",
+    "reviewer": "ChatGPT author-assisted demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Демонстрационное подтверждение автором прототипа: проверены цитаты и узкая интерпретация; не независимая или юридическая экспертиза.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "2774333374b15f4d889d58930cda76ac1c421fa2a1d0457e8b0e2f06e6d8c5a4"
+  },
+  "E03": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E03",
+    "bundle_sha256": "ce4d45d18772b94414ba1684677e58df6bcbf10e7a01b31fe75eb1c98829cfaf",
+    "candidate_sha256": "e1fab3140524c8bff35271ba420e9b05278e9121cf0e57a97903397959d2a4fa",
+    "reviewer": "ChatGPT author-assisted demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Демонстрационное подтверждение автором прототипа: проверены цитаты и узкая интерпретация; не независимая или юридическая экспертиза.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "f1cf039a555184dada5cbbbf5eb5e417aebfcb037a4a266b7ebc286a0cd1fe70"
+  },
+  "E04": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E04",
+    "bundle_sha256": "ce4d45d18772b94414ba1684677e58df6bcbf10e7a01b31fe75eb1c98829cfaf",
+    "candidate_sha256": "4cbb03bfe726daf2fdecbda5ecef5f93658b90c3ad9b00dc90902e0ca57a24cb",
+    "reviewer": "ChatGPT author-assisted demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2025-01-08",
+      "2025-01-09"
+    ],
+    "reason": "Демонстрационное подтверждение автором прототипа: проверены цитаты и узкая интерпретация; не независимая или юридическая экспертиза.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "e97bc6824cc9fba1037b263fd7cc66817121ba0ebefcd57091cfc40234955ed8"
+  }
+}

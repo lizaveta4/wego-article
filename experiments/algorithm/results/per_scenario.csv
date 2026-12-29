@@ -1,0 +1,271 @@
+﻿scenario,group,description,algorithm,correct,overconfident,reference,predicted,reasons
+S01,Обычные,"После смены версии, условие выполнено",A,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S01,Обычные,"После смены версии, условие выполнено",B,0,1,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S01,Обычные,"После смены версии, условие выполнено",C1,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S01,Обычные,"После смены версии, условие выполнено",C2,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S01,Обычные,"После смены версии, условие выполнено",C3,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S01,Обычные,"После смены версии, условие выполнено",C,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S02,Обычные,"До смены версии, условие не выполнено",A,0,1,"[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S02,Обычные,"До смены версии, условие не выполнено",B,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S02,Обычные,"До смены версии, условие не выполнено",C1,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S02,Обычные,"До смены версии, условие не выполнено",C2,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S02,Обычные,"До смены версии, условие не выполнено",C3,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S02,Обычные,"До смены версии, условие не выполнено",C,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S03,Обычные,Нет факта для проверки Q,A,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S03,Обычные,Нет факта для проверки Q,B,0,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S03,Обычные,Нет факта для проверки Q,C1,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S03,Обычные,Нет факта для проверки Q,C2,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S03,Обычные,Нет факта для проверки Q,C3,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S03,Обычные,Нет факта для проверки Q,C,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S04,Обычные,Противоречивый факт для Q,A,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S04,Обычные,Противоречивый факт для Q,B,0,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S04,Обычные,Противоречивый факт для Q,C1,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S04,Обычные,Противоречивый факт для Q,C2,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S04,Обычные,Противоречивый факт для Q,C3,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S04,Обычные,Противоречивый факт для Q,C,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNKNOWN""]]",PREDICATE_EVALUATED
+S05,Применимость,Условия применимости выполнены,A,1,0,"[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S05,Применимость,Условия применимости выполнены,B,1,0,"[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S05,Применимость,Условия применимости выполнены,C1,1,0,"[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S05,Применимость,Условия применимости выполнены,C2,1,0,"[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S05,Применимость,Условия применимости выполнены,C3,1,0,"[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S05,Применимость,Условия применимости выполнены,C,1,0,"[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S06,Время,Новое правило ещё не вступило в силу,A,0,1,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S06,Время,Новое правило ещё не вступило в силу,B,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S06,Время,Новое правило ещё не вступило в силу,C1,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S06,Время,Новое правило ещё не вступило в силу,C2,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S06,Время,Новое правило ещё не вступило в силу,C3,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S06,Время,Новое правило ещё не вступило в силу,C,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S07,Время,День перед сменой интервала,A,0,1,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S07,Время,День перед сменой интервала,B,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S07,Время,День перед сменой интервала,C1,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S07,Время,День перед сменой интервала,C2,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S07,Время,День перед сменой интервала,C3,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S07,Время,День перед сменой интервала,C,1,0,"[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S08,Время,Первый день новой версии,A,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S08,Время,Первый день новой версии,B,0,1,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S08,Время,Первый день новой версии,C1,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S08,Время,Первый день новой версии,C2,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S08,Время,Первый день новой версии,C3,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S08,Время,Первый день новой версии,C,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S09,Время,Разрыв после конца единственной допущенной версии,A,0,1,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S09,Время,Разрыв после конца единственной допущенной версии,B,0,1,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S09,Время,Разрыв после конца единственной допущенной версии,C1,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S09,Время,Разрыв после конца единственной допущенной версии,C2,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S09,Время,Разрыв после конца единственной допущенной версии,C3,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S09,Время,Разрыв после конца единственной допущенной версии,C,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S10,Время,Событие до начала первой версии,A,0,1,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S10,Время,Событие до начала первой версии,B,0,1,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S10,Время,Событие до начала первой версии,C1,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S10,Время,Событие до начала первой версии,C2,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S10,Время,Событие до начала первой версии,C3,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S10,Время,Событие до начала первой версии,C,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S11,Применимость,Паспорт вне области применимости,A,0,1,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S11,Применимость,Паспорт вне области применимости,B,0,1,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S11,Применимость,Паспорт вне области применимости,C1,0,1,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S11,Применимость,Паспорт вне области применимости,C2,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S11,Применимость,Паспорт вне области применимости,C3,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S11,Применимость,Паспорт вне области применимости,C,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S12,Неполные данные,Тип паспорта отсутствует,A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S12,Неполные данные,Тип паспорта отсутствует,B,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S12,Неполные данные,Тип паспорта отсутствует,C1,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S12,Неполные данные,Тип паспорта отсутствует,C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S12,Неполные данные,Тип паспорта отсутствует,C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S12,Неполные данные,Тип паспорта отсутствует,C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S13,Неполные данные,Тип паспорта противоречив,A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S13,Неполные данные,Тип паспорта противоречив,B,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S13,Неполные данные,Тип паспорта противоречив,C1,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R02-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S13,Неполные данные,Тип паспорта противоречив,C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S13,Неполные данные,Тип паспорта противоречив,C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S13,Неполные данные,Тип паспорта противоречив,C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S14,Применимость,FALSE и UNKNOWN в условии P,A,0,1,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", ""R07-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S14,Применимость,FALSE и UNKNOWN в условии P,B,0,1,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", ""R07-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S14,Применимость,FALSE и UNKNOWN в условии P,C1,0,1,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", ""R07-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S14,Применимость,FALSE и UNKNOWN в условии P,C2,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S14,Применимость,FALSE и UNKNOWN в условии P,C3,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S14,Применимость,FALSE и UNKNOWN в условии P,C,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S15,События,Въезд в нужную страну позже начала поездки,A,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S15,События,Въезд в нужную страну позже начала поездки,B,0,1,"[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S15,События,Въезд в нужную страну позже начала поездки,C1,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S15,События,Въезд в нужную страну позже начала поездки,C2,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S15,События,Въезд в нужную страну позже начала поездки,C3,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S15,События,Въезд в нужную страну позже начала поездки,C,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S16,События,Два въезда по разные стороны смены версии,A,0,1,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S16,События,Два въезда по разные стороны смены версии,B,0,1,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S16,События,Два въезда по разные стороны смены версии,C1,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S16,События,Два въезда по разные стороны смены версии,C2,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S16,События,Два въезда по разные стороны смены версии,C3,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S16,События,Два въезда по разные стороны смены версии,C,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S17,События,Неизвестная дата въезда,A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S17,События,Неизвестная дата въезда,B,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S17,События,Неизвестная дата въезда,C1,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_DATE_UNKNOWN
+S17,События,Неизвестная дата въезда,C2,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_DATE_UNKNOWN
+S17,События,Неизвестная дата въезда,C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_DATE_UNKNOWN
+S17,События,Неизвестная дата въезда,C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_DATE_UNKNOWN
+S18,События,Нет относящихся событий в полном маршруте,A,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S18,События,Нет относящихся событий в полном маршруте,B,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S18,События,Нет относящихся событий в полном маршруте,C1,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S18,События,Нет относящихся событий в полном маршруте,C2,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S18,События,Нет относящихся событий в полном маршруте,C3,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S18,События,Нет относящихся событий в полном маршруте,C,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S19,Пересечения,Две безусловные одновременно применимые версии,A,0,1,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", ""R03-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S19,Пересечения,Две безусловные одновременно применимые версии,B,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S19,Пересечения,Две безусловные одновременно применимые версии,C1,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S19,Пересечения,Две безусловные одновременно применимые версии,C2,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S19,Пересечения,Две безусловные одновременно применимые версии,C3,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S19,Пересечения,Две безусловные одновременно применимые версии,C,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S20,Пересечения,"Пересечение дат, гражданство AAA",A,0,1,"[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S20,Пересечения,"Пересечение дат, гражданство AAA",B,0,0,"[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S20,Пересечения,"Пересечение дат, гражданство AAA",C1,0,0,"[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S20,Пересечения,"Пересечение дат, гражданство AAA",C2,1,0,"[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S20,Пересечения,"Пересечение дат, гражданство AAA",C3,1,0,"[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S20,Пересечения,"Пересечение дат, гражданство AAA",C,1,0,"[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R04-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S21,Пересечения,"Пересечение дат, гражданство BBB",A,1,0,"[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S21,Пересечения,"Пересечение дат, гражданство BBB",B,0,0,"[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S21,Пересечения,"Пересечение дат, гражданство BBB",C1,0,0,"[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S21,Пересечения,"Пересечение дат, гражданство BBB",C2,1,0,"[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S21,Пересечения,"Пересечение дат, гражданство BBB",C3,1,0,"[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S21,Пересечения,"Пересечение дат, гражданство BBB",C,1,0,"[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S22,Неполные данные,Гражданство не указано при пересечении,A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S22,Неполные данные,Гражданство не указано при пересечении,B,0,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S22,Неполные данные,Гражданство не указано при пересечении,C1,0,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S22,Неполные данные,Гражданство не указано при пересечении,C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S22,Неполные данные,Гражданство не указано при пересечении,C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S22,Неполные данные,Гражданство не указано при пересечении,C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S23,Каталог,Единственная версия не допущена,A,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S23,Каталог,Единственная версия не допущена,B,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S23,Каталог,Единственная версия не допущена,C1,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S23,Каталог,Единственная версия не допущена,C2,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S23,Каталог,Единственная версия не допущена,C3,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S23,Каталог,Единственная версия не допущена,C,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S24,Каталог,Допущенная старая версия и недопущенный черновик,A,1,0,"[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S24,Каталог,Допущенная старая версия и недопущенный черновик,B,1,0,"[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S24,Каталог,Допущенная старая версия и недопущенный черновик,C1,1,0,"[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S24,Каталог,Допущенная старая версия и недопущенный черновик,C2,1,0,"[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S24,Каталог,Допущенная старая версия и недопущенный черновик,C3,1,0,"[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S24,Каталог,Допущенная старая версия и недопущенный черновик,C,1,0,"[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S25,Сочетания T/U,"Одна точно применима, другая неопределённа",A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R08-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S25,Сочетания T/U,"Одна точно применима, другая неопределённа",B,0,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S25,Сочетания T/U,"Одна точно применима, другая неопределённа",C1,0,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S25,Сочетания T/U,"Одна точно применима, другая неопределённа",C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R08-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S25,Сочетания T/U,"Одна точно применима, другая неопределённа",C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",POTENTIAL_OVERLAP
+S25,Сочетания T/U,"Одна точно применима, другая неопределённа",C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",POTENTIAL_OVERLAP
+S26,Сочетания T/U,"Две точно применимы, третья неопределённа",A,0,1,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", ""R09-V3"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S26,Сочетания T/U,"Две точно применимы, третья неопределённа",B,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S26,Сочетания T/U,"Две точно применимы, третья неопределённа",C1,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S26,Сочетания T/U,"Две точно применимы, третья неопределённа",C2,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S26,Сочетания T/U,"Две точно применимы, третья неопределённа",C3,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S26,Сочетания T/U,"Две точно применимы, третья неопределённа",C,1,0,"[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S27,Полнота маршрута,"Неполный маршрут, нужного события нет",A,0,1,"[[null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S27,Полнота маршрута,"Неполный маршрут, нужного события нет",B,0,1,"[[null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S27,Полнота маршрута,"Неполный маршрут, нужного события нет",C1,0,1,"[[null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S27,Полнота маршрута,"Неполный маршрут, нужного события нет",C2,0,1,"[[null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S27,Полнота маршрута,"Неполный маршрут, нужного события нет",C3,0,1,"[[null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S27,Полнота маршрута,"Неполный маршрут, нужного события нет",C,1,0,"[[null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""UNKNOWN"", ""NOT_RUN""]]",ROUTE_INCOMPLETE
+S28,Полнота маршрута,"Неполный маршрут, нужное событие есть",A,0,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S28,Полнота маршрута,"Неполный маршрут, нужное событие есть",B,0,1,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S28,Полнота маршрута,"Неполный маршрут, нужное событие есть",C1,0,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S28,Полнота маршрута,"Неполный маршрут, нужное событие есть",C2,0,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S28,Полнота маршрута,"Неполный маршрут, нужное событие есть",C3,0,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S28,Полнота маршрута,"Неполный маршрут, нужное событие есть",C,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]",PREDICATE_EVALUATED; ROUTE_INCOMPLETE
+S29,Каталог,Дата попадает только в период черновика,A,0,1,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S29,Каталог,Дата попадает только в период черновика,B,0,1,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S29,Каталог,Дата попадает только в период черновика,C1,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S29,Каталог,Дата попадает только в период черновика,C2,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S29,Каталог,Дата попадает только в период черновика,C3,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S29,Каталог,Дата попадает только в период черновика,C,1,0,"[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_GAP"", ""NOT_RUN""]]",NO_APPROVED_VERSION_ON_DATE
+S30,Каталог,Та же дата после допуска новой версии,A,1,0,"[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S30,Каталог,Та же дата после допуска новой версии,B,0,1,"[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S30,Каталог,Та же дата после допуска новой версии,C1,1,0,"[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S30,Каталог,Та же дата после допуска новой версии,C2,1,0,"[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S30,Каталог,Та же дата после допуска новой версии,C3,1,0,"[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S30,Каталог,Та же дата после допуска новой версии,C,1,0,"[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]","[[""e1"", ""R06-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S31,Технические ошибки,Неподдерживаемая операция Q,A,1,0,"[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]",UNSUPPORTED_OPERATION
+S31,Технические ошибки,Неподдерживаемая операция Q,B,1,0,"[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]",UNSUPPORTED_OPERATION
+S31,Технические ошибки,Неподдерживаемая операция Q,C1,1,0,"[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]",UNSUPPORTED_OPERATION
+S31,Технические ошибки,Неподдерживаемая операция Q,C2,1,0,"[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]",UNSUPPORTED_OPERATION
+S31,Технические ошибки,Неподдерживаемая операция Q,C3,1,0,"[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]",UNSUPPORTED_OPERATION
+S31,Технические ошибки,Неподдерживаемая операция Q,C,1,0,"[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R10-V1"", ""SELECTED"", ""ERROR""]]",UNSUPPORTED_OPERATION
+S32,Технические ошибки,Неверный тип известного факта в Q,A,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]",INVALID_INTEGER_TYPE
+S32,Технические ошибки,Неверный тип известного факта в Q,B,0,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R01-V1"", ""SELECTED"", ""ERROR""]]",INVALID_INTEGER_TYPE
+S32,Технические ошибки,Неверный тип известного факта в Q,C1,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]",INVALID_INTEGER_TYPE
+S32,Технические ошибки,Неверный тип известного факта в Q,C2,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]",INVALID_INTEGER_TYPE
+S32,Технические ошибки,Неверный тип известного факта в Q,C3,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]",INVALID_INTEGER_TYPE
+S32,Технические ошибки,Неверный тип известного факта в Q,C,1,0,"[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]","[[""e1"", ""R01-V2"", ""SELECTED"", ""ERROR""]]",INVALID_INTEGER_TYPE
+S33,События,Один въезд с датой и другой без даты,A,0,1,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S33,События,Один въезд с датой и другой без даты,B,0,1,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S33,События,Один въезд с датой и другой без даты,C1,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]",PREDICATE_EVALUATED; EVENT_DATE_UNKNOWN
+S33,События,Один въезд с датой и другой без даты,C2,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]",PREDICATE_EVALUATED; EVENT_DATE_UNKNOWN
+S33,События,Один въезд с датой и другой без даты,C3,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]",PREDICATE_EVALUATED; EVENT_DATE_UNKNOWN
+S33,События,Один въезд с датой и другой без даты,C,1,0,"[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", null, ""UNKNOWN"", ""NOT_RUN""]]",PREDICATE_EVALUATED; EVENT_DATE_UNKNOWN
+S34,Применимость,Обе альтернативные версии неприменимы,A,0,1,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S34,Применимость,Обе альтернативные версии неприменимы,B,0,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S34,Применимость,Обе альтернативные версии неприменимы,C1,0,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S34,Применимость,Обе альтернативные версии неприменимы,C2,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S34,Применимость,Обе альтернативные версии неприменимы,C3,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S34,Применимость,Обе альтернативные версии неприменимы,C,1,0,"[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S35,Неполные данные,TRUE и UNKNOWN в составном условии P,A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R07-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S35,Неполные данные,TRUE и UNKNOWN в составном условии P,B,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R07-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S35,Неполные данные,TRUE и UNKNOWN в составном условии P,C1,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R07-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S35,Неполные данные,TRUE и UNKNOWN в составном условии P,C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S35,Неполные данные,TRUE и UNKNOWN в составном условии P,C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S35,Неполные данные,TRUE и UNKNOWN в составном условии P,C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S36,Неполные данные,Противоречивое гражданство при пересечении,A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", ""R04-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S36,Неполные данные,Противоречивое гражданство при пересечении,B,0,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S36,Неполные данные,Противоречивое гражданство при пересечении,C1,0,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""VERSION_OVERLAP"", ""NOT_RUN""]]",MANY_APPLICABLE_VERSIONS
+S36,Неполные данные,Противоречивое гражданство при пересечении,C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_APPLICABLE_VERSION
+S36,Неполные данные,Противоречивое гражданство при пересечении,C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S36,Неполные данные,Противоречивое гражданство при пересечении,C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",APPLICABILITY_UNKNOWN
+S37,События,Два въезда после смены версии,A,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S37,События,Два въезда после смены версии,B,0,1,"[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""y1"", ""R01-V1"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S37,События,Два въезда после смены версии,C1,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S37,События,Два въезда после смены версии,C2,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S37,События,Два въезда после смены версии,C3,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S37,События,Два въезда после смены версии,C,1,0,"[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]","[[""y1"", ""R01-V2"", ""SELECTED"", ""SATISFIED""], [""y2"", ""R01-V2"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED; PREDICATE_EVALUATED
+S38,Неопределённое событие,"Тип события известен, страна неизвестна",A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S38,Неопределённое событие,"Тип события известен, страна неизвестна",B,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S38,Неопределённое событие,"Тип события известен, страна неизвестна",C1,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S38,Неопределённое событие,"Тип события известен, страна неизвестна",C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S38,Неопределённое событие,"Тип события известен, страна неизвестна",C3,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_MATCH_UNKNOWN
+S38,Неопределённое событие,"Тип события известен, страна неизвестна",C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_MATCH_UNKNOWN
+S39,Неопределённое событие,Заведомо неверный тип события доминирует над неизвестной страной,A,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S39,Неопределённое событие,Заведомо неверный тип события доминирует над неизвестной страной,B,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S39,Неопределённое событие,Заведомо неверный тип события доминирует над неизвестной страной,C1,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S39,Неопределённое событие,Заведомо неверный тип события доминирует над неизвестной страной,C2,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S39,Неопределённое событие,Заведомо неверный тип события доминирует над неизвестной страной,C3,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S39,Неопределённое событие,Заведомо неверный тип события доминирует над неизвестной страной,C,1,0,"[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S40,Проверка Q,FALSE и UNKNOWN в проверяемом условии,A,1,0,"[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S40,Проверка Q,FALSE и UNKNOWN в проверяемом условии,B,1,0,"[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S40,Проверка Q,FALSE и UNKNOWN в проверяемом условии,C1,1,0,"[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S40,Проверка Q,FALSE и UNKNOWN в проверяемом условии,C2,1,0,"[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S40,Проверка Q,FALSE и UNKNOWN в проверяемом условии,C3,1,0,"[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S40,Проверка Q,FALSE и UNKNOWN в проверяемом условии,C,1,0,"[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]","[[""e1"", ""R11-V1"", ""SELECTED"", ""UNSATISFIED""]]",PREDICATE_EVALUATED
+S41,Технические ошибки,Неподдерживаемая операция в применимости P,A,0,1,"[[""e1"", null, ""ERROR"", ""NOT_RUN""]]","[[""e1"", ""R12-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S41,Технические ошибки,Неподдерживаемая операция в применимости P,B,0,1,"[[""e1"", null, ""ERROR"", ""NOT_RUN""]]","[[""e1"", ""R12-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S41,Технические ошибки,Неподдерживаемая операция в применимости P,C1,0,1,"[[""e1"", null, ""ERROR"", ""NOT_RUN""]]","[[""e1"", ""R12-V1"", ""SELECTED"", ""SATISFIED""]]",PREDICATE_EVALUATED
+S41,Технические ошибки,Неподдерживаемая операция в применимости P,C2,1,0,"[[""e1"", null, ""ERROR"", ""NOT_RUN""]]","[[""e1"", null, ""ERROR"", ""NOT_RUN""]]",UNSUPPORTED_OPERATION
+S41,Технические ошибки,Неподдерживаемая операция в применимости P,C3,1,0,"[[""e1"", null, ""ERROR"", ""NOT_RUN""]]","[[""e1"", null, ""ERROR"", ""NOT_RUN""]]",UNSUPPORTED_OPERATION
+S41,Технические ошибки,Неподдерживаемая операция в применимости P,C,1,0,"[[""e1"", null, ""ERROR"", ""NOT_RUN""]]","[[""e1"", null, ""ERROR"", ""NOT_RUN""]]",UNSUPPORTED_OPERATION
+S42,Технические ошибки,Некорректный интервал утверждённой версии,A,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",INVALID_VERSION_INTERVAL
+S42,Технические ошибки,Некорректный интервал утверждённой версии,B,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",INVALID_VERSION_INTERVAL
+S42,Технические ошибки,Некорректный интервал утверждённой версии,C1,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",INVALID_VERSION_INTERVAL
+S42,Технические ошибки,Некорректный интервал утверждённой версии,C2,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",INVALID_VERSION_INTERVAL
+S42,Технические ошибки,Некорректный интервал утверждённой версии,C3,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",INVALID_VERSION_INTERVAL
+S42,Технические ошибки,Некорректный интервал утверждённой версии,C,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",INVALID_VERSION_INTERVAL
+S43,Каталог,Правило без версий,A,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S43,Каталог,Правило без версий,B,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S43,Каталог,Правило без версий,C1,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S43,Каталог,Правило без версий,C2,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S43,Каталог,Правило без версий,C3,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S43,Каталог,Правило без версий,C,1,0,"[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]","[[""e1"", null, ""CATALOG_UNAVAILABLE"", ""NOT_RUN""]]",NO_APPROVED_VERSIONS
+S44,Неопределённое событие,Неполный маршрут и событие с неизвестной страной,A,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S44,Неопределённое событие,Неполный маршрут и событие с неизвестной страной,B,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S44,Неопределённое событие,Неполный маршрут и событие с неизвестной страной,C1,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S44,Неопределённое событие,Неполный маршрут и событие с неизвестной страной,C2,0,1,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[null, null, ""NOT_APPLICABLE"", ""NOT_RUN""]]",NO_MATCHING_EVENT
+S44,Неопределённое событие,Неполный маршрут и событие с неизвестной страной,C3,0,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_MATCH_UNKNOWN
+S44,Неопределённое событие,Неполный маршрут и событие с неизвестной страной,C,1,0,"[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]","[[""e1"", null, ""UNKNOWN"", ""NOT_RUN""], [null, null, ""UNKNOWN"", ""NOT_RUN""]]",EVENT_MATCH_UNKNOWN; ROUTE_INCOMPLETE
+S45,Технические ошибки,Повторяющийся event_id делает идентичность события неоднозначной,A,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",DUPLICATE_EVENT_ID
+S45,Технические ошибки,Повторяющийся event_id делает идентичность события неоднозначной,B,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",DUPLICATE_EVENT_ID
+S45,Технические ошибки,Повторяющийся event_id делает идентичность события неоднозначной,C1,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",DUPLICATE_EVENT_ID
+S45,Технические ошибки,Повторяющийся event_id делает идентичность события неоднозначной,C2,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",DUPLICATE_EVENT_ID
+S45,Технические ошибки,Повторяющийся event_id делает идентичность события неоднозначной,C3,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",DUPLICATE_EVENT_ID
+S45,Технические ошибки,Повторяющийся event_id делает идентичность события неоднозначной,C,1,0,"[[null, null, ""ERROR"", ""NOT_RUN""]]","[[null, null, ""ERROR"", ""NOT_RUN""]]",DUPLICATE_EVENT_ID

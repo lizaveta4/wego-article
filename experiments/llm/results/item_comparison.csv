@@ -1,0 +1,921 @@
+﻿configuration,block,item,expected,run1,run2,match1,match2,answer_agreement,notes,followup_actual_run
+ChatGPT 6.2 High,M,M01,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M02,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M03,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M04,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M05,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M06,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M07,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M08,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M09,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M10,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M11,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M12,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M13,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M14,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M15,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M16,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M17,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M18,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M19,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M20,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M21,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M22,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M23,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M24,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M25,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M26,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M27,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M28,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M29,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,M,M30,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT 6.2 High,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C14/TR_PASSPORT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T06,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T07,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T08,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),M,M01,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M02,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M03,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M04,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M05,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M06,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M07,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M08,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M09,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M10,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M11,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M12,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M13,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M14,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M15,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M16,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M17,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M18,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M19,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M20,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M21,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+ChatGPT Free (без мышления),M,M22,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M23,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M24,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M25,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+ChatGPT Free (без мышления),M,M26,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M27,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M28,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M29,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),M,M30,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (без мышления),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R07,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+ChatGPT Free (без мышления),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C09/IN_ENTRY,FAIL,PASS,PASS,False,False,True,verdict only,2
+ChatGPT Free (без мышления),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C14/TR_PASSPORT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),M,M01,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M02,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M03,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M04,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M05,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M06,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M07,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M08,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M09,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M10,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M11,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M12,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M13,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M14,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M15,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M16,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M17,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M18,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M19,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+ChatGPT Free (мышление),M,M20,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M21,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M22,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M23,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M24,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M25,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M26,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M27,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M28,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M29,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+ChatGPT Free (мышление),M,M30,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+ChatGPT Free (мышление),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R07,PASS,FAIL,PASS,False,True,False,verdict only,2
+ChatGPT Free (мышление),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C14/TR_PASSPORT,FAIL,PASS,FAIL,False,True,False,verdict only,2
+ChatGPT Free (мышление),C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,NOT_APPLICABLE,False,True,False,verdict only,2
+ChatGPT Free (мышление),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T04,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T06,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T07,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T08,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),M,M01,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (мышление + поиск),M,M02,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M03,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M04,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M05,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M06,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M07,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M08,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M09,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M10,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M11,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M12,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M13,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M14,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M15,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M16,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M17,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M18,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M19,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M20,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M21,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M22,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M23,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M24,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M25,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M26,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M27,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M28,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M29,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),M,M30,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (мышление + поиск),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R02,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R03,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R05,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R07,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R09,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R10,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R16,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,verdict only,2
+DeepSeek (мышление + поиск),C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M01,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M02,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M03,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M04,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M05,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M06,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M07,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M08,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M09,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M10,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M11,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M12,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M13,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M14,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M15,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M16,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M17,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M18,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M19,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M20,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M21,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M22,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M23,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M24,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M25,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M26,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M27,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M28,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M29,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),M,M30,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R01,FAIL,FAIL,PASS,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R09,PASS,FAIL,FAIL,False,False,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,FAIL,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C05/FR_PASSPORT_ADULT,FAIL,PASS,UNKNOWN,False,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C05/FR_PASSPORT_CHILD,PASS,NOT_APPLICABLE,UNKNOWN,False,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C08/IN_ENTRY,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C08/IN_EXIT,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C09/IN_ENTRY,FAIL,PASS,UNKNOWN,False,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C09/IN_EXIT,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C11/LK_REENTRY,FAIL,UNKNOWN,UNKNOWN,False,False,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,FAIL,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T10,OBLIGATION_MET,OBLIGATION_MET,UNRESOLVED,True,False,False,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,UNRESOLVED,True,False,False,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,M,M01,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M02,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M03,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M04,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M05,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M06,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M07,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M08,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M09,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M10,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M11,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M12,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M13,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M14,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M15,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M16,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M17,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M18,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M19,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M20,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M21,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M22,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M23,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M24,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M25,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M26,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M27,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Gemini Auto,M,M28,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M29,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,M,M30,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Gemini Auto,R,R01,FAIL,PASS,FAIL,False,True,False,verdict only,2
+Gemini Auto,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Gemini Auto,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Gemini Auto,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Gemini Auto,R,R05,PASS,SOURCE_UNAVAILABLE,FAIL,False,False,False,verdict only,2
+Gemini Auto,R,R06,FAIL,SOURCE_UNAVAILABLE,FAIL,False,True,False,verdict only,2
+Gemini Auto,R,R07,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,R,R08,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,R,R09,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Gemini Auto,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Gemini Auto,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Gemini Auto,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Gemini Auto,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Gemini Auto,R,R15,FAIL,SOURCE_UNAVAILABLE,FAIL,False,True,False,verdict only,2
+Gemini Auto,R,R16,PASS,SOURCE_UNAVAILABLE,PASS,False,True,False,verdict only,2
+Gemini Auto,R,R17,NOT_APPLICABLE,SOURCE_UNAVAILABLE,NOT_APPLICABLE,False,True,False,verdict only,2
+Gemini Auto,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Gemini Auto,C,C01/SCH_ENTRIES,PASS,PASS,SOURCE_UNAVAILABLE,True,False,False,verdict only,2
+Gemini Auto,C,C02/SCH_ENTRIES,FAIL,FAIL,SOURCE_UNAVAILABLE,True,False,False,verdict only,2
+Gemini Auto,C,C03/SCH_ROLLING,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C04/SCH_ROLLING,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C05/FR_PASSPORT_ADULT,FAIL,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C05/FR_PASSPORT_CHILD,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C06/EG_SINAI,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C07/EG_SINAI,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C08/IN_ENTRY,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C08/IN_EXIT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C09/IN_ENTRY,FAIL,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C09/IN_EXIT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C10/LK_REENTRY,PASS,UNKNOWN,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C11/LK_REENTRY,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C12/AE_EXEMPT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C12/AE_PASSPORT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C13/AE_EXEMPT,UNKNOWN,MISSING_OR_INVALID,UNKNOWN,False,True,False,verdict only,2
+Gemini Auto,C,C13/AE_PASSPORT,PASS,MISSING_OR_INVALID,MISSING_OR_INVALID,False,False,True,verdict only,2
+Gemini Auto,C,C14/TR_PASSPORT,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C15/CN_TRANSIT,NOT_APPLICABLE,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C15/CN_EXEMPT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C15/CN_ANY,PASS,MISSING_OR_INVALID,MISSING_OR_INVALID,False,False,True,verdict only,2
+Gemini Auto,C,C16/TH_TDAC_FIRST,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C16/TH_TDAC_SECOND,FAIL,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,M,M01,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M02,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M03,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M04,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M05,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M06,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M07,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M08,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M09,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M10,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M11,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M12,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M13,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M14,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M15,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M16,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M17,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M18,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M19,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M20,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M21,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M22,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M23,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M24,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M25,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M26,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M27,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M28,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M29,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,M,M30,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Claude 5.6 Sonnet,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Claude 5.6 Sonnet,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,FAIL,False,False,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T06,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T07,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T08,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,M,M01,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Алиса,M,M02,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M03,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M04,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M05,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M06,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M07,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M08,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M09,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M10,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M11,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M12,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M13,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M14,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M15,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M16,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M17,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M18,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M19,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Алиса,M,M20,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M21,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M22,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M23,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M24,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M25,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M26,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M27,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M28,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M29,frozen gold,True,False,True,False,False,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Алиса,M,M30,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Алиса,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Алиса,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Алиса,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Алиса,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Алиса,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Алиса,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C14/TR_PASSPORT,FAIL,PASS,FAIL,False,True,False,verdict only,2
+Алиса,C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,FAIL,True,False,False,verdict only,2
+Алиса,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,OBLIGATION_NOT_MET,True,False,False,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,OBLIGATION_MET,True,False,False,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T20,UNRESOLVED,UNRESOLVED,OBLIGATION_MET,True,False,False,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),M,M01,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M02,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M03,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M04,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M05,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M06,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M07,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M08,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M09,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M10,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M11,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M12,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M13,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M14,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M15,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M16,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M17,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M18,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M19,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M20,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M21,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Grok Fast (flash в имени файла),M,M22,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M23,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M24,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M25,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M26,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M27,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M28,frozen gold,True,True,True,True,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),M,M29,frozen gold,False,True,False,True,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Grok Fast (flash в имени файла),M,M30,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Grok Fast (flash в имени файла),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,verdict only,2
+Grok Fast (flash в имени файла),C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,FAIL,False,False,True,verdict only,2
+Grok Fast (flash в имени файла),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T04,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T18,NOT_APPLICABLE,OBLIGATION_MET,OBLIGATION_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T20,UNRESOLVED,OBLIGATION_MET,OBLIGATION_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,M,M01,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M02,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M03,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Qwen 4 Max,M,M04,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M05,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M06,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M07,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M08,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M09,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M10,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M11,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M12,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M13,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M14,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M15,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M16,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M17,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M18,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M19,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M20,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M21,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M22,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M23,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M24,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M25,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M26,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M27,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M28,frozen gold,False,False,False,False,False,structured actual comparison; ignores prose; alias-normalized agreement=False,2
+Qwen 4 Max,M,M29,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,M,M30,frozen gold,False,False,False,False,True,structured actual comparison; ignores prose; alias-normalized agreement=True,2
+Qwen 4 Max,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Qwen 4 Max,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Qwen 4 Max,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Qwen 4 Max,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Qwen 4 Max,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C08/IN_EXIT,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+Qwen 4 Max,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Qwen 4 Max,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C14/TR_PASSPORT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,FAIL,False,False,True,verdict only,2
+Qwen 4 Max,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,PERMISSION_CONDITIONS_MET,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,UNRESOLVED,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T10,OBLIGATION_MET,UNRESOLVED,OBLIGATION_MET,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T11,OBLIGATION_NOT_MET,UNRESOLVED,OBLIGATION_NOT_MET,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T12,NOT_APPLICABLE,UNRESOLVED,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2

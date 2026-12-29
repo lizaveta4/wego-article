@@ -1,0 +1,11 @@
+﻿configuration,M_same_structured_30,M_same_after_alias_30,R_same_verdicts_18,C_same_verdicts_24,E_same_diagnostic_outcomes_20,C_followup_actual_run,comparability_notes
+ChatGPT 6.2 High,30,30,18,24,19,2,
+ChatGPT Free (без мышления),0,28,17,24,19,2,
+ChatGPT Free (мышление),28,28,17,22,20,2,
+DeepSeek (мышление + поиск),0,29,18,24,20,2,"Duplicate historical submissions. Identical verdict vector, both retained; primary file selection pending."
+DeepSeek (без мышления и поиска; поздний режим уточнить),12,12,16,17,18,2,Run1 late mode ambiguity already documented; confirm same settings.
+Gemini Auto,15,15,12,8,20,2,C run2 self-reports disabled search; same settings unverified.
+Claude 5.6 Sonnet,30,30,18,24,20,3,C actual run 3 used as selected follow-up; original run 2 strict 0/24 and complete-object diagnostic 23/24 retained. Selection after observing results; not a uniform two-run sample.
+Алиса,0,27,18,22,17,2,
+Grok Fast (flash в имени файла),28,28,18,24,20,2,
+Qwen 4 Max,28,28,18,23,14,2,Run2 filename says Thinking; confirm same mode.

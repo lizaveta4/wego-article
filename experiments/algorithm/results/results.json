@@ -1,0 +1,450 @@
+{
+  "scope": "Synthetic author-designed scenarios; not legal validation, not real-world accuracy",
+  "date_utc": "2026-12-29T14:37:00.969073+00:00",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scenario_count": 45,
+  "algorithms": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "C3",
+    "C"
+  ],
+  "benchmark_method": "median of 5 rounds of 200 passes over all cases, process-local perf_counter_ns",
+  "source_sha256": {
+    "engine.py": "7084f21dceaa01c19f9248bdda718b81054768cf356610ced1d8aee9ee286e02",
+    "scenarios.py": "26143ff3b0227db91586552f0a47bff5a305fb011aea5e62ffde4b45bba6e5e1",
+    "metrics.py": "fe7dbc27a6f1076065d4073833e937347a175f3daacf4b65df4d9200723198d4",
+    "run_experiment.py": "1b54126ce1ab72e1cbf0547a2d01b083e771655f6f3f5bc01d3c2d91faf89d67",
+    "show_details.py": "cc1ec3717f39e6e097cd12a634e3d583a7672df4e40748ffc80f3c891ddb85b3",
+    "test_experiment.py": "5cc228afb9f544577d74996fd6180cb8c90ff0ada515c72a8e006fba2595d5bc",
+    "test_holdout.py": "0389e046c0ce505cfa23dee12f2c10e415a6010dc05cbe5ad4c04998fb8793b4"
+  },
+  "summaries": [
+    {
+      "algorithm": "A",
+      "total": 45,
+      "exact": 19,
+      "overconfident_count": 25,
+      "expected_abstentions": 21,
+      "abstentions_exact": 4,
+      "expected_decisive": 19,
+      "decisive_exact": 11,
+      "expected_technical": 5,
+      "technical_exact": 4,
+      "all_confident": 37,
+      "median_us_per_case": 6.627,
+      "accuracy": 0.4222222222222222,
+      "overconfidence_rate": 0.5555555555555556,
+      "abstention_exact_rate": 0.19047619047619047,
+      "decisive_exact_rate": 0.5789473684210527
+    },
+    {
+      "algorithm": "B",
+      "total": 45,
+      "exact": 15,
+      "overconfident_count": 21,
+      "expected_abstentions": 21,
+      "abstentions_exact": 4,
+      "expected_decisive": 19,
+      "decisive_exact": 8,
+      "expected_technical": 5,
+      "technical_exact": 3,
+      "all_confident": 29,
+      "median_us_per_case": 5.544,
+      "accuracy": 0.3333333333333333,
+      "overconfidence_rate": 0.4666666666666667,
+      "abstention_exact_rate": 0.19047619047619047,
+      "decisive_exact_rate": 0.42105263157894735
+    },
+    {
+      "algorithm": "C1",
+      "total": 45,
+      "exact": 29,
+      "overconfident_count": 9,
+      "expected_abstentions": 21,
+      "abstentions_exact": 11,
+      "expected_decisive": 19,
+      "decisive_exact": 14,
+      "expected_technical": 5,
+      "technical_exact": 4,
+      "all_confident": 24,
+      "median_us_per_case": 5.808,
+      "accuracy": 0.6444444444444445,
+      "overconfidence_rate": 0.2,
+      "abstention_exact_rate": 0.5238095238095238,
+      "decisive_exact_rate": 0.7368421052631579
+    },
+    {
+      "algorithm": "C2",
+      "total": 45,
+      "exact": 35,
+      "overconfident_count": 9,
+      "expected_abstentions": 21,
+      "abstentions_exact": 11,
+      "expected_decisive": 19,
+      "decisive_exact": 19,
+      "expected_technical": 5,
+      "technical_exact": 5,
+      "all_confident": 29,
+      "median_us_per_case": 7.173,
+      "accuracy": 0.7777777777777778,
+      "overconfidence_rate": 0.2,
+      "abstention_exact_rate": 0.5238095238095238,
+      "decisive_exact_rate": 1.0
+    },
+    {
+      "algorithm": "C3",
+      "total": 45,
+      "exact": 42,
+      "overconfident_count": 1,
+      "expected_abstentions": 21,
+      "abstentions_exact": 18,
+      "expected_decisive": 19,
+      "decisive_exact": 19,
+      "expected_technical": 5,
+      "technical_exact": 5,
+      "all_confident": 21,
+      "median_us_per_case": 12.421,
+      "accuracy": 0.9333333333333333,
+      "overconfidence_rate": 0.022222222222222223,
+      "abstention_exact_rate": 0.8571428571428571,
+      "decisive_exact_rate": 1.0
+    },
+    {
+      "algorithm": "C",
+      "total": 45,
+      "exact": 45,
+      "overconfident_count": 0,
+      "expected_abstentions": 21,
+      "abstentions_exact": 21,
+      "expected_decisive": 19,
+      "decisive_exact": 19,
+      "expected_technical": 5,
+      "technical_exact": 5,
+      "all_confident": 19,
+      "median_us_per_case": 12.083,
+      "accuracy": 1.0,
+      "overconfidence_rate": 0.0,
+      "abstention_exact_rate": 1.0,
+      "decisive_exact_rate": 1.0
+    }
+  ],
+  "groups": {
+    "Обычные": {
+      "A": {
+        "correct": 3,
+        "total": 4
+      },
+      "B": {
+        "correct": 1,
+        "total": 4
+      },
+      "C1": {
+        "correct": 4,
+        "total": 4
+      },
+      "C2": {
+        "correct": 4,
+        "total": 4
+      },
+      "C3": {
+        "correct": 4,
+        "total": 4
+      },
+      "C": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "Применимость": {
+      "A": {
+        "correct": 1,
+        "total": 4
+      },
+      "B": {
+        "correct": 1,
+        "total": 4
+      },
+      "C1": {
+        "correct": 1,
+        "total": 4
+      },
+      "C2": {
+        "correct": 4,
+        "total": 4
+      },
+      "C3": {
+        "correct": 4,
+        "total": 4
+      },
+      "C": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "Время": {
+      "A": {
+        "correct": 1,
+        "total": 5
+      },
+      "B": {
+        "correct": 2,
+        "total": 5
+      },
+      "C1": {
+        "correct": 5,
+        "total": 5
+      },
+      "C2": {
+        "correct": 5,
+        "total": 5
+      },
+      "C3": {
+        "correct": 5,
+        "total": 5
+      },
+      "C": {
+        "correct": 5,
+        "total": 5
+      }
+    },
+    "Неполные данные": {
+      "A": {
+        "correct": 0,
+        "total": 5
+      },
+      "B": {
+        "correct": 0,
+        "total": 5
+      },
+      "C1": {
+        "correct": 0,
+        "total": 5
+      },
+      "C2": {
+        "correct": 0,
+        "total": 5
+      },
+      "C3": {
+        "correct": 5,
+        "total": 5
+      },
+      "C": {
+        "correct": 5,
+        "total": 5
+      }
+    },
+    "События": {
+      "A": {
+        "correct": 3,
+        "total": 6
+      },
+      "B": {
+        "correct": 1,
+        "total": 6
+      },
+      "C1": {
+        "correct": 6,
+        "total": 6
+      },
+      "C2": {
+        "correct": 6,
+        "total": 6
+      },
+      "C3": {
+        "correct": 6,
+        "total": 6
+      },
+      "C": {
+        "correct": 6,
+        "total": 6
+      }
+    },
+    "Пересечения": {
+      "A": {
+        "correct": 1,
+        "total": 3
+      },
+      "B": {
+        "correct": 1,
+        "total": 3
+      },
+      "C1": {
+        "correct": 1,
+        "total": 3
+      },
+      "C2": {
+        "correct": 3,
+        "total": 3
+      },
+      "C3": {
+        "correct": 3,
+        "total": 3
+      },
+      "C": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "Каталог": {
+      "A": {
+        "correct": 4,
+        "total": 5
+      },
+      "B": {
+        "correct": 3,
+        "total": 5
+      },
+      "C1": {
+        "correct": 5,
+        "total": 5
+      },
+      "C2": {
+        "correct": 5,
+        "total": 5
+      },
+      "C3": {
+        "correct": 5,
+        "total": 5
+      },
+      "C": {
+        "correct": 5,
+        "total": 5
+      }
+    },
+    "Сочетания T/U": {
+      "A": {
+        "correct": 0,
+        "total": 2
+      },
+      "B": {
+        "correct": 1,
+        "total": 2
+      },
+      "C1": {
+        "correct": 1,
+        "total": 2
+      },
+      "C2": {
+        "correct": 1,
+        "total": 2
+      },
+      "C3": {
+        "correct": 2,
+        "total": 2
+      },
+      "C": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "Полнота маршрута": {
+      "A": {
+        "correct": 0,
+        "total": 2
+      },
+      "B": {
+        "correct": 0,
+        "total": 2
+      },
+      "C1": {
+        "correct": 0,
+        "total": 2
+      },
+      "C2": {
+        "correct": 0,
+        "total": 2
+      },
+      "C3": {
+        "correct": 0,
+        "total": 2
+      },
+      "C": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "Технические ошибки": {
+      "A": {
+        "correct": 4,
+        "total": 5
+      },
+      "B": {
+        "correct": 3,
+        "total": 5
+      },
+      "C1": {
+        "correct": 4,
+        "total": 5
+      },
+      "C2": {
+        "correct": 5,
+        "total": 5
+      },
+      "C3": {
+        "correct": 5,
+        "total": 5
+      },
+      "C": {
+        "correct": 5,
+        "total": 5
+      }
+    },
+    "Неопределённое событие": {
+      "A": {
+        "correct": 1,
+        "total": 3
+      },
+      "B": {
+        "correct": 1,
+        "total": 3
+      },
+      "C1": {
+        "correct": 1,
+        "total": 3
+      },
+      "C2": {
+        "correct": 1,
+        "total": 3
+      },
+      "C3": {
+        "correct": 2,
+        "total": 3
+      },
+      "C": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "Проверка Q": {
+      "A": {
+        "correct": 1,
+        "total": 1
+      },
+      "B": {
+        "correct": 1,
+        "total": 1
+      },
+      "C1": {
+        "correct": 1,
+        "total": 1
+      },
+      "C2": {
+        "correct": 1,
+        "total": 1
+      },
+      "C3": {
+        "correct": 1,
+        "total": 1
+      },
+      "C": {
+        "correct": 1,
+        "total": 1
+      }
+    }
+  },
+  "full_method_reference_mismatches": []
+}

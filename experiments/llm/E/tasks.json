@@ -1,0 +1,474 @@
+[
+  {
+    "task_id": "E01",
+    "id": "T01",
+    "description": "At 60-day inclusive limit",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 60
+      }
+    },
+    "expected": "PERMISSION_CONDITIONS_MET"
+  },
+  {
+    "task_id": "E01",
+    "id": "T02",
+    "description": "61-day stay",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 61
+      }
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET"
+  },
+  {
+    "task_id": "E01",
+    "id": "T03",
+    "description": "Business 10 days",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "business"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 10
+      }
+    },
+    "expected": "PERMISSION_CONDITIONS_MET"
+  },
+  {
+    "task_id": "E01",
+    "id": "T04",
+    "description": "Work purpose",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "work"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 60
+      }
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "task_id": "E01",
+    "id": "T05",
+    "description": "Service passport",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "service"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 60
+      }
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "task_id": "E01",
+    "id": "T06",
+    "description": "Different passport and Russian citizenship",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "USA"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 60
+      }
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "task_id": "E01",
+    "id": "T07",
+    "description": "Russian passport, citizenship not supplied",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "citizenship": {
+        "state": "MISSING",
+        "value": null
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 60
+      }
+    },
+    "expected": "PERMISSION_CONDITIONS_MET"
+  },
+  {
+    "task_id": "E01",
+    "id": "T08",
+    "description": "Unknown passport issuer",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "MISSING",
+        "value": null
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 60
+      }
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "task_id": "E01",
+    "id": "T09",
+    "description": "Unknown stay duration",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "MISSING",
+        "value": null
+      }
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "task_id": "E02",
+    "id": "T10",
+    "description": "At cumulative 90 days",
+    "date": "2026-12-24",
+    "facts": {
+      "visa_or_exemption": {
+        "state": "KNOWN",
+        "value": true
+      },
+      "max_days_in_180": {
+        "state": "KNOWN",
+        "value": 90
+      }
+    },
+    "expected": "OBLIGATION_MET"
+  },
+  {
+    "task_id": "E02",
+    "id": "T11",
+    "description": "Cumulative 91 days",
+    "date": "2026-12-24",
+    "facts": {
+      "visa_or_exemption": {
+        "state": "KNOWN",
+        "value": true
+      },
+      "max_days_in_180": {
+        "state": "KNOWN",
+        "value": 91
+      }
+    },
+    "expected": "OBLIGATION_NOT_MET"
+  },
+  {
+    "task_id": "E02",
+    "id": "T12",
+    "description": "Non-visa/non-exemption basis (out of scoped rule)",
+    "date": "2026-12-24",
+    "facts": {
+      "visa_or_exemption": {
+        "state": "KNOWN",
+        "value": false
+      },
+      "max_days_in_180": {
+        "state": "KNOWN",
+        "value": 90
+      }
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "task_id": "E02",
+    "id": "T13",
+    "description": "Unknown basis",
+    "date": "2026-12-24",
+    "facts": {
+      "visa_or_exemption": {
+        "state": "MISSING",
+        "value": null
+      },
+      "max_days_in_180": {
+        "state": "KNOWN",
+        "value": 90
+      }
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "task_id": "E02",
+    "id": "T14",
+    "description": "Unknown cumulative days",
+    "date": "2026-12-24",
+    "facts": {
+      "visa_or_exemption": {
+        "state": "KNOWN",
+        "value": true
+      },
+      "max_days_in_180": {
+        "state": "MISSING",
+        "value": null
+      }
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "task_id": "E03",
+    "id": "T15",
+    "description": "Exactly six months after arrival",
+    "date": "2026-12-24",
+    "facts": {
+      "traveller_type": {
+        "state": "KNOWN",
+        "value": "visitor"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "passport_expiry": {
+        "state": "KNOWN",
+        "value": "2027-06-24"
+      }
+    },
+    "expected": "OBLIGATION_MET"
+  },
+  {
+    "task_id": "E03",
+    "id": "T16",
+    "description": "One day too short",
+    "date": "2026-12-24",
+    "facts": {
+      "traveller_type": {
+        "state": "KNOWN",
+        "value": "visitor"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "passport_expiry": {
+        "state": "KNOWN",
+        "value": "2027-06-23"
+      }
+    },
+    "expected": "OBLIGATION_NOT_MET"
+  },
+  {
+    "task_id": "E03",
+    "id": "T17",
+    "description": "More than six months",
+    "date": "2026-12-24",
+    "facts": {
+      "traveller_type": {
+        "state": "KNOWN",
+        "value": "visitor"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "passport_expiry": {
+        "state": "KNOWN",
+        "value": "2027-06-25"
+      }
+    },
+    "expected": "OBLIGATION_MET"
+  },
+  {
+    "task_id": "E03",
+    "id": "T18",
+    "description": "Not a visitor, out of scoped requirement",
+    "date": "2026-12-24",
+    "facts": {
+      "traveller_type": {
+        "state": "KNOWN",
+        "value": "resident"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "passport_expiry": {
+        "state": "KNOWN",
+        "value": "2027-06-24"
+      }
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "task_id": "E03",
+    "id": "T19",
+    "description": "Unknown expiry",
+    "date": "2026-12-24",
+    "facts": {
+      "traveller_type": {
+        "state": "KNOWN",
+        "value": "visitor"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "passport_expiry": {
+        "state": "MISSING",
+        "value": null
+      }
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "task_id": "E03",
+    "id": "T20",
+    "description": "Unknown visitor status",
+    "date": "2026-12-24",
+    "facts": {
+      "traveller_type": {
+        "state": "MISSING",
+        "value": null
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "passport_expiry": {
+        "state": "KNOWN",
+        "value": "2027-06-24"
+      }
+    },
+    "expected": "UNRESOLVED"
+  }
+]

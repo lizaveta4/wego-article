@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "S01",
+    "group": "Обычные",
+    "description": "После смены версии, условие выполнено",
+    "expected": [
+      [
+        "e1",
+        "R01-V2",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S01",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "group": "Обычные",
+    "description": "До смены версии, условие не выполнено",
+    "expected": [
+      [
+        "e1",
+        "R01-V1",
+        "SELECTED",
+        "UNSATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S02",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-05-20"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 2
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "group": "Обычные",
+    "description": "Нет факта для проверки Q",
+    "expected": [
+      [
+        "e1",
+        "R01-V2",
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    ],
+    "snapshot": "SNAP-S03",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "MISSING",
+        "value": null
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "group": "Обычные",
+    "description": "Противоречивый факт для Q",
+    "expected": [
+      [
+        "e1",
+        "R01-V2",
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    ],
+    "snapshot": "SNAP-S04",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "INCONSISTENT",
+        "value": null
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "group": "Применимость",
+    "description": "Условия применимости выполнены",
+    "expected": [
+      [
+        "e1",
+        "R02-V1",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S05",
+    "snapshot_approved": [
+      "R02-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "group": "Время",
+    "description": "Новое правило ещё не вступило в силу",
+    "expected": [
+      [
+        "e1",
+        "R01-V1",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S06",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-05-20"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 4
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "group": "Время",
+    "description": "День перед сменой интервала",
+    "expected": [
+      [
+        "e1",
+        "R01-V1",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S07",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-05-31"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 4
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "group": "Время",
+    "description": "Первый день новой версии",
+    "expected": [
+      [
+        "e1",
+        "R01-V2",
+        "SELECTED",
+        "UNSATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S08",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-01"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 4
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "group": "Время",
+    "description": "Разрыв после конца единственной допущенной версии",
+    "expected": [
+      [
+        "e1",
+        null,
+        "VERSION_GAP",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S09",
+    "snapshot_approved": [
+      "R06-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "group": "Время",
+    "description": "Событие до начала первой версии",
+    "expected": [
+      [
+        "e1",
+        null,
+        "VERSION_GAP",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S10",
+    "snapshot_approved": [
+      "R02-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2026-12-20"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "group": "Применимость",
+    "description": "Паспорт вне области применимости",
+    "expected": [
+      [
+        "e1",
+        null,
+        "NOT_APPLICABLE",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S11",
+    "snapshot_approved": [
+      "R02-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "diplomatic"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "group": "Неполные данные",
+    "description": "Тип паспорта отсутствует",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S12",
+    "snapshot_approved": [
+      "R02-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "MISSING",
+        "value": null
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "group": "Неполные данные",
+    "description": "Тип паспорта противоречив",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S13",
+    "snapshot_approved": [
+      "R02-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "INCONSISTENT",
+        "value": null
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S14",
+    "group": "Применимость",
+    "description": "FALSE и UNKNOWN в условии P",
+    "expected": [
+      [
+        "e1",
+        null,
+        "NOT_APPLICABLE",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S14",
+    "snapshot_approved": [
+      "R07-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "diplomatic"
+      },
+      "citizenship": {
+        "state": "MISSING",
+        "value": null
+      }
+    }
+  },
+  {
+    "id": "S15",
+    "group": "События",
+    "description": "Въезд в нужную страну позже начала поездки",
+    "expected": [
+      [
+        "y1",
+        "R01-V2",
+        "SELECTED",
+        "UNSATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S15",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "x1",
+        "country": "X",
+        "kind": "ENTRY",
+        "date": "2027-05-28"
+      },
+      {
+        "id": "y1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 4
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S16",
+    "group": "События",
+    "description": "Два въезда по разные стороны смены версии",
+    "expected": [
+      [
+        "y1",
+        "R01-V1",
+        "SELECTED",
+        "SATISFIED"
+      ],
+      [
+        "y2",
+        "R01-V2",
+        "SELECTED",
+        "UNSATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S16",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "y1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-05-28"
+      },
+      {
+        "id": "y2",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 4
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S17",
+    "group": "События",
+    "description": "Неизвестная дата въезда",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S17",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": null
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S18",
+    "group": "События",
+    "description": "Нет относящихся событий в полном маршруте",
+    "expected": [
+      [
+        null,
+        null,
+        "NOT_APPLICABLE",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S18",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "X",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S19",
+    "group": "Пересечения",
+    "description": "Две безусловные одновременно применимые версии",
+    "expected": [
+      [
+        "e1",
+        null,
+        "VERSION_OVERLAP",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S19",
+    "snapshot_approved": [
+      "R03-V1",
+      "R03-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S20",
+    "group": "Пересечения",
+    "description": "Пересечение дат, гражданство AAA",
+    "expected": [
+      [
+        "e1",
+        "R04-V1",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S20",
+    "snapshot_approved": [
+      "R04-V1",
+      "R04-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 5
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S21",
+    "group": "Пересечения",
+    "description": "Пересечение дат, гражданство BBB",
+    "expected": [
+      [
+        "e1",
+        "R04-V2",
+        "SELECTED",
+        "UNSATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S21",
+    "snapshot_approved": [
+      "R04-V1",
+      "R04-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 4
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "BBB"
+      }
+    }
+  },
+  {
+    "id": "S22",
+    "group": "Неполные данные",
+    "description": "Гражданство не указано при пересечении",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S22",
+    "snapshot_approved": [
+      "R04-V1",
+      "R04-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "MISSING",
+        "value": null
+      }
+    }
+  },
+  {
+    "id": "S23",
+    "group": "Каталог",
+    "description": "Единственная версия не допущена",
+    "expected": [
+      [
+        "e1",
+        null,
+        "CATALOG_UNAVAILABLE",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S23",
+    "snapshot_approved": [],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S24",
+    "group": "Каталог",
+    "description": "Допущенная старая версия и недопущенный черновик",
+    "expected": [
+      [
+        "e1",
+        "R06-V1",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S24",
+    "snapshot_approved": [
+      "R06-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-05-28"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S25",
+    "group": "Сочетания T/U",
+    "description": "Одна точно применима, другая неопределённа",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S25",
+    "snapshot_approved": [
+      "R08-V1",
+      "R08-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "MISSING",
+        "value": null
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S26",
+    "group": "Сочетания T/U",
+    "description": "Две точно применимы, третья неопределённа",
+    "expected": [
+      [
+        "e1",
+        null,
+        "VERSION_OVERLAP",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S26",
+    "snapshot_approved": [
+      "R09-V1",
+      "R09-V2",
+      "R09-V3"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "MISSING",
+        "value": null
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S27",
+    "group": "Полнота маршрута",
+    "description": "Неполный маршрут, нужного события нет",
+    "expected": [
+      [
+        null,
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S27",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": false,
+    "events": [
+      {
+        "id": "e1",
+        "country": "X",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S28",
+    "group": "Полнота маршрута",
+    "description": "Неполный маршрут, нужное событие есть",
+    "expected": [
+      [
+        "e1",
+        "R01-V2",
+        "SELECTED",
+        "SATISFIED"
+      ],
+      [
+        null,
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S28",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": false,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S29",
+    "group": "Каталог",
+    "description": "Дата попадает только в период черновика",
+    "expected": [
+      [
+        "e1",
+        null,
+        "VERSION_GAP",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S29",
+    "snapshot_approved": [
+      "R06-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S30",
+    "group": "Каталог",
+    "description": "Та же дата после допуска новой версии",
+    "expected": [
+      [
+        "e1",
+        "R06-V2",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S30",
+    "snapshot_approved": [
+      "R06-V1",
+      "R06-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S31",
+    "group": "Технические ошибки",
+    "description": "Неподдерживаемая операция Q",
+    "expected": [
+      [
+        "e1",
+        "R10-V1",
+        "SELECTED",
+        "ERROR"
+      ]
+    ],
+    "snapshot": "SNAP-S31",
+    "snapshot_approved": [
+      "R10-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S32",
+    "group": "Технические ошибки",
+    "description": "Неверный тип известного факта в Q",
+    "expected": [
+      [
+        "e1",
+        "R01-V2",
+        "SELECTED",
+        "ERROR"
+      ]
+    ],
+    "snapshot": "SNAP-S32",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": "eight"
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S33",
+    "group": "События",
+    "description": "Один въезд с датой и другой без даты",
+    "expected": [
+      [
+        "y1",
+        "R01-V1",
+        "SELECTED",
+        "SATISFIED"
+      ],
+      [
+        "y2",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S33",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "y1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-05-20"
+      },
+      {
+        "id": "y2",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": null
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 4
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S34",
+    "group": "Применимость",
+    "description": "Обе альтернативные версии неприменимы",
+    "expected": [
+      [
+        "e1",
+        null,
+        "NOT_APPLICABLE",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S34",
+    "snapshot_approved": [
+      "R04-V1",
+      "R04-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "CCC"
+      }
+    }
+  },
+  {
+    "id": "S35",
+    "group": "Неполные данные",
+    "description": "TRUE и UNKNOWN в составном условии P",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S35",
+    "snapshot_approved": [
+      "R07-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "MISSING",
+        "value": null
+      }
+    }
+  },
+  {
+    "id": "S36",
+    "group": "Неполные данные",
+    "description": "Противоречивое гражданство при пересечении",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S36",
+    "snapshot_approved": [
+      "R04-V1",
+      "R04-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "INCONSISTENT",
+        "value": null
+      }
+    }
+  },
+  {
+    "id": "S37",
+    "group": "События",
+    "description": "Два въезда после смены версии",
+    "expected": [
+      [
+        "y1",
+        "R01-V2",
+        "SELECTED",
+        "SATISFIED"
+      ],
+      [
+        "y2",
+        "R01-V2",
+        "SELECTED",
+        "SATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S37",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "y1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-05"
+      },
+      {
+        "id": "y2",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-10"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S38",
+    "group": "Неопределённое событие",
+    "description": "Тип события известен, страна неизвестна",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S38",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": null,
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S39",
+    "group": "Неопределённое событие",
+    "description": "Заведомо неверный тип события доминирует над неизвестной страной",
+    "expected": [
+      [
+        null,
+        null,
+        "NOT_APPLICABLE",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S39",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": null,
+        "kind": "EXIT",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S40",
+    "group": "Проверка Q",
+    "description": "FALSE и UNKNOWN в проверяемом условии",
+    "expected": [
+      [
+        "e1",
+        "R11-V1",
+        "SELECTED",
+        "UNSATISFIED"
+      ]
+    ],
+    "snapshot": "SNAP-S40",
+    "snapshot_approved": [
+      "R11-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "MISSING",
+        "value": null
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "diplomatic"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S41",
+    "group": "Технические ошибки",
+    "description": "Неподдерживаемая операция в применимости P",
+    "expected": [
+      [
+        "e1",
+        null,
+        "ERROR",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S41",
+    "snapshot_approved": [
+      "R12-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S42",
+    "group": "Технические ошибки",
+    "description": "Некорректный интервал утверждённой версии",
+    "expected": [
+      [
+        null,
+        null,
+        "ERROR",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S42",
+    "snapshot_approved": [
+      "R13-V1"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S43",
+    "group": "Каталог",
+    "description": "Правило без версий",
+    "expected": [
+      [
+        "e1",
+        null,
+        "CATALOG_UNAVAILABLE",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S43",
+    "snapshot_approved": [],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "e1",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S44",
+    "group": "Неопределённое событие",
+    "description": "Неполный маршрут и событие с неизвестной страной",
+    "expected": [
+      [
+        "e1",
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ],
+      [
+        null,
+        null,
+        "UNKNOWN",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S44",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": false,
+    "events": [
+      {
+        "id": "e1",
+        "country": null,
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  },
+  {
+    "id": "S45",
+    "group": "Технические ошибки",
+    "description": "Повторяющийся event_id делает идентичность события неоднозначной",
+    "expected": [
+      [
+        null,
+        null,
+        "ERROR",
+        "NOT_RUN"
+      ]
+    ],
+    "snapshot": "SNAP-S45",
+    "snapshot_approved": [
+      "R01-V1",
+      "R01-V2"
+    ],
+    "route_complete": true,
+    "events": [
+      {
+        "id": "dup",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-05-20"
+      },
+      {
+        "id": "dup",
+        "country": "Y",
+        "kind": "ENTRY",
+        "date": "2027-06-03"
+      }
+    ],
+    "facts": {
+      "score": {
+        "state": "KNOWN",
+        "value": 8
+      },
+      "passport": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "citizenship": {
+        "state": "KNOWN",
+        "value": "AAA"
+      }
+    }
+  }
+]

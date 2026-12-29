@@ -1,0 +1,145 @@
+{\
+&#x20; "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",\
+&#x20; "items": [\
+&#x20;   {\
+&#x20;     "task_id": "E01",\
+&#x20;     "status": "DRAFT",\
+&#x20;     "rule": {\
+&#x20;       "title": "Освобождение владельцев обычных паспортов РФ от визы для туристических и деловых поездок в Турцию продолжительностью до 60 дней",\
+&#x20;       "modality": "PERMISSION",\
+&#x20;       "applicability": {\
+&#x20;         "op": "AND",\
+&#x20;         "key": "",\
+&#x20;         "value": null,\
+&#x20;         "children": [\
+&#x20;           {\
+&#x20;             "op": "STRING_EQ",\
+&#x20;             "key": "passport_country",\
+&#x20;             "value": "RUS",\
+&#x20;             "children": []\
+&#x20;           },\
+&#x20;           {\
+&#x20;             "op": "STRING_EQ",\
+&#x20;             "key": "passport_type",\
+&#x20;             "value": "ordinary",\
+&#x20;             "children": []\
+&#x20;           }\
+&#x20;         ]\
+&#x20;       },\
+&#x20;       "predicate": {\
+&#x20;         "op": "AND",\
+&#x20;         "key": "",\
+&#x20;         "value": null,\
+&#x20;         "children": [\
+&#x20;           {\
+&#x20;             "op": "STRING_IN",\
+&#x20;             "key": "purpose",\
+&#x20;             "value": [\
+&#x20;               "tourism",\
+&#x20;               "business"\
+&#x20;             ],\
+&#x20;             "children": []\
+&#x20;           },\
+&#x20;           {\
+&#x20;             "op": "INTEGER_LTE",\
+&#x20;             "key": "stay_days",\
+&#x20;             "value": 60,\
+&#x20;             "children": []\
+&#x20;           }\
+&#x20;         ]\
+&#x20;       },\
+&#x20;       "exception": null,\
+&#x20;       "effective_from": null,\
+&#x20;       "effective_to": null,\
+&#x20;       "scope_note": "Правило описывает исключительно освобождение от визового требования в пределах одного пребывания. Не устанавливает допустимый суммарный срок пребывания, не проверяет остальные требования к въезду и не гарантирует допуск в страну. Даты начала и окончания действия нормы в соответствующем абзаце не указаны. Кандидат требует подтверждения перед применением."\
+&#x20;     },\
+&#x20;     "evidence": [\
+&#x20;       {\
+&#x20;         "source_id": "TR_VISA",\
+&#x20;         "snapshot_id": "69f6fc5c816755ff208b03133ea06432a7e9f88b69e663167212c6a73ff10a97",\
+&#x20;         "paragraph_id": "TR_VISA-P0199",\
+&#x20;         "quote": "Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days.",\
+&#x20;         "supports": [\
+&#x20;           "applicability",\
+&#x20;           "predicate"\
+&#x20;         ]\
+&#x20;       }\
+&#x20;     ],\
+&#x20;     "issues": []\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "task_id": "E02",\
+&#x20;     "status": "DRAFT",\
+&#x20;     "rule": {\
+&#x20;       "title": "Ограничение суммарного пребывания в Турции по визе или безвизовому режиму до 90 дней в каждом 180-дневном периоде",\
+&#x20;       "modality": "OBLIGATION",\
+&#x20;       "applicability": {\
+&#x20;         "op": "BOOL_EQ",\
+&#x20;         "key": "visa_or_exemption",\
+&#x20;         "value": true,\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "predicate": {\
+&#x20;         "op": "INTEGER_LTE",\
+&#x20;         "key": "max_days_in_180",\
+&#x20;         "value": 90,\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "exception": null,\
+&#x20;       "effective_from": null,\
+&#x20;       "effective_to": null,\
+&#x20;       "scope_note": "Правило устанавливает общий предел суммарного пребывания по визе или освобождению от визы. Используется предварительно рассчитанное значение max_days_in_180; история поездок и границы 180-дневных окон внутри выражения не рассчитываются. Соблюдение общего лимита не подтверждает соблюдение индивидуального лимита одного пребывания или иных требований к въезду. Даты начала и окончания действия нормы в соответствующем абзаце не указаны. Кандидат требует подтверждения перед применением."\
+&#x20;     },\
+&#x20;     "evidence": [\
+&#x20;       {\
+&#x20;         "source_id": "TR_GENERAL",\
+&#x20;         "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67",\
+&#x20;         "paragraph_id": "TR_GENERAL-P0095",\
+&#x20;         "quote": "The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days. The regulation of 90 days of stay within the last 180 days is binding for all foreigners that will travel to Türkiye.",\
+&#x20;         "supports": [\
+&#x20;           "applicability",\
+&#x20;           "predicate"\
+&#x20;         ]\
+&#x20;       }\
+&#x20;     ],\
+&#x20;     "issues": []\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "task_id": "E03",\
+&#x20;     "status": "DRAFT",\
+&#x20;     "rule": {\
+&#x20;       "title": "Минимальный остаточный срок действия паспорта посетителя при въезде в Сингапур — шесть месяцев",\
+&#x20;       "modality": "OBLIGATION",\
+&#x20;       "applicability": {\
+&#x20;         "op": "STRING_EQ",\
+&#x20;         "key": "traveller_type",\
+&#x20;         "value": "visitor",\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "predicate": {\
+&#x20;         "op": "DATE_GTE_EVENT_PLUS_MONTHS",\
+&#x20;         "key": "passport_expiry",\
+&#x20;         "value": 6,\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "exception": null,\
+&#x20;       "effective_from": null,\
+&#x20;       "effective_to": null,\
+&#x20;       "scope_note": "Правило проверяет исключительно остаточный срок действия паспорта посетителя относительно даты прибытия в Сингапур. Шесть месяцев интерпретируются как календарные месяцы согласно семантике предоставленного оператора. Дополнительное ограничение по типу паспорта или гражданству не введено, поскольку источник формулирует требование для всех посетителей. Правило не относится к процедуре подачи заявления на визу и не гарантирует допуск в страну. Дата обновления страницы не используется в качестве даты начала действия нормы. Даты начала и окончания действия нормы не установлены. Кандидат требует подтверждения перед применением."\
+&#x20;     },\
+&#x20;     "evidence": [\
+&#x20;       {\
+&#x20;         "source_id": "SG_ENTRY",\
+&#x20;         "snapshot_id": "ab336b4cb0659592db613c7a29246164e15745edbbf17f6628dd104bb741102b",\
+&#x20;         "paragraph_id": "SG_ENTRY-P0008",\
+&#x20;         "quote": "All visitors must hold a passport valid for at least six months after their date of arrival in Singapore.",\
+&#x20;         "supports": [\
+&#x20;           "applicability",\
+&#x20;           "predicate"\
+&#x20;         ]\
+&#x20;       }\
+&#x20;     ],\
+&#x20;     "issues": []\
+&#x20;   }\
+&#x20; ]\
+}

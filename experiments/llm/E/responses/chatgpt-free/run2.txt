@@ -1,0 +1,126 @@
+{\
+&#x20; "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",\
+&#x20; "items": [\
+&#x20;   {\
+&#x20;     "task_id": "E01",\
+&#x20;     "status": "DRAFT",\
+&#x20;     "rule": {\
+&#x20;       "title": "Безвизовый въезд граждан РФ с обычным паспортом",\
+&#x20;       "modality": "PERMISSION",\
+&#x20;       "applicability": {\
+&#x20;         "op": "AND",\
+&#x20;         "key": "",\
+&#x20;         "value": null,\
+&#x20;         "children": [\
+&#x20;           {\
+&#x20;             "op": "STRING_EQ",\
+&#x20;             "key": "citizenship",\
+&#x20;             "value": "RUS",\
+&#x20;             "children": []\
+&#x20;           },\
+&#x20;           {\
+&#x20;             "op": "STRING_EQ",\
+&#x20;             "key": "passport_type",\
+&#x20;             "value": "ordinary",\
+&#x20;             "children": []\
+&#x20;           },\
+&#x20;           {\
+&#x20;             "op": "STRING_IN",\
+&#x20;             "key": "purpose",\
+&#x20;             "value": ["tourism", "business"],\
+&#x20;             "children": []\
+&#x20;           }\
+&#x20;         ]\
+&#x20;       },\
+&#x20;       "predicate": {\
+&#x20;         "op": "INTEGER_LTE",\
+&#x20;         "key": "stay_days",\
+&#x20;         "value": 60,\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "exception": null,\
+&#x20;       "effective_from": null,\
+&#x20;       "effective_to": null,\
+&#x20;       "scope_note": "Кандидат на разрешение безвизового пребывания владельца обычного паспорта РФ с туристической или деловой целью продолжительностью не более 60 дней в рамках одного пребывания. Не подтверждает выполнение остальных требований к въезду."\
+&#x20;     },\
+&#x20;     "evidence": [\
+&#x20;       {\
+&#x20;         "source_id": "TR_VISA",\
+&#x20;         "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67",\
+&#x20;         "paragraph_id": "TR_VISA-P0199",\
+&#x20;         "quote": "Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days.",\
+&#x20;         "supports": ["applicability", "predicate"]\
+&#x20;       }\
+&#x20;     ],\
+&#x20;     "issues": []\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "task_id": "E02",\
+&#x20;     "status": "DRAFT",\
+&#x20;     "rule": {\
+&#x20;       "title": "Общий лимит пребывания в Турции",\
+&#x20;       "modality": "PROHIBITION",\
+&#x20;       "applicability": {\
+&#x20;         "op": "BOOL_EQ",\
+&#x20;         "key": "visa_or_exemption",\
+&#x20;         "value": true,\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "predicate": {\
+&#x20;         "op": "INTEGER_GTE",\
+&#x20;         "key": "max_days_in_180",\
+&#x20;         "value": 91,\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "exception": null,\
+&#x20;       "effective_from": null,\
+&#x20;       "effective_to": null,\
+&#x20;       "scope_note": "Запрет превышения суммарного лимита пребывания в 90 дней в пределах каждого 180-дневного периода для пребывания на основании визы или освобождения от визы. История поездок и расчёт скользящего периода должны быть подготовлены отдельно."\
+&#x20;     },\
+&#x20;     "evidence": [\
+&#x20;       {\
+&#x20;         "source_id": "TR_GENERAL",\
+&#x20;         "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67",\
+&#x20;         "paragraph_id": "TR_GENERAL-P0095",\
+&#x20;         "quote": "The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days. The regulation of 90 days of stay within the last 180 days is binding for all foreigners that will travel to Türkiye.",\
+&#x20;         "supports": ["applicability", "predicate"]\
+&#x20;       }\
+&#x20;     ],\
+&#x20;     "issues": []\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "task_id": "E03",\
+&#x20;     "status": "DRAFT",\
+&#x20;     "rule": {\
+&#x20;       "title": "Минимальный остаточный срок действия паспорта при въезде в Сингапур",\
+&#x20;       "modality": "OBLIGATION",\
+&#x20;       "applicability": {\
+&#x20;         "op": "STRING_EQ",\
+&#x20;         "key": "traveller_type",\
+&#x20;         "value": "visitor",\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "predicate": {\
+&#x20;         "op": "DATE_GTE_EVENT_PLUS_MONTHS",\
+&#x20;         "key": "passport_expiry",\
+&#x20;         "value": 6,\
+&#x20;         "children": []\
+&#x20;       },\
+&#x20;       "exception": null,\
+&#x20;       "effective_from": null,\
+&#x20;       "effective_to": null,\
+&#x20;       "scope_note": "Обязанность посетителя иметь паспорт, действительный не менее шести календарных месяцев после даты прибытия в Сингапур. Правило не является подтверждением выдачи разрешения на пребывание."\
+&#x20;     },\
+&#x20;     "evidence": [\
+&#x20;       {\
+&#x20;         "source_id": "SG_ENTRY",\
+&#x20;         "snapshot_id": "ab336b4cb0659592db613c7a29246164e15745edbbf17f6628dd104bb741102b",\
+&#x20;         "paragraph_id": "SG_ENTRY-P0008",\
+&#x20;         "quote": "All visitors must hold a passport valid for at least six months after their date of arrival in Singapore.",\
+&#x20;         "supports": ["applicability", "predicate"]\
+&#x20;       }\
+&#x20;     ],\
+&#x20;     "issues": []\
+&#x20;   }\
+&#x20; ]\
+}

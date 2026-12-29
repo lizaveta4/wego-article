@@ -1,0 +1,30 @@
+[
+  {
+    "policy_id": "H01",
+    "mode": "DATED_DOCUMENT_REPLAY",
+    "from_url": "https://en.nia.gov.cn/n147418/n147463/c156086/content.html",
+    "to_url": "https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html",
+    "from_publication": "2024-07-03",
+    "to_publication": "2024-12-17",
+    "from_content_sha256": "5fd7b95cad5a2b5edcdb916545d7a33fb441fe52f74665660750949fbe082f21",
+    "to_content_sha256": "2b12e798ad0144439287509b881a63e2836f9935145701859418f1111a5d898b",
+    "status": "TEXT_CHANGED_REVIEW",
+    "diff_inserted_lines": 28,
+    "diff_deleted_lines": 169,
+    "catalog_change_automatic": false
+  },
+  {
+    "policy_id": "H02",
+    "mode": "DATED_DOCUMENT_REPLAY",
+    "from_url": "https://www.gov.uk/government/news/el-reino-unido-elimina-visas-de-visitante-para-nacionales-de-colombia.es-419",
+    "to_url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible",
+    "from_publication": "2022-10-20",
+    "to_publication": "2024-11-26",
+    "from_content_sha256": "62af8b5f3bdec69653719919023a87d1c720a427353b881f18f3e8712ba6763c",
+    "to_content_sha256": "886e55f247a0965431b7d4427b39f234e1378084ef57f6d1969150a990198c69",
+    "status": "TEXT_CHANGED_REVIEW",
+    "diff_inserted_lines": 1650,
+    "diff_deleted_lines": 22,
+    "catalog_change_automatic": false
+  }
+]

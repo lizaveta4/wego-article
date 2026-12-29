@@ -1,0 +1,48 @@
+{
+  "review_required": false,
+  "changes": [
+    {
+      "source_id": "CN_AFTER",
+      "status": "UNCHANGED_TEXT",
+      "before": "893359d1a73387cf284b20f82d3848b863f075cf2d6bd8804ac2cac25b512b64",
+      "after": "893359d1a73387cf284b20f82d3848b863f075cf2d6bd8804ac2cac25b512b64",
+      "diff": []
+    },
+    {
+      "source_id": "CN_BEFORE",
+      "status": "UNCHANGED_TEXT",
+      "before": "707f292d3828441c5c25d5da345d0417f62e584ba7affafbc9040239b0777808",
+      "after": "707f292d3828441c5c25d5da345d0417f62e584ba7affafbc9040239b0777808",
+      "diff": []
+    },
+    {
+      "source_id": "CN_CONFIRM",
+      "status": "UNCHANGED_TEXT",
+      "before": "8b3630f143696a2d805ba675999fab56d0d8ed4ce9c0d26e01d13ad36c56cd07",
+      "after": "8b3630f143696a2d805ba675999fab56d0d8ed4ce9c0d26e01d13ad36c56cd07",
+      "diff": []
+    },
+    {
+      "source_id": "UK_AFTER",
+      "status": "UNCHANGED_TEXT",
+      "before": "b8a086cd205442f69ed8d5871b4520bdfae0f189f2c218f4f771a991ab0e8059",
+      "after": "b8a086cd205442f69ed8d5871b4520bdfae0f189f2c218f4f771a991ab0e8059",
+      "diff": []
+    },
+    {
+      "source_id": "UK_BEFORE",
+      "status": "UNCHANGED_TEXT",
+      "before": "29b6b502e405b02659977a7918e931d1c35931471b190890d7e0038464363a3a",
+      "after": "29b6b502e405b02659977a7918e931d1c35931471b190890d7e0038464363a3a",
+      "diff": []
+    },
+    {
+      "source_id": "UK_CONFIRM",
+      "status": "UNCHANGED_TEXT",
+      "before": "b1259abf676ba5f718a566e3e7938387e5916a1b000bc85d5230521a780c610a",
+      "after": "b1259abf676ba5f718a566e3e7938387e5916a1b000bc85d5230521a780c610a",
+      "diff": []
+    }
+  ],
+  "note": "Textual change only; semantic effect and official status require review. No catalog changes."
+}

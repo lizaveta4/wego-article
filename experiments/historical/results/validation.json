@@ -1,0 +1,33 @@
+{
+  "contract_version": "history-0.1",
+  "contract_sha256": "14a2aa10c3a27a45c57da93d5b6a53403cb4361bd367f1106fcf0d301081df96",
+  "bundle_sha256": "9b94d37c91773eefa0ddff6ac69bdd7b9a119cb3172113bcb69e792fdcaec3a4",
+  "response_sha256": "acf848a2a0b74be826477be9fd9685c38b731a7ae4d973f3f4e2741d32a85a7e",
+  "items": [
+    {
+      "task_id": "H01_BEFORE",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "cf58a9e6b7f39f43616454719fbcd9c51564e003f8843a0fd10be4c5a81c4c5a"
+    },
+    {
+      "task_id": "H01_AFTER",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "b8502a9ece4972c6b6b1dd64a2235a58a91110ebb697725504a370ede5ada0e2"
+    },
+    {
+      "task_id": "H02_BEFORE",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "b2779c0598c52252c0ae04a94d8394d3cf3649e1376ec7b0fbf3c741a80f4611"
+    },
+    {
+      "task_id": "H02_AFTER",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "b8680c4b118fd6ca23684edf180ebe11e31d6667d0ce78d1d68a8498806fffea"
+    }
+  ],
+  "semantic_review_required": true
+}

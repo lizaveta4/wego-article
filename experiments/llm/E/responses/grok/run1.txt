@@ -1,0 +1,126 @@
+{
+  "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+  "items": [
+    {
+      "task_id": "E01",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Visa exemption for ordinary Russian passport holders for touristic or business single stay up to 60 days",
+        "modality": "PERMISSION",
+        "applicability": {
+          "op": "AND",
+          "key": "",
+          "value": null,
+          "children": [
+            {
+              "op": "STRING_EQ",
+              "key": "citizenship",
+              "value": "RUS",
+              "children": []
+            },
+            {
+              "op": "STRING_EQ",
+              "key": "passport_type",
+              "value": "ordinary",
+              "children": []
+            },
+            {
+              "op": "STRING_IN",
+              "key": "purpose",
+              "value": ["tourism", "business"],
+              "children": []
+            }
+          ]
+        },
+        "predicate": {
+          "op": "INTEGER_LTE",
+          "key": "stay_days",
+          "value": 60,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Narrow exemption from visa for a single stay of ordinary Russian passport holders travelling for tourism or business, limited to 60 days; does not address cumulative limits, other purposes, or other entry conditions."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_VISA",
+          "snapshot_id": "69f6fc5c816755ff208b03133ea06432a7e9f88b69e663167212c6a73ff10a97",
+          "paragraph_id": "TR_VISA-P0199",
+          "quote": "Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E02",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Maximum stay under visa or visa exemption of 90 days within each 180 days",
+        "modality": "OBLIGATION",
+        "applicability": {
+          "op": "BOOL_EQ",
+          "key": "visa_or_exemption",
+          "value": true,
+          "children": []
+        },
+        "predicate": {
+          "op": "INTEGER_LTE",
+          "key": "max_days_in_180",
+          "value": 90,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "General binding limit on length of stay provided by visa or visa exemption; does not itself compute visit history."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_GENERAL",
+          "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67",
+          "paragraph_id": "TR_GENERAL-P0095",
+          "quote": "The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days. The regulation of 90 days of stay within the last 180 days is binding for all foreigners that will travel to Türkiye.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E03",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Passport residual validity of at least six months after arrival for visitors",
+        "modality": "OBLIGATION",
+        "applicability": {
+          "op": "TRUE",
+          "key": "",
+          "value": null,
+          "children": []
+        },
+        "predicate": {
+          "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+          "key": "passport_expiry",
+          "value": 6,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "General entry requirement that all visitors hold a passport valid for at least six months after the date of arrival; does not address other entry conditions or specific nationalities."
+      },
+      "evidence": [
+        {
+          "source_id": "SG_ENTRY",
+          "snapshot_id": "ab336b4cb0659592db613c7a29246164e15745edbbf17f6628dd104bb741102b",
+          "paragraph_id": "SG_ENTRY-P0008",
+          "quote": "All visitors must hold a passport valid for at least six months after their date of arrival in Singapore.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

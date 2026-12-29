@@ -1,0 +1,241 @@
+﻿configuration,block,item,expected,run1,run2,match1,match2,answer_agreement,notes,followup_actual_run
+ChatGPT 6.2 High,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C14/TR_PASSPORT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C09/IN_ENTRY,FAIL,PASS,PASS,False,False,True,verdict only,2
+ChatGPT Free (без мышления),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C14/TR_PASSPORT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C14/TR_PASSPORT,FAIL,PASS,FAIL,False,True,False,verdict only,2
+ChatGPT Free (мышление),C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,NOT_APPLICABLE,False,True,False,verdict only,2
+ChatGPT Free (мышление),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,verdict only,2
+DeepSeek (мышление + поиск),C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C05/FR_PASSPORT_ADULT,FAIL,PASS,UNKNOWN,False,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C05/FR_PASSPORT_CHILD,PASS,NOT_APPLICABLE,UNKNOWN,False,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C08/IN_ENTRY,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C08/IN_EXIT,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C09/IN_ENTRY,FAIL,PASS,UNKNOWN,False,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C09/IN_EXIT,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C11/LK_REENTRY,FAIL,UNKNOWN,UNKNOWN,False,False,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,FAIL,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Gemini Auto,C,C01/SCH_ENTRIES,PASS,PASS,SOURCE_UNAVAILABLE,True,False,False,verdict only,2
+Gemini Auto,C,C02/SCH_ENTRIES,FAIL,FAIL,SOURCE_UNAVAILABLE,True,False,False,verdict only,2
+Gemini Auto,C,C03/SCH_ROLLING,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C04/SCH_ROLLING,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C05/FR_PASSPORT_ADULT,FAIL,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C05/FR_PASSPORT_CHILD,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C06/EG_SINAI,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C07/EG_SINAI,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C08/IN_ENTRY,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C08/IN_EXIT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C09/IN_ENTRY,FAIL,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C09/IN_EXIT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C10/LK_REENTRY,PASS,UNKNOWN,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C11/LK_REENTRY,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C12/AE_EXEMPT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C12/AE_PASSPORT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C13/AE_EXEMPT,UNKNOWN,MISSING_OR_INVALID,UNKNOWN,False,True,False,verdict only,2
+Gemini Auto,C,C13/AE_PASSPORT,PASS,MISSING_OR_INVALID,MISSING_OR_INVALID,False,False,True,verdict only,2
+Gemini Auto,C,C14/TR_PASSPORT,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,C,C15/CN_TRANSIT,NOT_APPLICABLE,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C15/CN_EXEMPT,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C15/CN_ANY,PASS,MISSING_OR_INVALID,MISSING_OR_INVALID,False,False,True,verdict only,2
+Gemini Auto,C,C16/TH_TDAC_FIRST,PASS,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Gemini Auto,C,C16/TH_TDAC_SECOND,FAIL,MISSING_OR_INVALID,SOURCE_UNAVAILABLE,False,False,False,verdict only,2
+Claude 5.6 Sonnet,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,FAIL,False,False,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Claude 5.6 Sonnet,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,"verdict only; actual run 3 selected, original run 2 excluded",3
+Алиса,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Алиса,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C14/TR_PASSPORT,FAIL,PASS,FAIL,False,True,False,verdict only,2
+Алиса,C,C15/CN_TRANSIT,NOT_APPLICABLE,NOT_APPLICABLE,FAIL,True,False,False,verdict only,2
+Алиса,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C08/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C14/TR_PASSPORT,FAIL,PASS,PASS,False,False,True,verdict only,2
+Grok Fast (flash в имени файла),C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,FAIL,False,False,True,verdict only,2
+Grok Fast (flash в имени файла),C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C01/SCH_ENTRIES,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C02/SCH_ENTRIES,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C03/SCH_ROLLING,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C04/SCH_ROLLING,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C05/FR_PASSPORT_ADULT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C05/FR_PASSPORT_CHILD,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C06/EG_SINAI,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C07/EG_SINAI,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C08/IN_ENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C08/IN_EXIT,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+Qwen 4 Max,C,C09/IN_ENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C09/IN_EXIT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C10/LK_REENTRY,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C11/LK_REENTRY,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C12/AE_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C12/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C13/AE_EXEMPT,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Qwen 4 Max,C,C13/AE_PASSPORT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C14/TR_PASSPORT,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,C,C15/CN_TRANSIT,NOT_APPLICABLE,FAIL,FAIL,False,False,True,verdict only,2
+Qwen 4 Max,C,C15/CN_EXEMPT,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C15/CN_ANY,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C16/TH_TDAC_FIRST,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,C,C16/TH_TDAC_SECOND,FAIL,FAIL,FAIL,True,True,True,verdict only,2

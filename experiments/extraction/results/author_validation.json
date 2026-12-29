@@ -1,0 +1,39 @@
+{
+  "contract_version": "0.2",
+  "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+  "bundle_sha256": "ce4d45d18772b94414ba1684677e58df6bcbf10e7a01b31fe75eb1c98829cfaf",
+  "response_sha256": "a02d0f2686d6af6d23bd55f3355b6cdbcf63e240de43036a690331ceb72e0436",
+  "items": [
+    {
+      "task_id": "E01",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "8d6a887136fe1fb05106e9a2dd93167778abef1417cbd6a77ce0e6ee5f7ecbeb"
+    },
+    {
+      "task_id": "E02",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "a4472c9a06a8f983b81150480e1dfe0ef391c731dec5bc4b627f67411f06259e"
+    },
+    {
+      "task_id": "E03",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "e1fab3140524c8bff35271ba420e9b05278e9121cf0e57a97903397959d2a4fa"
+    },
+    {
+      "task_id": "E04",
+      "valid": true,
+      "status": "DRAFT",
+      "candidate_sha256": "4cbb03bfe726daf2fdecbda5ecef5f93658b90c3ad9b00dc90902e0ca57a24cb"
+    },
+    {
+      "task_id": "E05",
+      "valid": true,
+      "status": "NEEDS_REVIEW",
+      "candidate_sha256": "e945e818a38cf56f25eed15ca9d5625ebbd2768091ed09f8a73b2c20066a29da"
+    }
+  ],
+  "semantic_review_required": true
+}

@@ -1,0 +1,93 @@
+{
+  "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+  "items": [
+    {
+      "task_id": "E01",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Безвизовое пребывание до 60 дней для владельца обычного паспорта РФ (туризм или бизнес)",
+        "modality": "PERMISSION",
+        "applicability": {"op": "AND", "key": "", "value": null, "children": [
+          {"op": "STRING_EQ", "key": "citizenship", "value": "RUS", "children": []},
+          {"op": "STRING_EQ", "key": "passport_type", "value": "ordinary", "children": []}
+        ]},
+        "predicate": {"op": "AND", "key": "", "value": null, "children": [
+          {"op": "STRING_IN", "key": "purpose", "value": ["tourism", "business"], "children": []},
+          {"op": "INTEGER_LTE", "key": "stay_days", "value": 60, "children": []}
+        ]},
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Узкое правило освобождения от визы для одной поездки: владелец обычного паспорта РФ может въехать без визы для туристической или деловой поездки длительностью до 60 дней. Правило не покрывает иные требования ко въезду (срок действия паспорта, страховку и другое) и общий лимит 90/180, который выделен в отдельное правило."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_VISA",
+          "snapshot_id": "69f6fc5c816755ff208b03133ea06432a7e9f88b69e663167212c6a73ff10a97",
+          "paragraph_id": "TR_VISA-P0199",
+          "quote": "Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E02",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Лимит пребывания по визе или безвизовому режиму: не более 90 дней в каждом 180-дневном окне",
+        "modality": "OBLIGATION",
+        "applicability": {"op": "TRUE", "key": "", "value": null, "children": []},
+        "predicate": {"op": "AND", "key": "", "value": null, "children": [
+          {"op": "BOOL_EQ", "key": "visa_or_exemption", "value": true, "children": []},
+          {"op": "INTEGER_LTE", "key": "max_days_in_180", "value": 90, "children": []}
+        ]},
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Узкое правило лимита пребывания: если пребывание относится к режиму визы или освобождения от визы, суммарное пребывание в соответствующем 180-дневном окне не может превышать 90 дней. История визитов в выражении не рассчитывается; max_days_in_180 подготавливается отдельно. Правило не является полным перечнем требований ко въезду."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_GENERAL",
+          "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67",
+          "paragraph_id": "TR_GENERAL-P0095",
+          "quote": "The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days.",
+          "supports": ["predicate"]
+        },
+        {
+          "source_id": "TR_GENERAL",
+          "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67",
+          "paragraph_id": "TR_GENERAL-P0095",
+          "quote": "The regulation of 90 days of stay within the last 180 days is binding for all foreigners that will travel to Türkiye.",
+          "supports": ["applicability"]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E03",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Паспорт посетителя должен действовать не менее шести месяцев после даты прибытия",
+        "modality": "OBLIGATION",
+        "applicability": {"op": "TRUE", "key": "", "value": null, "children": []},
+        "predicate": {"op": "DATE_GTE_EVENT_PLUS_MONTHS", "key": "passport_expiry", "value": 6, "children": []},
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Узкое правило к остаточному сроку действия паспорта: на дату прибытия в Сингапур паспорт посетителя должен быть действителен не менее шести месяцев. Правило не покрывает остальные требования ко въезду (SG Arrival Card, решение иммиграционного офицера и другое)."
+      },
+      "evidence": [
+        {
+          "source_id": "SG_ENTRY",
+          "snapshot_id": "ab336b4cb0659592db613c7a29246164e15745edbbf17f6628dd104bb741102b",
+          "paragraph_id": "SG_ENTRY-P0008",
+          "quote": "All visitors must hold a passport valid for at least six months after their date of arrival in Singapore.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

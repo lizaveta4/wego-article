@@ -1,0 +1,201 @@
+﻿configuration,block,item,expected,run1,run2,match1,match2,answer_agreement,notes,followup_actual_run
+ChatGPT 6.2 High,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T06,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T07,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T08,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT 6.2 High,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (без мышления),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T04,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T06,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T07,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T08,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+ChatGPT Free (мышление),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (мышление + поиск),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T10,OBLIGATION_MET,OBLIGATION_MET,UNRESOLVED,True,False,False,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,UNRESOLVED,True,False,False,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Gemini Auto,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T06,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T07,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T08,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Claude 5.6 Sonnet,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T12,NOT_APPLICABLE,NOT_APPLICABLE,OBLIGATION_NOT_MET,True,False,False,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,OBLIGATION_MET,True,False,False,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Алиса,E,T20,UNRESOLVED,UNRESOLVED,OBLIGATION_MET,True,False,False,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T04,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,UNRESOLVED,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T10,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T11,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T12,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T18,NOT_APPLICABLE,OBLIGATION_MET,OBLIGATION_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Grok Fast (flash в имени файла),E,T20,UNRESOLVED,OBLIGATION_MET,OBLIGATION_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T01,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T02,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T03,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,PERMISSION_CONDITIONS_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T04,NOT_APPLICABLE,PERMISSION_CONDITIONS_NOT_MET,PERMISSION_CONDITIONS_NOT_MET,False,False,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T05,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T06,NOT_APPLICABLE,PERMISSION_CONDITIONS_MET,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T07,PERMISSION_CONDITIONS_MET,UNRESOLVED,PERMISSION_CONDITIONS_MET,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T08,UNRESOLVED,PERMISSION_CONDITIONS_MET,UNRESOLVED,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T09,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T10,OBLIGATION_MET,UNRESOLVED,OBLIGATION_MET,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T11,OBLIGATION_NOT_MET,UNRESOLVED,OBLIGATION_NOT_MET,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T12,NOT_APPLICABLE,UNRESOLVED,NOT_APPLICABLE,False,True,False,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T13,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T14,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T15,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T16,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,OBLIGATION_NOT_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T17,OBLIGATION_MET,OBLIGATION_MET,OBLIGATION_MET,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T18,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T19,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2
+Qwen 4 Max,E,T20,UNRESOLVED,UNRESOLVED,UNRESOLVED,True,True,True,equivalence-adjusted diagnostic outcome,2

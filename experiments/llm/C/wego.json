@@ -1,0 +1,2183 @@
+[
+  {
+    "id": "C01",
+    "checks": [
+      {
+        "check_id": "SCH_ENTRIES",
+        "verdict": "PASS",
+        "derived_facts": {
+          "entries_needed": 1,
+          "entries_available": 1,
+          "entry_balance": 0,
+          "visa_valid": true
+        },
+        "source_ids": [
+          "EU_VISA"
+        ],
+        "user_message": "Проверяемое условие выполнено. внешних въездов: 1; доступно въездов: 1. Проверьте число неиспользованных въездов в Шенген.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C01",
+          "rule_id": "SCH_ENTRIES",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "SCH_ENTRIES@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "SCH_ENTRIES",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
+          ],
+          "candidate_versions": [
+            "SCH_ENTRIES@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "visa_valid",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            },
+            {
+              "op": "INTEGER_GTE",
+              "status": "TRUE",
+              "key": "entry_balance",
+              "actual": 0,
+              "expected": 0,
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "checks": [
+      {
+        "check_id": "SCH_ENTRIES",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "entries_needed": 2,
+          "entries_available": 1,
+          "entry_balance": -1,
+          "visa_valid": true
+        },
+        "source_ids": [
+          "EU_VISA"
+        ],
+        "user_message": "Проверяемое условие не выполнено. внешних въездов: 2; доступно въездов: 1. Проверьте число неиспользованных въездов в Шенген.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C02",
+          "rule_id": "SCH_ENTRIES",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "SCH_ENTRIES@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "SCH_ENTRIES",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
+          ],
+          "candidate_versions": [
+            "SCH_ENTRIES@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "visa_valid",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            },
+            {
+              "op": "INTEGER_GTE",
+              "status": "FALSE",
+              "key": "entry_balance",
+              "actual": -1,
+              "expected": 0,
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "FALSE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ENTRIES@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "Проверьте число неиспользованных въездов в Шенген."
+        }
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "checks": [
+      {
+        "check_id": "SCH_ROLLING",
+        "verdict": "PASS",
+        "derived_facts": {
+          "rolling_days": 90,
+          "peak_date": "2026-12-30",
+          "passport_country": null,
+          "passport_kind": null,
+          "purpose": null,
+          "immigration": null
+        },
+        "source_ids": [
+          "EU_CALC",
+          "EU_CODE"
+        ],
+        "user_message": "Проверяемое условие выполнено. максимум дней в окне 180 дней: 90. Скорректируйте даты так, чтобы в каждый день было не более 90 дней за последние 180.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C03",
+          "rule_id": "SCH_ROLLING",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "SCH_ROLLING@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "SCH_ROLLING",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en; https://eur-lex.europa.eu/eli/reg/2016/399/oj/eng"
+          ],
+          "candidate_versions": [
+            "SCH_ROLLING@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "SCH_ROLLING@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "rolling_days",
+              "actual": 90,
+              "expected": 90,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ROLLING@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "checks": [
+      {
+        "check_id": "SCH_ROLLING",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "rolling_days": 91,
+          "peak_date": "2026-12-31",
+          "passport_country": null,
+          "passport_kind": null,
+          "purpose": null,
+          "immigration": null
+        },
+        "source_ids": [
+          "EU_CALC",
+          "EU_CODE"
+        ],
+        "user_message": "Проверяемое условие не выполнено. максимум дней в окне 180 дней: 91. Скорректируйте даты так, чтобы в каждый день было не более 90 дней за последние 180.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C04",
+          "rule_id": "SCH_ROLLING",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "SCH_ROLLING@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "SCH_ROLLING",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en; https://eur-lex.europa.eu/eli/reg/2016/399/oj/eng"
+          ],
+          "candidate_versions": [
+            "SCH_ROLLING@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "SCH_ROLLING@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "FALSE",
+              "key": "rolling_days",
+              "actual": 91,
+              "expected": 90,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "SCH_ROLLING@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "Скорректируйте даты так, чтобы в каждый день было не более 90 дней за последние 180."
+        }
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "checks": [
+      {
+        "check_id": "FR_PASSPORT_ADULT",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "birth": "1994-06-20",
+          "biometric": false,
+          "old_valid_french_visa": false,
+          "french_residence": false,
+          "age": 32
+        },
+        "source_ids": [
+          "FR_VISAS",
+          "FR_MATRIX"
+        ],
+        "user_message": "Проверяемое условие не выполнено. возраст (лет): 32. Проверьте признание паспорта для каждого путешественника; при необходимости замените паспорт.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C05",
+          "rule_id": "FR_PASSPORT",
+          "event_id": "e",
+          "event_date": "2026-11-12",
+          "version_id": "FR_PASSPORT@2026-11-12",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "FR_PASSPORT",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://www.france-visas.gouv.fr/ru/web/france-visas/russie; https://home-affairs.ec.europa.eu/document/download/24aebdd7-ded8-470e-9a73-d020e7dd7bc5_en?filename=part_i_travel_documents_issued_by_third_countries_and_territorial_entities_en.pdf"
+          ],
+          "candidate_versions": [
+            "FR_PASSPORT@2026-11-12"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "biometric",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "FALSE",
+              "key": "age",
+              "actual": 32,
+              "expected": 14,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "old_valid_french_visa",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "french_residence",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "OR",
+              "status": "FALSE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "Проверьте признание паспорта для каждого путешественника; при необходимости замените паспорт."
+        }
+      },
+      {
+        "check_id": "FR_PASSPORT_CHILD",
+        "verdict": "PASS",
+        "derived_facts": {
+          "birth": "2012-06-20",
+          "biometric": false,
+          "old_valid_french_visa": false,
+          "french_residence": false,
+          "age": 14
+        },
+        "source_ids": [
+          "FR_VISAS",
+          "FR_MATRIX"
+        ],
+        "user_message": "Проверяемое условие выполнено. возраст (лет): 14. Проверьте признание паспорта для каждого путешественника; при необходимости замените паспорт.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C05",
+          "rule_id": "FR_PASSPORT",
+          "event_id": "e",
+          "event_date": "2026-11-12",
+          "version_id": "FR_PASSPORT@2026-11-12",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "FR_PASSPORT",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://www.france-visas.gouv.fr/ru/web/france-visas/russie; https://home-affairs.ec.europa.eu/document/download/24aebdd7-ded8-470e-9a73-d020e7dd7bc5_en?filename=part_i_travel_documents_issued_by_third_countries_and_territorial_entities_en.pdf"
+          ],
+          "candidate_versions": [
+            "FR_PASSPORT@2026-11-12"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "biometric",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "age",
+              "actual": 14,
+              "expected": 14,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "old_valid_french_visa",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "french_residence",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            },
+            {
+              "op": "OR",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "FR_PASSPORT@2026-11-12"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "checks": [
+      {
+        "check_id": "EG_SINAI",
+        "verdict": "PASS",
+        "derived_facts": {
+          "arrival_airport": "SSH",
+          "stay_days": 10,
+          "inside_resort": true
+        },
+        "source_ids": [
+          "EG_MID"
+        ],
+        "user_message": "Проверяемое условие выполнено. дней поездки: 10. Если выходите за пределы указанной курортной зоны, проверьте необходимость отдельной визы.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C06",
+          "rule_id": "EG_SINAI",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "EG_SINAI@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "EG_SINAI",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://www.kdmid.ru/docs/egypt/information-about-the-country/"
+          ],
+          "candidate_versions": [
+            "EG_SINAI@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "arrival_airport",
+              "actual": "SSH",
+              "expected": "SSH",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "stay_days",
+              "actual": 10,
+              "expected": 15,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "inside_resort",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "checks": [
+      {
+        "check_id": "EG_SINAI",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "arrival_airport": "SSH",
+          "stay_days": 10,
+          "inside_resort": false
+        },
+        "source_ids": [
+          "EG_MID"
+        ],
+        "user_message": "Проверяемое условие не выполнено. дней поездки: 10. Если выходите за пределы указанной курортной зоны, проверьте необходимость отдельной визы.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C07",
+          "rule_id": "EG_SINAI",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "EG_SINAI@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "EG_SINAI",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://www.kdmid.ru/docs/egypt/information-about-the-country/"
+          ],
+          "candidate_versions": [
+            "EG_SINAI@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "arrival_airport",
+              "actual": "SSH",
+              "expected": "SSH",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "stay_days",
+              "actual": 10,
+              "expected": 15,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "inside_resort",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "FALSE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "EG_SINAI@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "Если выходите за пределы указанной курортной зоны, проверьте необходимость отдельной визы."
+        }
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "checks": [
+      {
+        "check_id": "IN_ENTRY",
+        "verdict": "PASS",
+        "derived_facts": {
+          "airport": "DELHI",
+          "permission_list_contains": true
+        },
+        "source_ids": [
+          "IN_PORTS"
+        ],
+        "user_message": "Проверяемое условие выполнено. аэропорт: DELHI. Выберите разрешённый пункт въезда для e-Visa.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C08",
+          "rule_id": "IN_ENTRY",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "IN_ENTRY@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "IN_ENTRY",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://indianvisaonline.gov.in/evisa/"
+          ],
+          "candidate_versions": [
+            "IN_ENTRY@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "IN_ENTRY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "permission_list_contains",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "IN_ENTRY@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      },
+      {
+        "check_id": "IN_EXIT",
+        "verdict": "PASS",
+        "derived_facts": {
+          "airport": "PATNA",
+          "permission_list_contains": true
+        },
+        "source_ids": [
+          "IN_PORTS"
+        ],
+        "user_message": "Проверяемое условие выполнено. аэропорт: PATNA. Выберите разрешённый пункт выезда для e-Visa.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C08",
+          "rule_id": "IN_EXIT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "IN_EXIT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "IN_EXIT",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://indianvisaonline.gov.in/evisa/"
+          ],
+          "candidate_versions": [
+            "IN_EXIT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "IN_EXIT@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "permission_list_contains",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "IN_EXIT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "checks": [
+      {
+        "check_id": "IN_ENTRY",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "airport": "PATNA",
+          "permission_list_contains": false
+        },
+        "source_ids": [
+          "IN_PORTS"
+        ],
+        "user_message": "Проверяемое условие не выполнено. аэропорт: PATNA. Выберите разрешённый пункт въезда для e-Visa.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C09",
+          "rule_id": "IN_ENTRY",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "IN_ENTRY@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "IN_ENTRY",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://indianvisaonline.gov.in/evisa/"
+          ],
+          "candidate_versions": [
+            "IN_ENTRY@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "IN_ENTRY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "permission_list_contains",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "IN_ENTRY@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "Выберите разрешённый пункт въезда для e-Visa."
+        }
+      },
+      {
+        "check_id": "IN_EXIT",
+        "verdict": "PASS",
+        "derived_facts": {
+          "airport": "DELHI",
+          "permission_list_contains": true
+        },
+        "source_ids": [
+          "IN_PORTS"
+        ],
+        "user_message": "Проверяемое условие выполнено. аэропорт: DELHI. Выберите разрешённый пункт выезда для e-Visa.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C09",
+          "rule_id": "IN_EXIT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "IN_EXIT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "IN_EXIT",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://indianvisaonline.gov.in/evisa/"
+          ],
+          "candidate_versions": [
+            "IN_EXIT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "IN_EXIT@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "permission_list_contains",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "IN_EXIT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "checks": [
+      {
+        "check_id": "LK_REENTRY",
+        "verdict": "PASS",
+        "derived_facts": {
+          "elapsed_days": 20,
+          "entry_allowance": 2,
+          "extension_in_initial_period": false,
+          "ordered": true
+        },
+        "source_ids": [
+          "LK_ETA",
+          "LK_EXTENSION"
+        ],
+        "user_message": "Проверяемое условие выполнено. календарных дней от первого въезда: 20. Проверьте оставшийся въезд и влияние продления; при необходимости оформите новое основание.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C10",
+          "rule_id": "LK_REENTRY",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "LK_REENTRY@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "LK_REENTRY",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://www.eta.gov.lk/slvisa/visainfo/shortvisit.jsp?locale=en_US; https://www.immigration.gov.lk/pages_e.php?id=15&locale=en_US"
+          ],
+          "candidate_versions": [
+            "LK_REENTRY@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "ordered",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "INTEGER_GTE",
+              "status": "TRUE",
+              "key": "entry_allowance",
+              "actual": 2,
+              "expected": 2,
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "elapsed_days",
+              "actual": 20,
+              "expected": 30,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "extension_in_initial_period",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "NOT",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "checks": [
+      {
+        "check_id": "LK_REENTRY",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "elapsed_days": 20,
+          "entry_allowance": 2,
+          "extension_in_initial_period": true,
+          "ordered": true
+        },
+        "source_ids": [
+          "LK_ETA",
+          "LK_EXTENSION"
+        ],
+        "user_message": "Проверяемое условие не выполнено. календарных дней от первого въезда: 20. Проверьте оставшийся въезд и влияние продления; при необходимости оформите новое основание.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C11",
+          "rule_id": "LK_REENTRY",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "LK_REENTRY@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "LK_REENTRY",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://www.eta.gov.lk/slvisa/visainfo/shortvisit.jsp?locale=en_US; https://www.immigration.gov.lk/pages_e.php?id=15&locale=en_US"
+          ],
+          "candidate_versions": [
+            "LK_REENTRY@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "ordered",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "INTEGER_GTE",
+              "status": "TRUE",
+              "key": "entry_allowance",
+              "actual": 2,
+              "expected": 2,
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "elapsed_days",
+              "actual": 20,
+              "expected": 30,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "extension_in_initial_period",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "NOT",
+              "status": "FALSE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "FALSE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LK_REENTRY@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "Проверьте оставшийся въезд и влияние продления; при необходимости оформите новое основание."
+        }
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "checks": [
+      {
+        "check_id": "AE_EXEMPT",
+        "verdict": "PASS",
+        "derived_facts": {
+          "rolling_days": 52,
+          "peak_date": "2026-12-25",
+          "passport_country": "RU",
+          "passport_kind": "ordinary",
+          "purpose": "transit",
+          "immigration": true
+        },
+        "source_ids": [
+          "AE_MID",
+          "AE_TRANSIT"
+        ],
+        "user_message": "Проверяемое условие выполнено. максимум дней в окне 180 дней: 52. Для выхода из транзитной зоны проверьте все предыдущие пребывания и остаток 90/180.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C12",
+          "rule_id": "AE_EXEMPT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "AE_EXEMPT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "AE_EXEMPT",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://www.kdmid.ru/docs/united-arab-emirates/information-about-the-country/; https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/transit-visa"
+          ],
+          "candidate_versions": [
+            "AE_EXEMPT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "immigration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_country",
+              "actual": "RU",
+              "expected": "RU",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_kind",
+              "actual": "ordinary",
+              "expected": "ordinary",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "purpose",
+              "actual": "transit",
+              "expected": "transit",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "rolling_days",
+              "actual": 52,
+              "expected": 90,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      },
+      {
+        "check_id": "AE_PASSPORT",
+        "verdict": "PASS",
+        "derived_facts": {
+          "passport_expiry": "2027-08-31"
+        },
+        "source_ids": [
+          "AE_MID"
+        ],
+        "user_message": "Проверяемое условие выполнено. Проверьте наличие шести месяцев действия паспорта от даты въезда.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C12",
+          "rule_id": "AE_PASSPORT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "AE_PASSPORT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "AE_PASSPORT",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://www.kdmid.ru/docs/united-arab-emirates/information-about-the-country/"
+          ],
+          "candidate_versions": [
+            "AE_PASSPORT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "AE_PASSPORT@2026-12-24"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-08-31",
+              "expected": "2027-06-24",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_PASSPORT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C13",
+    "checks": [
+      {
+        "check_id": "AE_EXEMPT",
+        "verdict": "UNKNOWN",
+        "derived_facts": {
+          "rolling_days": null,
+          "peak_date": null,
+          "passport_country": "RU",
+          "passport_kind": "ordinary",
+          "purpose": "transit",
+          "immigration": true
+        },
+        "source_ids": [
+          "AE_MID",
+          "AE_TRANSIT"
+        ],
+        "user_message": "Недостаточно сведений для подтверждения. Для выхода из транзитной зоны проверьте все предыдущие пребывания и остаток 90/180.",
+        "missing": [
+          "rolling_days"
+        ],
+        "trace": {
+          "scenario_id": "C13",
+          "rule_id": "AE_EXEMPT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "AE_EXEMPT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNKNOWN",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "AE_EXEMPT",
+          "action": "",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "https://www.kdmid.ru/docs/united-arab-emirates/information-about-the-country/; https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/transit-visa"
+          ],
+          "candidate_versions": [
+            "AE_EXEMPT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "immigration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_country",
+              "actual": "RU",
+              "expected": "RU",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_kind",
+              "actual": "ordinary",
+              "expected": "ordinary",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "purpose",
+              "actual": "transit",
+              "expected": "transit",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "UNKNOWN",
+              "key": "rolling_days",
+              "actual": null,
+              "expected": 90,
+              "relation": "<=",
+              "reason": "MISSING",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "UNKNOWN",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_EXEMPT@2026-12-24"
+            }
+          ],
+          "missing_facts": [
+            "rolling_days"
+          ],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      },
+      {
+        "check_id": "AE_PASSPORT",
+        "verdict": "PASS",
+        "derived_facts": {
+          "passport_expiry": "2027-08-31"
+        },
+        "source_ids": [
+          "AE_MID"
+        ],
+        "user_message": "Проверяемое условие выполнено. Проверьте наличие шести месяцев действия паспорта от даты въезда.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C13",
+          "rule_id": "AE_PASSPORT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "AE_PASSPORT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "AE_PASSPORT",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://www.kdmid.ru/docs/united-arab-emirates/information-about-the-country/"
+          ],
+          "candidate_versions": [
+            "AE_PASSPORT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "AE_PASSPORT@2026-12-24"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-08-31",
+              "expected": "2027-06-24",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AE_PASSPORT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C14",
+    "checks": [
+      {
+        "check_id": "TR_PASSPORT",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "passport_days": 119
+        },
+        "source_ids": [
+          "TR_EXEMPT",
+          "TR_PASS"
+        ],
+        "user_message": "Проверяемое условие не выполнено. дней до окончания паспорта: 119. При проверяемом 60-дневном освобождении минимум составляет 120 дней; при недостаточном сроке обновите паспорт.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C14",
+          "rule_id": "TR_PASSPORT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "TR_PASSPORT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "TR_PASSPORT",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa; https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa"
+          ],
+          "candidate_versions": [
+            "TR_PASSPORT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "TR_PASSPORT@2026-12-24"
+            },
+            {
+              "op": "INTEGER_GTE",
+              "status": "FALSE",
+              "key": "passport_days",
+              "actual": 119,
+              "expected": 120,
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "TR_PASSPORT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "При проверяемом 60-дневном освобождении минимум составляет 120 дней; при недостаточном сроке обновите паспорт."
+        }
+      }
+    ]
+  },
+  {
+    "id": "C15",
+    "checks": [
+      {
+        "check_id": "CN_TRANSIT",
+        "verdict": "NOT_APPLICABLE",
+        "derived_facts": {
+          "third_country": false,
+          "stay_days": 12,
+          "passport_country": "RU",
+          "passport_kind": "ordinary",
+          "purpose": "tourism",
+          "cn_exempt_time": true,
+          "transit_other_verified": null,
+          "transit_hours": null
+        },
+        "source_ids": [
+          "CN_TRANSIT"
+        ],
+        "user_message": "Условие к данной ситуации не относится. дней поездки: 12. Для данного транзитного режима нужен маршрут в третью страну/регион и соблюдение остальных условий.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C15",
+          "rule_id": "CN_TRANSIT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": null,
+          "determination": "NOT_APPLICABLE",
+          "check": "NOT_RUN",
+          "reason": "NO_APPLICABLE_VERSION",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "CN_TRANSIT",
+          "action": "",
+          "outcome": "NOT_APPLICABLE",
+          "source_refs": [
+            "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
+          ],
+          "candidate_versions": [
+            "CN_TRANSIT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "third_country",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "CN_TRANSIT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      },
+      {
+        "check_id": "CN_EXEMPT",
+        "verdict": "PASS",
+        "derived_facts": {
+          "third_country": false,
+          "stay_days": 12,
+          "passport_country": "RU",
+          "passport_kind": "ordinary",
+          "purpose": "tourism",
+          "cn_exempt_time": true,
+          "transit_other_verified": null,
+          "transit_hours": null
+        },
+        "source_ids": [
+          "CN_EXEMPT"
+        ],
+        "user_message": "Проверяемое условие выполнено. дней поездки: 12. Проверьте цель, обычный паспорт, сроки действия безвизового режима и длительность поездки.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C15",
+          "rule_id": "CN_EXEMPT",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "CN_EXEMPT@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "CN_EXEMPT",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://ru.china-embassy.gov.cn/rus/lsfw_143010/zytz_142816/202605/t20260520_11914284.htm"
+          ],
+          "candidate_versions": [
+            "CN_EXEMPT@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "CN_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_country",
+              "actual": "RU",
+              "expected": "RU",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_kind",
+              "actual": "ordinary",
+              "expected": "ordinary",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "purpose",
+              "actual": "tourism",
+              "expected": "tourism",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "stay_days",
+              "actual": 12,
+              "expected": 30,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "cn_exempt_time",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_EXEMPT@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_EXEMPT@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      },
+      {
+        "check_id": "CN_ANY",
+        "verdict": "PASS",
+        "derived_facts": {
+          "third_country": false,
+          "stay_days": 12,
+          "passport_country": "RU",
+          "passport_kind": "ordinary",
+          "purpose": "tourism",
+          "cn_exempt_time": true,
+          "transit_other_verified": null,
+          "transit_hours": null
+        },
+        "source_ids": [
+          "CN_TRANSIT",
+          "CN_EXEMPT"
+        ],
+        "user_message": "Проверяемое условие выполнено. дней поездки: 12. Проверьте альтернативные основания отдельно: отказ по одному не означает отказ по другому.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C15",
+          "rule_id": "CN_ANY",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "CN_ANY@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "CN_ANY",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://en.nia.gov.cn/n147418/n147463/c183412/content.html; https://ru.china-embassy.gov.cn/rus/lsfw_143010/zytz_142816/202605/t20260520_11914284.htm"
+          ],
+          "candidate_versions": [
+            "CN_ANY@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "third_country",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "UNKNOWN",
+              "key": "transit_other_verified",
+              "actual": null,
+              "expected": true,
+              "relation": "=",
+              "reason": "MISSING",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "UNKNOWN",
+              "key": "transit_hours",
+              "actual": null,
+              "expected": 240,
+              "relation": "<=",
+              "reason": "MISSING",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "FALSE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_country",
+              "actual": "RU",
+              "expected": "RU",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "passport_kind",
+              "actual": "ordinary",
+              "expected": "ordinary",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "purpose",
+              "actual": "tourism",
+              "expected": "tourism",
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "stay_days",
+              "actual": 12,
+              "expected": 30,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "cn_exempt_time",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "AND",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            },
+            {
+              "op": "OR",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "CN_ANY@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "C16",
+    "checks": [
+      {
+        "check_id": "TH_TDAC_FIRST",
+        "verdict": "PASS",
+        "derived_facts": {
+          "arrival_date": "2026-12-10",
+          "immigration": true,
+          "card_valid": true
+        },
+        "source_ids": [
+          "TH_TDAC"
+        ],
+        "user_message": "Проверяемое условие выполнено. дата прибытия: 2026-12-10. Оформляйте отдельную TDAC на каждое прибытие с иммиграционным контролем.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C16",
+          "rule_id": "TH_TDAC",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "TH_TDAC@2026-12-24",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "TH_TDAC",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "https://tdac.immigration.go.th/manual/en/faq.html"
+          ],
+          "candidate_versions": [
+            "TH_TDAC@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "immigration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "TH_TDAC@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "card_valid",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "TH_TDAC@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      },
+      {
+        "check_id": "TH_TDAC_SECOND",
+        "verdict": "FAIL",
+        "derived_facts": {
+          "arrival_date": "2026-12-24",
+          "immigration": true,
+          "card_valid": false
+        },
+        "source_ids": [
+          "TH_TDAC"
+        ],
+        "user_message": "Проверяемое условие не выполнено. дата прибытия: 2026-12-24. Оформляйте отдельную TDAC на каждое прибытие с иммиграционным контролем.",
+        "missing": [],
+        "trace": {
+          "scenario_id": "C16",
+          "rule_id": "TH_TDAC",
+          "event_id": "e",
+          "event_date": "2026-12-24",
+          "version_id": "TH_TDAC@2026-12-24",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "COMPLEX-RESEARCH-SLICE",
+          "modality": "OBLIGATION",
+          "title": "TH_TDAC",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "https://tdac.immigration.go.th/manual/en/faq.html"
+          ],
+          "candidate_versions": [
+            "TH_TDAC@2026-12-24"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "immigration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "TH_TDAC@2026-12-24"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "card_valid",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "TH_TDAC@2026-12-24"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": "Оформляйте отдельную TDAC на каждое прибытие с иммиграционным контролем."
+        }
+      }
+    ]
+  }
+]

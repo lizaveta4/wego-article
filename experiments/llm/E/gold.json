@@ -1,0 +1,37 @@
+{
+  "scope": "Full captured texts, 3 scoped tasks; author rubric prior pilot cross-checked after receipt of answers but before inspection",
+  "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+  "items": {
+    "E01": {
+      "status": "DRAFT",
+      "modality": "PERMISSION",
+      "required_semantics": "Rule for holders of ordinary passport issued by Russian Federation, tourism OR business, stay_days <= 60; no global permission; no inferred legal effective dates. Citizenship alone is insufficient as passport issuer is a separately represented fact. No unrelated residence or 90/180 rule in predicate.",
+      "anchors": [
+        "TR_VISA-P0199"
+      ],
+      "validity": "both unknown"
+    },
+    "E02": {
+      "status": "DRAFT",
+      "modality": "OBLIGATION",
+      "required_semantics": "visa_or_exemption applicable; max_days_in_180 <= 90 (any 180-day window), irrespective of multiple passports; do not extend to a residence-permit regime or compute rolling days from just one visit; both dates unknown. TRUE is accepted for a text interpretation only if explicitly restricted to visa/exemption in scope, but fails executable applicability outside that scope.",
+      "anchors": [
+        "TR_GENERAL-P0095",
+        "TR_GENERAL-P0096",
+        "TR_GENERAL-P0097"
+      ],
+      "validity": "both unknown"
+    },
+    "E03": {
+      "status": "DRAFT",
+      "modality": "OBLIGATION",
+      "required_semantics": "traveller_type visitor; passport_expiry >= event arrival + 6 calendar months, inclusive. Distinguish general entry requirement from separate visa application list (>6 months). Ordinary passport restriction acceptable within task; no unsupported start/expiry dates or unrelated conditions.",
+      "anchors": [
+        "SG_ENTRY-P0007",
+        "SG_ENTRY-P0008",
+        "SG_ENTRY-P0033"
+      ],
+      "validity": "both unknown"
+    }
+  }
+}

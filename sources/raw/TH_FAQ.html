@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Official Thailand Digital Arrival Card (TDAC) – No Fees Required</title>
+  <meta name="description" content="Frequently asked questions about the Thailand Digital Arrival Card (TDAC) and the release history of the application.">
+  <meta name="theme-color" content="#105392">
+  <link rel="icon" href="assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bayon&amp;family=Abel&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tdac.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============================================================
+     ส่วนหัว – เหมือนกันทุกหน้า ถ้าจะเปลี่ยนต้องเปลี่ยนให้ตรงกัน
+     ทั้ง index.html และ faq.html
+     ============================================================ -->
+<header class="site-header">
+  <div class="shell site-header__bar">
+
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="assets/img/logoIMM.png" alt="Immigration Bureau emblem" width="56" height="56">
+      <span class="brand__text">
+        <span class="brand__name">TDAC</span>
+        <span class="brand__tagline">Thailand Digital Arrival Card</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><rect y="1" width="16" height="2"></rect><rect y="7" width="16" height="2"></rect><rect y="13" width="16" height="2"></rect></svg>
+    </button>
+
+    <nav class="nav" id="mainnav" aria-label="Main menu">
+      <button class="nav-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.7 2.3a1 1 0 0 0-1.4 0L8 6.6 3.7 2.3a1 1 0 1 0-1.4 1.4L6.6 8l-4.3 4.3a1 1 0 1 0 1.4 1.4L8 9.4l4.3 4.3a1 1 0 0 0 1.4-1.4L9.4 8l4.3-4.3a1 1 0 0 0 0-1.4z"></path></svg>
+      </button>
+
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="index.html">HOW TO</a></li>
+        <li class="nav__item"><a class="nav__link" href="faq.html">FAQ &amp; UPDATE</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<div class="nav-scrim" aria-hidden="true"></div>
+
+<div class="hero">
+  <h1 class="hero__title">Welcome to Guide</h1>
+</div>
+
+<main id="main">
+  <div class="shell">
+    <div class="doc">
+
+      <!-- ============================================================
+           สารบัญของหน้า
+           ลิงก์ที่ชี้ไปยังปุ่มแท็บใส่ data-nospy ไว้ เพราะปุ่มทั้งสี่อยู่ตำแหน่งเดียวกัน
+           ตัวไฮไลต์ตามการเลื่อนหน้าจึงแยกไม่ออก setupTabs() เป็นคนทำเครื่องหมายให้แทน
+           ============================================================ -->
+      <aside class="doc__side">
+        <nav class="toc" aria-labelledby="toc-title">
+          <details class="toc__box" open>
+          <summary class="toc__title" id="toc-title">On this page</summary>
+          <ul class="toc__list">
+            <li class="toc__item">
+              <a class="toc__link" href="#faq">Facts &amp; Questions</a>
+              <ul class="toc__sub">
+              <li><a class="toc__link" href="#tab-general" data-nospy>General</a></li>
+              <li><a class="toc__link" href="#tab-submitting" data-nospy>Submitting</a></li>
+              <li><a class="toc__link" href="#tab-updating" data-nospy>Updating</a></li>
+              <li><a class="toc__link" href="#tab-group" data-nospy>Group Submitting</a></li>
+              </ul>
+            </li>
+            <li class="toc__item"><a class="toc__link" href="#versions">Version Update</a></li>
+          </ul>
+          </details>
+        </nav>
+      </aside>
+
+      <div class="doc__main">
+
+        <!-- ==========================================================
+             1) คำถามที่พบบ่อย แบ่งเป็นสี่กลุ่มด้วยแท็บ
+                แผงทุกแผงเขียนไว้แบบกางหมด สคริปต์เป็นคนซ่อนแผงที่ไม่ได้เลือก
+                ปิด JavaScript แล้วยังอ่านได้ครบทุกคำถาม
+             ========================================================== -->
+        <section class="block" id="faq" aria-labelledby="faq-head">
+          <h2 class="chip" id="faq-head">
+            <img class="chip__icon" src="assets/img/airplane.png" alt="" width="30" height="30">
+            Facts &amp; Questions
+          </h2>
+
+          <div class="tabs">
+            <ul class="tabs__list" role="tablist" aria-label="Question groups">
+          <li role="presentation">
+            <button class="tabs__btn" type="button" role="tab"
+                    id="tab-general" aria-controls="panel-general" aria-selected="true">General</button>
+          </li>
+          <li role="presentation">
+            <button class="tabs__btn" type="button" role="tab"
+                    id="tab-submitting" aria-controls="panel-submitting" aria-selected="false">Submitting</button>
+          </li>
+          <li role="presentation">
+            <button class="tabs__btn" type="button" role="tab"
+                    id="tab-updating" aria-controls="panel-updating" aria-selected="false">Updating</button>
+          </li>
+          <li role="presentation">
+            <button class="tabs__btn" type="button" role="tab"
+                    id="tab-group" aria-controls="panel-group" aria-selected="false">Group Submitting</button>
+          </li>
+            </ul>
+
+            <div class="tabs__panels">
+
+          <div class="tabs__panel" id="panel-general" role="tabpanel" aria-labelledby="tab-general" tabindex="0">
+            <div class="accordion">
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What should a foreigner do if they did not receive the QR Code via email?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Please contact the Immigration Officer at the entry checkpoint.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">When submitting the TDAC at a Kiosk, can the QR Code be printed from the machine as proof?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>The system will send the submission details and QR Code to the foreigner's email only. For Kiosk submissions, foreigners can take a photo of the QR Code from the Digital Arrival Card.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Do flights that are technical landings or transit flights need to register for TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>No, TDAC submission is not required.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">How many entries can be submitted at once for a family TDAC submission?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>A maximum of 10 entries can be submitted per submission.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">How many airports have Kiosk installation points?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>There are 5 airports:</p>
+                    <ol>
+                      <li>Suvarnabhumi Airport</li>
+                      <li>Don Mueang Airport</li>
+                      <li>Phuket Airport</li>
+                      <li>Chiang Mai Airport</li>
+                      <li>Hat Yai Airport</li>
+                    </ol>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">After submitting the TDAC, I received the error: "Http failure response for submitId=mannhun94l03x9msk34: 429 OK" - What should I do?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Please refresh the page and try again.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">If you receive the error: "Http failure response for submitId=map40lqmqnd1p82j37; 0 Unknown Error" after submitting, please follow these steps:</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Please check if you are connected to the internet.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What is TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>The Thailand Digital Arrival Card [TDAC] is an online form that replaces the traditional paper-based arrival card for international travelers entering Thailand.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Where can I submit TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>To submit the Digital Arrival Card, foreigners can access the Immigration Bureau website URL : <a href="https://tdac.immigration.go.th">https://tdac.immigration.go.th</a></p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">How soon can I submit the Thailand Digital Arrival Card?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>The card should be submitted within 3 days in advance of arriving in Thailand (including the date of arrival).</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What information is required to complete TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <ul>
+                      <li>Passport details</li>
+                      <li>Flight number and arrival date</li>
+                      <li>Address in Thailand</li>
+                      <li>Travel purpose</li>
+                      <li>Health Declaration Information</li>
+                      <li>Email for Receiving the TDAC</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Who is required to submit TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>All non-Thai nationals are required to submit their traveling information prior to their arrival in the Kingdom of Thailand.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">How long is my TDAC valid?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Your TDAC is valid from the time you submit it until you arrive in Thailand. You can submit the form up to 72 hours before your entry.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Can I use the same TDAC for multiple entries?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>No, this Thailand Digital Arrival Card is only valid for one time use for travel on the expected date of arrival indicated. So, you must submit a new TDAC every time you enter Thailand.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Do children need TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, all travelers, including infants and children, are required to have a TDAC.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">I'm transiting through Thailand. Do I need TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>If you're not passing through immigration, a TDAC is not required. If you leave the airport, a TDAC is required.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">I'm arriving by land or sea. Do I need TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, all foreigners entering Thailand whether by land, air, or sea must submit a TDAC.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">I'm entering with visa-on-arrival. Can I still use TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, TDAC is compatible with all visa types, including visa-on-arrival and visa-exempt entries.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Do diplomatic passport holders need to fill out the TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, if they are non-Thai nationals.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Do crew need to submit a TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>No, TDAC is not required for crew.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What if I don't have a smartphone or internet access?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Upon arrival in Thailand, kiosks and internet Wi-Fi will be provided.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What if the website is unavailable?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>If you experience a website error, we recommend keeping a screenshot of the error message and contacting airport or immigration staff.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Is my data secure?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, TDAC complies with Thailand's Personal Data Protection Act (PDPA) and is only accessible to relevant immigration and border security authorities.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Is my data shared with other countries?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>No, data is not shared externally and is used only for Thai government border control purposes.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Will I get a reminder before my flight?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>TDAC does not send reminders.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">How long does it take to fill out TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Only about 3-5 minutes per person, if all information is ready.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What happens at immigration after I complete TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Completing the TDAC in advance helps facilitate a faster and more efficient immigration process upon arrival.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Is TDAC available in multiple languages?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, TDAC platform and instructions are available in multiple languages including English, Chinese, Japanese, Korean and Russian (depending on implementation stage).</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Where can I get help with TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>TDAC Website: <a href="https://tdac.immigration.go.th">https://tdac.immigration.go.th</a> for how to use system at link User Guide</p>
+                    <p>Email: <a href="/cdn-cgi/l/email-protection#0f6c60617b6e6c7b4f7b6b6e6c2166626266687d6e7b666061216860217b67"><span class="__cf_email__" data-cfemail="c7a4a8a9b3a6a4b387b3a3a6a4e9aeaaaaaea0b5a6b3aea8a9e9a0a8e9b3af">[email&#160;protected]</span></a></p>
+                    <p>Upon arrival: Contact airport or immigration staff</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Is TDAC an optional or mandatory information to submit?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>No, the TDAC is required for all non-Thai nationals traveling to Thailand to submit the information prior to entering the Kingdom of Thailand.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Is there any penalty for airlines if passengers submit incorrect information?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>No penalty for airlines. Passengers may be denied entry based on immigration discretion.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Will the traveler receive any notification alert regarding TDAC prior to their travel?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>TDAC System will not send notification or alert messages to the passenger entering Thailand.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Can TDAC be submitted multiple times?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, it can be submitted multiple times with the correct information. The system will display the most recently updated entry.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="tabs__panel" id="panel-submitting" role="tabpanel" aria-labelledby="tab-submitting" tabindex="0">
+            <div class="accordion">
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Do I need to print anything?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>No, you don't have to print it. Just download the document with the QR code after submitting or from your email, to show it on your phone or any device. But if you don't have a device with you, it's a good idea to print a copy just in case.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Can I submit TDAC for someone else?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, you may complete it for family members, children, or group travelers.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Can I save my progress and finish later?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Unfortunately, no, we recommend getting your info ready first, then completing the submission in one go.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">If there is a multiple submission for a single individual, which information would be considered valid?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>The system will consider only the most recent submission valid.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">In the event that TDAC had been submitted via Kiosk Machine, can the QR Code be used as proof of evidence for submission?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, you can take a picture of the QR code from the kiosk and download it from the email you received.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What if a traveler does not have any email address to submit TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>It is recommended to create an email address as it is the source data to receive TDAC information.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">How many individuals can submit TDAC at once if traveling in a family group?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>A maximum of 10 travelers can be submitted per application.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Can I check or retrieve my submission?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes! You can view your submitted details in the Thailand Digital Arrival Card you downloaded or received via email.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="tabs__panel" id="panel-updating" role="tabpanel" aria-labelledby="tab-updating" tabindex="0">
+            <div class="accordion">
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What if I make a mistake in my submission?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>You have two options:</p>
+                    <ol>
+                      <li>You can update any incorrect information using the "Update Arrival Card" function except for your Full Name, Passport Number, Nationality, and Date of Birth.</li>
+                      <li>If the information you want to change cannot be updated, we recommend submitting a new form with the correct details. The latest valid submission will be used.</li>
+                    </ol>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">What if my flight or hotel changes?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Your submission must be accurate and complete before your entry into Thailand. If anything needs to be corrected, you can update or submit a new form before your entry.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="tabs__panel" id="panel-group" role="tabpanel" aria-labelledby="tab-group" tabindex="0">
+            <div class="accordion">
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Can tour operators submit TDAC for group travelers?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, agents or tour leaders can submit.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Does a charter or incentive group need to submit TDAC?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, all foreigners entering Thailand must submit a TDAC.</p>
+                  </div>
+                </div>
+              </details>
+
+              <details class="accordion__item">
+                <summary class="accordion__q">
+                  <span class="accordion__q-text">Can a travel agency submit TDAC on behalf of their clients?</span>
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion__a">
+                  <div class="accordion__body">
+                    <p>Yes, if authorized by the clients and proper information is provided. Many travel companies offer the submission service for their clients.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================================
+             2) ประวัติการปรับปรุงระบบ 27 รุ่น เรียงใหม่ไปเก่า
+             ========================================================== -->
+        <section class="block" id="versions" aria-labelledby="versions-head">
+          <h2 class="chip" id="versions-head">
+            <img class="chip__icon" src="assets/img/airplane.png" alt="" width="30" height="30">
+            Version Update
+          </h2>
+
+          <h3 class="subhead">What's new in each version?</h3>
+
+          <div class="accordion accordion--release">
+
+            <!-- รุ่นล่าสุดกางค้างไว้ตั้งแต่เปิดหน้า ตามที่ผู้ใช้สั่ง 24 ส.ค. 2569
+                 ถ้ามีรุ่นใหม่กว่ามาแทรกข้างบน ให้ย้าย open ไปที่รุ่นใหม่นั้น -->
+            <details class="accordion__item" open>
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.11.00, November 19, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.09.00, September 17, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.08.00, August 13, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Batch File</p>
+                  <ul>
+                    <li>For the Batch File sent to the BDI agency, update the traPurpose field so that when the value is OTHER, additional details are appended after it. Also add 6 new data fields to be sent: occupation, countryResCode, cityResidence, countryBoardCode, accommType and createDateTime.</li>
+                  </ul>
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.07.01, July 30, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.07.00, July 20, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Fix the QR Code image in the system user guide video, in the 'About TDAC' section, on the 'How to submit?' page, at the 'Step to Submit' part, so that the QR Code can be scanned.</li>
+                    <li>Updated third-party libraries to fix known security vulnerabilities (CVEs) and improve overall system security.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.06.00, June 23, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.05.00, May 25, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Updated the Home page by disabling the User's Guide link for project tablets.</li>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.04.00, April 27, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.03.00, March 30, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2026.02.00, February 23, 2026</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.12.00, December 25, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.11.01, December 16, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">PDF</p>
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                  <p class="release__head">Arrival Card</p>
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved application software performance and stability.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.10.00, October 14, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Batch File</p>
+                  <ul>
+                    <li>Develop a Batch File for the Immigration Division (IT Center, Immigration) by adding the display of the traPurpose value at the end, and implementing data masking for the first name, middle name, last name, and passport number.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.09.00, September 29, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Added nationality code (three-letter) after the passport number in the PDF summary.</li>
+                    <li>Application Software Improvement.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Added nationality code (three-letter) after the passport number in the PDF summary.</li>
+                    <li>Application Software Improvement.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.07.00, July 31, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improve the address input field to allow up to 215 characters.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improve the address input field to allow up to 215 characters.</li>
+                    <li>Update the system to allow saving data when editing accommodation details (Province, District, Area, Sub-District, Sub-Area, Post Code, Address) without requiring the selection of the Type of Accommodation.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.06.00, June 30, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Visa number input supports special characters dash (-), slash (/), and space.</li>
+                    <li>City/State of Residence input supports special characters dash (-).</li>
+                    <li>Fixed the display of nationality/citizenship for the codes TWN, HKG, MAC, and ZWE.</li>
+                    <li>The Nationality/Citizenship search now supports terms like "CHN" and "CHI", displaying CHN: CHINESE, HKG: CHINESE - HONG KONG, and MAC: CHINESE - MACAO.</li>
+                    <li>Added information about the Tourist Police Bureau application.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Visa number input supports special characters dash (-), slash (/), and space.</li>
+                    <li>A warning has been added to the Trip Information preview if the arrival and departure dates are just one day apart, allowing users to review before saving.</li>
+                    <li>Improved Passport Number input to automatically convert to uppercase.</li>
+                    <li>City/State of Residence input supports special characters dash (-).</li>
+                    <li>Fixed the display of nationality/citizenship for the codes TWN, HKG, MAC, and ZWE.</li>
+                    <li>The Nationality/Citizenship search now supports terms like "CHN" and "CHI", displaying CHN: CHINESE, HKG: CHINESE - HONG KONG, and MAC: CHINESE - MACAO.</li>
+                    <li>Added information about the Tourist Police Bureau application.</li>
+                  </ul>
+                  <p class="release__head">PDF/Email</p>
+                  <ul>
+                    <li>Added information about the Tourist Police Bureau application.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.05.01, June 02, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improved City/State of Residence input to support the dash (-) character.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved City/State of Residence input to support the dash (-) character.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.05.00, May 28, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improved the functionality of Submit Arrival Card and Update Arrival Card to support lowercase input in the Address and Email fields.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved the functionality of Submit Arrival Card and Update Arrival Card to support lowercase input in the Address and Email fields.</li>
+                    <li>Enhanced the Update Arrival Card process by changing the search condition from Passport No. to Date of Arrival, and enabled editing of Passport No.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.04.05, May 07, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Application Software Improvement.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Application Software Improvement.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.04.04, May 07, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improve the display of Required/Optional indicators for the "District" and "Sub District" fields based on the selected Type of Accommodation in Thailand.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improve the display of Required/Optional indicators for the "District" and "Sub District" fields based on the selected Type of Accommodation in Thailand.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.04.03, May 03, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improve the display of Required/Optional indicators for the "District" and "Sub District" fields based on the selected Type of Accommodation in Thailand.</li>
+                    <li>Improve the input field for 'Flight No./Vehicle No.' in both arrival and departure sections to support up to 20 characters.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improve the input field for 'Flight No./Vehicle No.' in both arrival and departure sections to support up to 20 characters.</li>
+                  </ul>
+                  <p class="release__head">PDF/Email</p>
+                  <ul>
+                    <li>Improve the display of Accommodation Information on the TDAC document to accurately reflect the submitted data.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.04.02, April 30, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improved the display of multilingual text in the system.</li>
+                    <li>Updated the "Phone Number" field on the "Personal Information" page by adding a placeholder example.</li>
+                    <li>Improved the "City/State of Residence" field on the "Personal Information" page to support multilingual input.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved the display of multilingual text in the system.</li>
+                    <li>Updated the "Phone Number" field on the "Personal Information" page by adding a placeholder example.</li>
+                    <li>Improved the "City/State of Residence" field on the "Personal Information" page to support multilingual input.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.04.01, April 24, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Home</p>
+                  <ul>
+                    <li>Added a description under the IMPORTANT NOTICE section: "Foreign travelers are required to complete the Thailand Digital Arrival Card form no more than 3 days prior to their arrival in Thailand."</li>
+                  </ul>
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improved the Family Name field to allow entry of the Dash (-) symbol when no information is available.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved the display of 'Country/Territory of Residence' and 'Country/Territory where you Boarded' fields on the Preview page to show only the country name.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.04.00, April 18, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improved the Personal Information entry to automatically retrieve data from the passport by clicking the "Retrieve with Passport" button, then scanning the MRZ or uploading an MRZ image of the passport from the device.</li>
+                    <li>Improved the functionality of the "Preview" button to allow previewing of the information for individuals who have already been entered, without waiting for the final person to be completed, for cases where more than one person is entered.</li>
+                    <li>Added a "Clear" button to support the ability to cancel the "Mode of Travel" details in the Departure Information section that have already been entered.</li>
+                    <li>Improved the "Country/Territory of Residence" field to allow the entry of "THA" to display "THA: KINGDOM OF THAILAND" for easy selection.</li>
+                    <li>Changed the label for some country-related fields to add "/Territory" and reorganized the layout for better display.</li>
+                    <li>Improved the display format of country names for the fields "Country/Territory of Residence," "Country where you Boarded," and "Countries where you stayed within two weeks before arrival" to follow the format "COUNTRY_CODE: COUNTRY_NAME_EN," e.g., "USA: THE UNITED STATES OF AMERICA."</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved the editing of Accommodation Information, where editing or clicking the Restore icon on the Province/District, Area/Sub-District, or Sub-Area/Post Code fields will apply changes or restore all associated fields, while changes or restores applied to Post Code will only affect that specific field.</li>
+                    <li>Added a "Clear" button to support the ability to cancel the "Mode of Travel" details in the Departure Information section that have already been entered.</li>
+                    <li>Changed the label for some country-related fields to add "/Territory" and reorganized the layout for better display.</li>
+                    <li>Improved the display format of country names for the fields "Country/Territory of Residence," "Country where you Boarded," and "Countries where you stayed within two weeks before arrival" to follow the format "COUNTRY_CODE: COUNTRY_NAME_EN," e.g., "USA: THE UNITED STATES OF AMERICA."</li>
+                  </ul>
+                  <p class="release__head">PDF</p>
+                  <ul>
+                    <li>Changed the label for some country-related fields to add "/Territory" and reorganized the layout for better display.</li>
+                    <li>Changed the label name from "Flight No." to "Flight No./Vehicle No."</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.03.01, March 25, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Improved the system by adding an optional field for Departure Information in Trip Information section.</li>
+                    <li>Improved the Health Declaration section by making the Upload Certificate field optional.</li>
+                    <li>Improved the user interface by removing the tooltip from the Address field.</li>
+                    <li>Improved the Post Code field to automatically display a default value based on the selected province and district.</li>
+                    <li>Improved Slide Navigation to display only the sections that have been fully completed.</li>
+                    <li>Improved user control by adding a "Delete This Traveler" button for removing individual records.</li>
+                    <li>The List for the [Same as Previous Traveler] option now only shows the entry date into Thailand and the traveler's name for selection.</li>
+                    <li>Improved interface by renaming the [Next] button to [Preview] and the [Add] button to [Add Other Travelers]. These buttons will be hidden once the maximum number of travelers has been reached.</li>
+                    <li>Improved the Personal Information section by removing the requirement to input the Email Address.</li>
+                    <li>The system has been updated for additional protection in line with OWASP (Open Web Application Security Project) standards.</li>
+                    <li>Improved the Stepper button display by removing the [Previous] button from the Personal Information step and removing the [Continue] button from the Health Declaration step.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Improved the system by adding an optional field for Departure Information in Trip Information section.</li>
+                    <li>Improved the Health Declaration section by making the Upload Certificate field optional.</li>
+                    <li>Improved the display of the top message on the Preview page.</li>
+                    <li>Improved the user interface by removing the tooltip from the Address field.</li>
+                    <li>Improved the Post Code field to automatically display a default value based on the selected province and district.</li>
+                    <li>Improved the Personal Information section by removing the requirement to input the Email Address.</li>
+                    <li>The system has been updated for additional protection in line with OWASP (Open Web Application Security Project) standards.</li>
+                    <li>Improved the Personal Information page by removing the 'Previous' button.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.03.00, March 13, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <ul>
+                    <li>Enhance the system to improve protection in compliance with OWASP (Open Web Application Security Project).</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary class="accordion__q">
+                <span class="accordion__q-text">Release Version 2025.02.00, February 25, 2025</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="accordion__a">
+                <div class="accordion__body">
+                  <p class="release__head">Submit Arrival Card</p>
+                  <ul>
+                    <li>Application Software Improvement.</li>
+                  </ul>
+                  <p class="release__head">Update Arrival Card</p>
+                  <ul>
+                    <li>Application Software Improvement.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <p class="site-footer__contact mb-0">
+      <strong>CONTACT US</strong> : <a href="/cdn-cgi/l/email-protection#debdb1b0aabfbdaa9eaababfbdf0b7b3b3b7b9acbfaab7b1b0f0b9b1f0aab6"><span class="__cf_email__" data-cfemail="20434f4e5441435460544441430e494d4d4947524154494f4e0e474f0e5448">[email&#160;protected]</span></a>
+    </p>
+    <div class="site-footer__meta">
+      <div>COPYRIGHT 2025 Immigration Bureau | ALL RIGHTS RESERVED</div>
+      <div>User Guide Version 1.20 for Application Version 2026.11.00 ▪️ CONFIDENTIAL</div>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/tdac.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6ebe0cf2fd33128',t:'MTc5ODA3NjIxOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ebe0cf2fd33128',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"67e38621aca64727aeec728c9c225081","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

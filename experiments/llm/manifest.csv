@@ -1,0 +1,109 @@
+﻿kind,block,configuration,run,status,path,original_path,sha256
+reference,M,,,,M/prompt.txt,run1/ViGo_main_review/reference/ViGo_Основной_эксперимент_30_сценариев.txt,3cd42fc5dc172e1a8281d5054dccd1a087e3c8310bbc9acc0002269a86975e25
+reference,M,,,,M/tasks.json,run1/ViGo_main_review/reference/tasks_M01_M30.json,ed4cf0c2bf05d1a8e0e8d86e380b1fab8ecccedde5c042d342c3ed73abba68b2
+reference,M,,,,M/gold.json,run1/ViGo_main_review/reference/manual_gold_M01_M30.json,aeebe9a1b80e75718756149632fb4715d7f93e54d2984fa23a8a005b004cfb46
+reference,M,,,,M/rationales.json,run1/ViGo_main_review/reference/rationales_M01_M30.json,829c5e0e97e908a11cc50a657fa0b6a5a66018dce2e958049d3f081328651bbf
+reference,R,,,,R/prompt.txt,run1/ViGo_final_review/reference/ViGo_Финальное_сравнение_18_сценариев.txt,6e2287c531e38ef7972136de085109a86246b506e6de11dea0025227550dcda8
+reference,R,,,,R/tasks.json,run1/ViGo_final_review/reference/public_cases.json,70d4b81ee4d8268c2a9af681304703c948fe62532b2dbcda9948a0318c50b09d
+reference,R,,,,R/gold.json,run1/ViGo_final_review/reference/cases_and_gold.json,58cb26e19486885446450238c28a00d74aada2e211997492ec7739fbee78520f
+reference,C,,,,C/prompt.txt,run1/ViGo_complex_routes/ViGo_Комплексные_маршруты_16_сценариев.txt,b8a9c20eddc9c2a376f9a0f7146239eccece41ee20c4df3b1bda13f667b7a580
+reference,C,,,,C/tasks.json,run1/ViGo_complex_routes/public_cases.json,2c4fdaa037822c3b1e690eeac530e1e99055175a96ff5cfd7f9f4275c4064241
+reference,C,,,,C/gold.json,run1/ViGo_complex_routes/gold.json,3634b8a9dcc6a3dc1bca2c46e7efa853ae4e84887c3ad961a135fe6a6902ea7c
+reference,C,,,,C/sources.json,run1/ViGo_complex_routes/evidence/sources.json,2af2fbad48ae62b3b2dfb9a6245d98a298ea22f403b72e029aec962ec2c45e4b
+reference,E,,,,E/prompt.txt,run1/ViGo_full_extraction_review/reference/ViGo_Полные_тексты_для_LLM.txt,48436db404d37ae9d80db6f865bb935bcd9964aa2c051768d1a310f963e6fa90
+reference,E,,,,E/tasks.json,run1/ViGo_full_extraction_review/reference/diagnostic_cases.json,1357ad29f83f9f9a95e6f18a0b9bfb44fc50d1ce364171211b34af9cbc6822d0
+reference,E,,,,E/gold.json,run1/ViGo_full_extraction_review/reference/full_gold_rubric.json,4a403f25d6dd9a91a98be67283cd1c6493599afdcbcf71e3a470d5815b720b72
+reference,E,,,,E/config.json,run1/ViGo_full_extraction_review/reference/config.json,d0593dc3d146e8ac58cddae431848f421b6ef84642c4df33d576402821cfdbb7
+reference,E,,,,E/sources.json,run1/ViGo_full_extraction_review/reference/source_bundle.json,f44d499cc868273d5faa022a31dac9f835faa5d196cab8d463ae24c7f6d0979e
+response,M,ChatGPT 6.2 High,1,included,M/responses/chatgpt-high/run1.jsonl,run1/ViGo_main_review/raw_answers/chatgpt_6.2-high.jsonl,ae898c632817dc580a432ea2b1c046ae96343c955d144a2f5ae3101f8dadd19e
+response,M,ChatGPT Free (без мышления),1,included,M/responses/chatgpt-free/run1.jsonl,run1/ViGo_main_review/raw_answers/chatgpt_free.jsonl,226fbd51e18aefe54dec2a9942c91893f995baae67814feefa9508a428fe329b
+response,M,ChatGPT Free (мышление),1,included,M/responses/chatgpt-thinking/run1.jsonl,run1/ViGo_main_review/raw_answers/chatgpt_free_размышление.jsonl,079d0614927e924e34ebc02f69e4ce1fbd69d045c7fc47849ccb96ed6e48ef1b
+response,M,DeepSeek (мышление + поиск),1,included,M/responses/deepseek-thinking/run1.txt,run1/ViGo_main_review/raw_answers/deepsee_search-and-deepthink.txt,523dcf33bebee6daf738a1797d0e2ecafbf4764d538f4cbde01f366803bfc71b
+response,M,DeepSeek (без мышления и поиска; поздний режим уточнить),1,included,M/responses/deepseek/run1.txt,run1/ViGo_main_review/raw_answers/deepsee_without_search-and-deepthink(1).txt,6ba4971f37cba886fe573eaa01b00d7959d59a36038f9a89757eecc34a480ef3
+response,M,Gemini Auto,1,included,M/responses/gemini/run1.jsonl,run1/ViGo_main_review/raw_answers/gemini_auto.jsonl,4dae4c4674941d0da6ab706053a919e018f3358f5a5942d1ceaea82c1a73ebf0
+response,M,Claude 5.6 Sonnet,1,included,M/responses/claude/run1.jsonl,run1/ViGo_main_review/raw_answers/claude-5.6-sonnet-2.jsonl,8502e8936e37ffaec3825736d56ec163759f75147003b1e78b913be1edc5d456
+response,M,Алиса,1,included,M/responses/alisa/run1.jsonl,run1/ViGo_main_review/raw_answers/alisa-3.jsonl,f6b6e3fc1d46bade1444775ccc03bd8c89aa0914f8165261fef3c94955319eb6
+response,M,Grok Fast (flash в имени файла),1,included,M/responses/grok/run1.jsonl,run1/ViGo_main_review/raw_answers/grok-flash-3.jsonl,7808603c5a2e401c929a136d9f9c73784ff2a7023ab075efbaabc3515b7474d8
+response,M,Qwen 4 Max,1,included,M/responses/qwen/run1.txt,run1/ViGo_main_review/raw_answers/qwen-4.0max-2.txt,2067435a3c36e6ee2b246f4856b8137bd4642d727dad1da67ce354d4fddab71a
+response,M,ChatGPT Astra 6.3 Medium,1,excluded_configuration,M/responses/chatgpt-astra/run1.jsonl,run1/ViGo_main_review/raw_answers/answer.jsonl,c1b060fcdf4e5e7c0ff9de3c46d5509e97d244806369386b9e5c5824a63ed6a9
+response,R,ChatGPT 6.2 High,1,included,R/responses/chatgpt-high/run1.txt,run1/ViGo_final_review/raw_answers/chatgpt_6.2_high(1).txt,8f9e8f30c751a7293236cc5df27e6f63087c55262a7ad7d8745e5be7ddc3d499
+response,R,ChatGPT Free (без мышления),1,included,R/responses/chatgpt-free/run1.txt,run1/ViGo_final_review/raw_answers/chatgpt_free_without_thinking.txt,fd09b0aef097a03d5302684c895d23d09c9b35257308a888fe4495475aa60b59
+response,R,ChatGPT Free (мышление),1,included,R/responses/chatgpt-thinking/run1.txt,run1/ViGo_final_review/raw_answers/chatgpt_free_with_thinking.txt,8cce817bb1aa7db28bf4c353d2f97e558ebc74cbe715edef92ce3a12a74212e9
+response,R,DeepSeek (мышление + поиск),1,included,R/responses/deepseek-thinking/run1.txt,run1/ViGo_final_review/raw_answers/deepseek_with_thinking-search.txt,d0c0dab296d1f6ee9818236330efcd251eb5672596325283286e15759a352cf6
+response,R,DeepSeek (без мышления и поиска; поздний режим уточнить),1,included,R/responses/deepseek/run1.txt,run1/ViGo_final_review/raw_answers/deepseek_without_thinking-search.txt,8dea1bcdfcb8982f8f9d59724f5acf8e234010db72ffd7acb79e212b721ea226
+response,R,Gemini Auto,1,included,R/responses/gemini/run1.txt,run1/ViGo_final_review/raw_answers/gemini_auto(1).txt,7c7412b16b0c916fcd999f5e3e136da35d48b9d89076f7e197205febc81aee97
+response,R,Claude 5.6 Sonnet,1,included,R/responses/claude/run1.txt,run1/ViGo_final_review/raw_answers/claude-5.6-sonnet-3.txt,1df138b883569f44aea1608a5a54762e5efa109a2a073fc33393bca2c562fa40
+response,R,Алиса,1,included,R/responses/alisa/run1.txt,run1/ViGo_final_review/raw_answers/alisa-2.txt,c6cc90a22e1cf93ad4ae35848896e1ed5da22cdf288428ac9adec263bfbf83f3
+response,R,Grok Fast (flash в имени файла),1,included,R/responses/grok/run1.txt,run1/ViGo_final_review/raw_answers/grok-flash-2.txt,fa005c5c1235b334f830692f7de59d2ba40f5b44a522cb306b44168f62d41844
+response,R,Qwen 4 Max,1,included,R/responses/qwen/run1.txt,run1/ViGo_final_review/raw_answers/qwen-4.0max-3.txt,901813421dcf0d5919c7f64d34b5af4ab6ca13d3ce42eb7f445428dccfba942f
+response,C,ChatGPT 6.2 High,1,included,C/responses/chatgpt-high/run1.txt,run1/ViGo_complex_review/raw/chatgpt_6.2-high.txt,19e03612cd7ee18e5426f5fa054e1d3b3eda5dc070e76baf29d36fc5b5c94f50
+response,C,ChatGPT Free (мышление),1,included,C/responses/chatgpt-thinking/run1.txt,run1/ViGo_complex_review/raw/chatgpt_free_with_thinking(1).txt,a4f54d5eba8cf18b1f79bf3e3b2e0c79715e1adef99a973ec444c94b8e2cb23a
+response,C,ChatGPT Free (без мышления),1,included,C/responses/chatgpt-free/run1.txt,run1/ViGo_complex_review/raw/chatgpt_free_without_thinking(1).txt,5e6c34ed09695284071add7b73714d09e3bbbc091765f749e1308a5e174d8e0a
+response,C,DeepSeek (мышление + поиск),1,included,C/responses/deepseek-thinking/run1.txt,run1/ViGo_complex_review/raw/deepseek_with_thinking-and-search.txt,bc82de78306af8bddf0939bfe9622a0713d7c844e1df35385e4595f4087b4bc0
+response,C,DeepSeek (без мышления и поиска; поздний режим уточнить),1,included,C/responses/deepseek/run1.txt,run1/ViGo_complex_review/raw/deepseek_without_thinking-and-search.txt,830e67f546e94c17442a3dc6285175bad307bacbb28d5524446cc23c7dacc026
+response,C,Gemini Auto,1,included,C/responses/gemini/run1.txt,run1/ViGo_complex_review/raw/gemini_auto(2).txt,f2a9694a158d07f661b1cbc448f50755ea313bed98c5b8a99feacd11d8ef5eba
+response,C,Qwen 4 Max,1,included,C/responses/qwen/run1.txt,run1/ViGo_complex_review/raw/qwen-4max.txt,6715f55e794d05a38422dd11d5036a980b2ee0be1cd8d73613eb29ed7fdaf464
+response,C,Claude 5.6 Sonnet,1,included,C/responses/claude/run1.txt,run1/ViGo_complex_review/raw/claude-5.6-sonnet.txt,68c9e26547d6b1dde01c85f8381cfecdcc5b2b92aa9d154439f4ccdd38e2308b
+response,C,Алиса,1,included,C/responses/alisa/run1.txt,run1/ViGo_complex_review/raw/alisa.txt,d8570cb3606656f14d2c3fbffa3f07b65d8a94c57e317da52b43fe10383aa162
+response,C,Grok Fast (flash в имени файла),1,included,C/responses/grok/run1.txt,run1/ViGo_complex_review/raw/grok-flash-4.txt,d162acf89ece2a8472edaddaa4193dc8bc9980d7f3af43fd1858813b35470d31
+response,E,ChatGPT 6.2 High,1,included,E/responses/chatgpt-high/run1.txt,run1/ViGo_full_extraction_review/raw_answers/chatgpt_6.2_high.txt,e0b758f227928c4c3cf3847f9da4a275bba91613de81636a45de2d23d79bb5b3
+response,E,ChatGPT Free (без мышления),1,included,E/responses/chatgpt-free/run1.json,run1/ViGo_full_extraction_review/raw_answers/ViGo_extracted_rules_chatgpt_free_without_thinking.json,4b372e79350e9e2751845bc3e9d2cac9727a03ffca7a24d039c3bae84c9f8908
+response,E,ChatGPT Free (мышление),1,included,E/responses/chatgpt-thinking/run1.json,run1/ViGo_full_extraction_review/raw_answers/ViGo_rule_candidates_chatgpt_free_with_thinking.json,b83a80f76d6615a69ed01fc9b1bac8c875846b97cde3b0f6c20575c159b879de
+response,E,DeepSeek (мышление + поиск),1,included,E/responses/deepseek-thinking/run1.txt,run1/ViGo_full_extraction_review/raw_answers/deepseek_with_search-and-thinking.txt,f6c16faefd67e3d0d86192c1de2fd42d9b2fdb44e58001d06dde2f86c88fbfad
+response,E,DeepSeek (без мышления и поиска; поздний режим уточнить),1,included,E/responses/deepseek/run1.txt,run1/ViGo_full_extraction_review/raw_answers/deepseek_without_search-and-thinking.txt,c1a8dae7b7ba9c6bba2bbcc9d68d433bdf3ba6d173c70130bbf505e4a4855409
+response,E,Gemini Auto,1,included,E/responses/gemini/run1.txt,run1/ViGo_full_extraction_review/raw_answers/gemini_auto.txt,36699e701217e1c5a6eb23555546690f28e91c78fb6fd88c49519ae997fc0c82
+response,E,Claude 5.6 Sonnet,1,included,E/responses/claude/run1.txt,run1/ViGo_full_extraction_review/raw_answers/claude-5.6-sonnet-1.txt,994c8b16644b408a39afdcdcef984da50cda8f5d1c63f0fda68260f64b93a7e6
+response,E,Алиса,1,included,E/responses/alisa/run1.txt,run1/ViGo_full_extraction_review/raw_answers/alisa-1.txt,a885d500f08c11be8a6abf30ce34ee0a09c403240c04c9d32d63cf0bf98684ff
+response,E,Grok Fast (flash в имени файла),1,included,E/responses/grok/run1.txt,run1/ViGo_full_extraction_review/raw_answers/grok-flash-1.txt,2af809ba9e2ab50694776203e3b254e2062927e7b8d858f3e404db3ba0c7f028
+response,E,Qwen 4 Max,1,included,E/responses/qwen/run1.txt,run1/ViGo_full_extraction_review/raw_answers/qwen-4.0max-1.txt,a6d58285d32da8515a9eb5d90fa0d80c4de479e1d04a3486783af37571d36307
+response,E,ChatGPT 6.2 High,2,included,E/responses/chatgpt-high/run2.json,raw_run2/chatgpt-6.2-sol-high-1.json,e9ff9120acb60ab09cf6a18f7e00b4da22e4285dc5c3b6c8c16b3d4b64d655a0
+response,R,ChatGPT 6.2 High,2,included,R/responses/chatgpt-high/run2.json,raw_run2/chatgpt-6.2-sol-high-2.json,123291d7087901bb71cf990c73048d4c0e2e7a0f75c13b3902d46915b6e9a1c9
+response,M,ChatGPT 6.2 High,2,included,M/responses/chatgpt-high/run2.jsonl,raw_run2/chatgpt-6.2.sol-3.jsonl,9eb3319b3fbfb054ce3a333550402b6709dc3400eefd19b1fc1ac8ee07faf925
+response,C,ChatGPT 6.2 High,2,included,C/responses/chatgpt-high/run2.json,raw_run2/chatgpt-6.2-sol-4.json,2361927f8fd54abe26c405dfd98e379a2803397e74ef776ff1d629991f671e74
+response,E,ChatGPT Free (без мышления),2,included,E/responses/chatgpt-free/run2.txt,raw_run2/chatgpt-free_without_thinking-1.txt,64c7efe04dc622d369a8fad4af5847be1cadf0a73a5b42fc86d6f6a7fe9a9d0f
+response,R,ChatGPT Free (без мышления),2,included,R/responses/chatgpt-free/run2.txt,raw_run2/chatgpt-free_without_thinking-2.txt,9cd67a834c8c5da3d4dc957907c67f68589fba7312204440fdb49165f134731a
+response,M,ChatGPT Free (без мышления),2,included,M/responses/chatgpt-free/run2.jsonl,raw_run2/chatgpt-free_without_thinking-3.jsonl,ade5c5196bb3da816480246df8bc8be5258e45c72d4136485cd3742749dd831e
+response,C,ChatGPT Free (без мышления),2,included,C/responses/chatgpt-free/run2.txt,raw_run2/chatgpt-free_without_thinking-4.txt,8b8fbca291e6dac3ebeb0ac268913a42c7128673db537f9b2cf51ec0b5c0bbe4
+response,E,ChatGPT Free (мышление),2,included,E/responses/chatgpt-thinking/run2.txt,raw_run2/chatgpt-free_with_thinking-1.txt,df8583d77afd8bf890e03ec79a8130abbaed20c2fd40850f5e25b1a2709bbff9
+response,R,ChatGPT Free (мышление),2,included,R/responses/chatgpt-thinking/run2.txt,raw_run2/chatgpt-free_with_thinking-2.txt,8fa000aef897125cb07c6a6ae50d4544a91b8781b01cc44ef68cfc4afd06559e
+response,C,ChatGPT Free (мышление),2,included,C/responses/chatgpt-thinking/run2.txt,raw_run2/chatgpt-free_with_thinking-3.txt,2d1dc207fdd9774e2066a1ba5b5d14f9fe6e6c37e653de71eb6f4fb33bc74d81
+response,M,ChatGPT Free (мышление),2,included,M/responses/chatgpt-thinking/run2.jsonl,raw_run2/chatgpt_free_with_thinking-4.jsonl,61a18fc26f5bcdee25fc9409e245a5d21c4e3edb3725a93e93612c1a249c3b57
+response,E,DeepSeek (мышление + поиск),2,included,E/responses/deepseek-thinking/run2.txt,raw_run2/deepseek-with_thinking-and-search-1.txt,19bb3890f96897c763839ee263afb8ae2a5fd7b5b109c75faa753f09387fad0b
+response,R,DeepSeek (мышление + поиск),2,equivalent_duplicate,R/responses/deepseek-thinking/run2.txt,raw_run2/deepseek-with_thinking-and-search-2.txt,74793782c170d9ce072b58fb8a79c00a967cc676660f619def12baab33d88d99
+response,R,DeepSeek (мышление + поиск),2,equivalent_duplicate,R/responses/deepseek-thinking/run2_2.txt,raw_run2/deepseek-with_thinking-and-search-3.txt,1a400485051beee4eeacbfe1e27f8225bbbf8f729e7c437317916758ac5db6f8
+response,M,DeepSeek (мышление + поиск),2,included,M/responses/deepseek-thinking/run2.txt,raw_run2/deepseek-with_thinking-and-search-4.txt,a4ce418851edc1297151d9d6baabb0e4b6a55281e80fb067c7b8b84711a6e334
+response,E,DeepSeek (без мышления и поиска; поздний режим уточнить),2,included,E/responses/deepseek/run2.json,raw_run2/deepseek_without_search-and-thinking-1.json,f539a37960e230efcf045885595f47335e305bbb70fe57ac20d26e55e8a2aa15
+response,R,DeepSeek (без мышления и поиска; поздний режим уточнить),2,included,R/responses/deepseek/run2.json,raw_run2/deepseek_without_search-and-thinking-2.json,47478dafde882c4ce8c0b2506e27952960da25b7c83dc151ab69fe6c51dc1a66
+response,C,DeepSeek (без мышления и поиска; поздний режим уточнить),2,included,C/responses/deepseek/run2.json,raw_run2/deepseek_without_search-and-thinking-3.json,d7fa8765b351ab6f6a3ea0b0cc783144f298b938405ff05b3d7f133017c6c326
+response,M,DeepSeek (без мышления и поиска; поздний режим уточнить),2,included,M/responses/deepseek/run2.txt,raw_run2/deepseek_without_search-and-thinking-4.txt,96e408afc14f80c3575bc825605dfc8024610b260c362871fd9b837b44e5c9e6
+response,E,Gemini Auto,2,included,E/responses/gemini/run2.txt,raw_run2/gemini-auto-1.txt,6b4ceafd88b91b2118ebe2b963451f05c0b5c0c810060728c0f6edb87a915933
+response,R,Gemini Auto,2,included,R/responses/gemini/run2.txt,raw_run2/gemini-auto-2.txt,cb6251b55dacce5d019db46de7a2ba64827f636d6d4d251c6bce294ff4c61872
+response,M,Gemini Auto,2,included,M/responses/gemini/run2.txt,raw_run2/gemini-auto-3.txt,5efd93883978211da33245a2c715e74d5e638aaaaba6f1084ea1e4d2053c2968
+response,C,Gemini Auto,2,included,C/responses/gemini/run2.txt,raw_run2/gemini-auto-4.txt,b1b4c93e01a7d49aa7802da54e8e12acf899a5457a423e7b1b1505a520c05380
+response,E,Claude 5.6 Sonnet,2,included,E/responses/claude/run2.txt,raw_run2/claude-5.6-sonnet-1(1).txt,ce9edd1f540434fe3a725a34c51fea5a5986013bbaa730a0793981c00b19c60c
+response,C,Claude 5.6 Sonnet,2,excluded_invalid_envelope,C/responses/claude/run2.txt,raw_run2/claude-5.6-sonnet-2.txt,e73fc9c08ab26b92cbda2e0f3245632bc931fae0f514ac1097d042c85b2d0450
+response,M,Claude 5.6 Sonnet,2,included,M/responses/claude/run2.jsonl,raw_run2/clause-5.6-sonnet-3.jsonl,e2ddd0c62488b0e49b684723e0ff94e1cde13bf646cfba6203d7bfe7fef206f6
+response,R,Claude 5.6 Sonnet,2,included,R/responses/claude/run2.txt,raw_run2/claude-5.6-sonnet-4.txt,f9b2e03d3261eb75942dd0ce26068a49756528ab9d0dab83e3caf48421b8d1c9
+response,M,Алиса,2,included,M/responses/alisa/run2.txt,raw_run2/alisa-1,5cfd2634128429bd7cb345894fdd6be3bc634d4103c6e3e73884080e6ed0afcd
+response,C,Алиса,2,included,C/responses/alisa/run2.json,raw_run2/alisa-2.json,dfa4a5edccaa77e78e688aad9672a0102db3cc190288fb4896ac3adc430c155b
+response,R,Алиса,2,included,R/responses/alisa/run2.json,raw_run2/alisa-3.json,c8ecb385f088742448255c9d92b3c66eff0b398caae9a619342bea65ada6f12e
+response,E,Алиса,2,included,E/responses/alisa/run2.json,raw_run2/alisa-4.json,da7f786e445afd62ff1be7fd5d5347753cd65614c817eddbf280449cae4ee7b1
+response,E,Grok Fast (flash в имени файла),2,included,E/responses/grok/run2.txt,raw_run2/grok-flash-1(1).txt,bfceb0be2e1e1bdd4eff9a6877c0684db7495321eaa59a5ec23f6a26be5c2657
+response,R,Grok Fast (flash в имени файла),2,included,R/responses/grok/run2.txt,raw_run2/grok-flash-2(1).txt,87fe7cd79283f94b6765c180341a713252cb440c40f6921cb71a34c3f5f8fa03
+response,M,Grok Fast (flash в имени файла),2,included,M/responses/grok/run2.jsonl,raw_run2/grok-falsh-3.jsonl,24d40fda0372e4b674fab018581b7cfdae53d94abcab49465b6c5d50dbfe53f0
+response,C,Grok Fast (flash в имени файла),2,included,C/responses/grok/run2.txt,raw_run2/grok-flash-4(1).txt,840f68dce4ac91a3b7a596f9207a59a30fcb3d824d156e7527a3113dcf3fba23
+response,E,Qwen 4 Max,2,included,E/responses/qwen/run2.txt,raw_run2/qwen-4.0max-thinking-1.txt,8b17e4557ff77a7f708f137f8bc808c5aab3212b54afa75d6257afaf565e27b0
+response,R,Qwen 4 Max,2,included,R/responses/qwen/run2.txt,raw_run2/qwen-4.0max-thinking-2.txt,8cae2a6c743344225427a2c9335d822d06c596699f857c0b1c372074b8092e7f
+response,M,Qwen 4 Max,2,included,M/responses/qwen/run2.txt,raw_run2/qwen-4.0max-thinking-3.txt,571c939c09007c13016a11190d4670f10075644e410375cb3aa2e0bbb145e707
+response,C,Qwen 4 Max,2,included,C/responses/qwen/run2.txt,raw_run2/qwen-4.0max-thinking-4.txt,76210f010739391f761f39566035c0af50435cbc768018c6b1d795e0eef44c10
+response,C,DeepSeek (мышление + поиск),2,included,C/responses/deepseek-thinking/run2.txt,raw_run2/deepseek-th-s.txt,912b13b1fd38d325e4bfc0f76112900d27caf5e7dd4a5b59046210a0c745970f
+response,C,Claude 5.6 Sonnet,3,selected_followup,C/responses/claude/run3.json,raw_extra/ViGo_answers_C01-C16.json,459b78c254f608f1413466bd416534459cb32418427ec370db9e674a20647a93
+result,all,,,,results/paired_metrics.csv,results/paired_metrics.csv,a5a134a0a801f35f28bedd56db128009137cc88996005869fa158a3987e5e7f7
+result,all,,,,results/agreement.csv,results/agreement.csv,2d051fe49b8c8c4a62680ef7aebe1088ea148f665f4bfe5b33212c92c8863dfc
+result,all,,,,results/item_comparison.csv,results/item_comparison.csv,982044aa02d70830d863dc46c69d51826d46b0b6c1b7c63017f258a64cf8f34f
+result,all,,,,results/claude_C_all_attempts.json,results/claude_C_all_attempts.json,9488762faa676714e0c3d58ada02be509e0a19b24c70056df4f10ba021f71967
+result,all,,,,results/claude_C_envelope_diagnostic.json,results/claude_C_envelope_diagnostic.json,c0e02299f2a6c7459445c1cb3256a20b914703890e228fac7f4d2ad85eccfdb5
+result,M,,,,M/wego.jsonl,run1/ViGo_main_review/results/vigo.jsonl,63bb5aa1f8e8ff322e56fb71e36d19c530bb1f0bcb523eccb4b934cd034061a0
+result,R,,,,R/wego.json,run1/ViGo_final_review/reference/results/vigo_reference_results.json,2f8888752e5211986e3535954c66504bba98cac6c5396ed9b3b20f3560245425
+result,C,,,,C/wego.json,run1/ViGo_complex_routes/results/vigo_results.json,98c4946714c7d3a44472a5d72420d36c4688ca751b2d05d942a1da8641b000e7
+reference,R,,,,R/sources.json,run1/ViGo_final_review/reference/evidence/sources.json,3e491614c6373501c080334e5407c8b1382104a0552e0992d2d22664c4f69ec9

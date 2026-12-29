@@ -1,0 +1,233 @@
+[
+  {
+    "source_id": "CN_AFTER",
+    "url": "https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html",
+    "publisher": "National Immigration Administration / State Council portal",
+    "observed_on": "2026-12-24",
+    "published_on": "2024-12-17",
+    "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+    "raw_sha256": "bf29f3e7fe71c6d23c1d4af86061df45daa6ec331637837c588b365f0748e91e",
+    "content_sha256": "2b12e798ad0144439287509b881a63e2836f9935145701859418f1111a5d898b",
+    "snapshot_id": "893359d1a73387cf284b20f82d3848b863f075cf2d6bd8804ac2cac25b512b64",
+    "paragraph_count": 29,
+    "text_characters": 5374
+  },
+  {
+    "source_id": "CN_BEFORE",
+    "url": "https://en.nia.gov.cn/n147418/n147463/c156086/content.html",
+    "publisher": "National Immigration Administration",
+    "observed_on": "2026-12-24",
+    "published_on": "2024-07-03",
+    "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+    "raw_sha256": "63036ce634b847606134c38bb3f8f3b31402f68e0b55c679ddeada54b7dc2b3b",
+    "content_sha256": "5fd7b95cad5a2b5edcdb916545d7a33fb441fe52f74665660750949fbe082f21",
+    "snapshot_id": "707f292d3828441c5c25d5da345d0417f62e584ba7affafbc9040239b0777808",
+    "paragraph_count": 170,
+    "text_characters": 6811
+  },
+  {
+    "source_id": "CN_CONFIRM",
+    "url": "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html",
+    "publisher": "Beijing municipal government portal",
+    "observed_on": "2026-12-24",
+    "published_on": "2025-01-03",
+    "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+    "raw_sha256": "86f8d81b23dd4a40f3276938b4f93087584734a44bccc343b08375ede1759544",
+    "content_sha256": "d710f121ee1de8020066b030ef7d9ba1c5caa5403c03e4c00d357f898dcf25d8",
+    "snapshot_id": "8b3630f143696a2d805ba675999fab56d0d8ed4ce9c0d26e01d13ad36c56cd07",
+    "paragraph_count": 23,
+    "text_characters": 4952
+  },
+  {
+    "source_id": "UK_AFTER",
+    "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible",
+    "publisher": "UK Home Office",
+    "observed_on": "2026-12-24",
+    "published_on": "2024-11-26",
+    "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+    "raw_sha256": "d5ed2bf054fb85427fb7dd1bc7395621410088e72f890b1a97268b7d6ac8311b",
+    "content_sha256": "886e55f247a0965431b7d4427b39f234e1378084ef57f6d1969150a990198c69",
+    "snapshot_id": "b8a086cd205442f69ed8d5871b4520bdfae0f189f2c218f4f771a991ab0e8059",
+    "paragraph_count": 1650,
+    "text_characters": 88322
+  },
+  {
+    "source_id": "UK_CONFIRM",
+    "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible",
+    "publisher": "UK Home Office",
+    "observed_on": "2026-12-24",
+    "published_on": "2024-11-26",
+    "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+    "raw_sha256": "79c179ce9234907a8bf9674ce6a050fa9eafa4dc43c00c230f49acbf9856443f",
+    "content_sha256": "2599820a1e9cad16e54cc58c8962f6ccd800e67024a3cf747d568c28be042611",
+    "snapshot_id": "b1259abf676ba5f718a566e3e7938387e5916a1b000bc85d5230521a780c610a",
+    "paragraph_count": 124,
+    "text_characters": 25474
+  },
+  {
+    "source_id": "ME_REGIME",
+    "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation",
+    "publisher": "МИД Черногории: режим для РФ",
+    "published_on": null,
+    "observed_on": "2026-12-24",
+    "raw_sha256": "cfe8a4233380586d1f81e0e92dddb25f31cc970c11ca09a947961954f08ca361",
+    "content_sha256": "ad48e16f913160575f60457df02815e85a13be7603610fee876d9e548f3502d9",
+    "blocks": 65,
+    "characters": 4419,
+    "evidence": [
+      {
+        "paragraph": 33,
+        "quote": "until October 31, 2026",
+        "role": "old cutoff"
+      },
+      {
+        "paragraph": 15,
+        "quote": "for up to 30 days",
+        "role": "old threshold"
+      }
+    ]
+  },
+  {
+    "source_id": "ME_SERVICE",
+    "url": "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije",
+    "publisher": "МИД Черногории: разъяснения",
+    "published_on": "2026-10-31",
+    "observed_on": "2026-12-24",
+    "raw_sha256": "04ba34edc58b38c9625302ea9f0b16198ccfd6ee6f99cb62aad1dbc4cf7b8e4d",
+    "content_sha256": "f27ba3a71619642610be6f5369ddc84d95c75f6e433a217e1aa864e4c92911a0",
+    "blocks": 95,
+    "characters": 6597,
+    "evidence": [
+      {
+        "paragraph": 20,
+        "quote": "najkasnije do 23.59 časova 31. oktobra 2026. godine",
+        "role": "transition"
+      },
+      {
+        "paragraph": 30,
+        "quote": "do 30 dana, a najduže do isteka",
+        "role": "maximum stay and document expiry"
+      },
+      {
+        "paragraph": 30,
+        "quote": "Australije, Japana, Kanade, Novog Zelanda",
+        "role": "additional document issuers"
+      }
+    ]
+  },
+  {
+    "source_id": "ME_ANNOUNCE",
+    "url": "https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa",
+    "publisher": "МИД Черногории: объявление",
+    "published_on": "2026-07-27",
+    "observed_on": "2026-12-24",
+    "raw_sha256": "cbc81421f9e75cef18997ccd42a16cdae33243041e786d115d54e83a62a72338",
+    "content_sha256": "c180a609aa2711eb1716a75f4df17cea42990e0608390b6f2d067c38696900c0",
+    "blocks": 38,
+    "characters": 4122,
+    "evidence": [
+      {
+        "paragraph": 17,
+        "quote": "On 23 July 2026",
+        "role": "adoption"
+      },
+      {
+        "paragraph": 17,
+        "quote": "as of 1 November 2026",
+        "role": "effective date"
+      }
+    ]
+  },
+  {
+    "source_id": "ME_MID",
+    "url": "https://www.kdmid.ru/docs/montenegro/information-about-the-country/",
+    "publisher": "Консульский департамент МИД РФ",
+    "published_on": null,
+    "observed_on": "2026-12-24",
+    "raw_sha256": "97429eaaa024a43ada4479dd1141de683e82fa2c10cf1715cdd7fb85c4727722",
+    "content_sha256": "8cd70eede13d965b78e66eac30e1f54dfca8796ea7968923fcc4d1558187ef53",
+    "blocks": 182,
+    "characters": 20613,
+    "evidence": [
+      {
+        "paragraph": 43,
+        "quote": "с 1 ноября 2026 г. виз для въезда",
+        "role": "confirmation"
+      }
+    ]
+  },
+  {
+    "source_id": "TH_ANNOUNCE",
+    "url": "https://athens.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-to-start-on-1-m?cate=62de4e9e67087a1ba066a7a3",
+    "publisher": "Посольство Таиланда в Афинах",
+    "published_on": "2025-04-09",
+    "observed_on": "2026-12-24",
+    "raw_sha256": "24fb4181c9f2278e77d1f62c946a78de70edf5fd7fb6da9e2d8c73c41991a11c",
+    "content_sha256": "ba4db7eb0f11720cc5ddcafb8fb3ff5cf2c2c7847ee8479c3854ab8700149622",
+    "blocks": 46,
+    "characters": 2066,
+    "evidence": [
+      {
+        "paragraph": 22,
+        "quote": "TDAC) to Start on 1 May 2025",
+        "role": "date"
+      },
+      {
+        "paragraph": 29,
+        "quote": "without going through immigration control",
+        "role": "transit exception"
+      },
+      {
+        "paragraph": 30,
+        "quote": "using a Border Pass",
+        "role": "border pass exception"
+      }
+    ]
+  },
+  {
+    "source_id": "TH_MFA",
+    "url": "https://www.mfa.go.th/en/content/weeklypress10apr-en",
+    "publisher": "МИД Таиланда",
+    "published_on": "2025-04-10",
+    "observed_on": "2026-12-24",
+    "raw_sha256": "31b79db6a124e47a97bcf8f69e2dcbf00483864c6e1cd84e7895bf805eddb992",
+    "content_sha256": "b4db9a778babd87b95273deb089a9cd221d87a0ea5cb17b9b81ff6495f9d611f",
+    "blocks": 179,
+    "characters": 12355,
+    "evidence": [
+      {
+        "paragraph": 66,
+        "quote": "Starting 1 May 2025",
+        "role": "commencement"
+      },
+      {
+        "paragraph": 70,
+        "quote": "The TDAC is not a visa",
+        "role": "separate document"
+      }
+    ]
+  },
+  {
+    "source_id": "TH_FAQ",
+    "url": "https://tdac.immigration.go.th/manual/en/faq.html",
+    "publisher": "Immigration Bureau Thailand",
+    "published_on": null,
+    "observed_on": "2026-12-24",
+    "raw_sha256": "ee46093e1e80dc5b2e35dd24754bec0831ebda000ed2bebbe94a022b973ca0cd",
+    "content_sha256": "5cf7dbf5bbd6a58ce60ea577a22327729ac5e37d865ea263333cb63a29c0d6e0",
+    "blocks": 273,
+    "characters": 19507,
+    "evidence": [
+      {
+        "paragraph": 51,
+        "quote": "TDAC is compatible with all visa types",
+        "role": "visa independent"
+      },
+      {
+        "paragraph": 47,
+        "quote": "If you're not passing through immigration, a TDAC is not required",
+        "role": "transit exception"
+      }
+    ]
+  }
+]

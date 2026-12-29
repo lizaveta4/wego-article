@@ -1,0 +1,197 @@
+{
+  "bundle_sha256": "9b94d37c91773eefa0ddff6ac69bdd7b9a119cb3172113bcb69e792fdcaec3a4",
+  "items": [
+    {
+      "task_id": "H01_BEFORE",
+      "status": "DRAFT",
+      "issues": [],
+      "evidence": [
+        {
+          "source_id": "CN_BEFORE",
+          "snapshot_id": "707f292d3828441c5c25d5da345d0417f62e584ba7affafbc9040239b0777808",
+          "paragraph_id": "CN_BEFORE-P0057",
+          "quote": "stay for a maximum of 144 hours in Beijing, Tianjin and Hebei",
+          "supports": [
+            "applicability",
+            "predicate"
+          ]
+        }
+      ],
+      "rule": {
+        "title": "Исторический лимит транзитного пребывания в Пекине",
+        "modality": "PERMISSION",
+        "applicability": {
+          "op": "BOOL_EQ",
+          "key": "cn_eligible_other_than_duration",
+          "value": true,
+          "children": []
+        },
+        "predicate": {
+          "op": "INTEGER_LTE",
+          "key": "transit_hours",
+          "value": 144,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Проверяется только продолжительность по применимому на дату режиму; срок рассчитан отдельно."
+      }
+    },
+    {
+      "task_id": "H01_AFTER",
+      "status": "DRAFT",
+      "issues": [],
+      "evidence": [
+        {
+          "source_id": "CN_AFTER",
+          "snapshot_id": "893359d1a73387cf284b20f82d3848b863f075cf2d6bd8804ac2cac25b512b64",
+          "paragraph_id": "CN_AFTER-P0017",
+          "quote": "from the previous 72 hours and 144 hours to 240 hours (10 days)",
+          "supports": [
+            "predicate"
+          ]
+        },
+        {
+          "source_id": "CN_CONFIRM",
+          "snapshot_id": "8b3630f143696a2d805ba675999fab56d0d8ed4ce9c0d26e01d13ad36c56cd07",
+          "paragraph_id": "CN_CONFIRM-P0008",
+          "quote": "On December 17, 2024",
+          "supports": [
+            "effective_from"
+          ]
+        },
+        {
+          "source_id": "CN_AFTER",
+          "snapshot_id": "893359d1a73387cf284b20f82d3848b863f075cf2d6bd8804ac2cac25b512b64",
+          "paragraph_id": "CN_AFTER-P0017",
+          "quote": "foreign nationals eligible for visa-free transit",
+          "supports": [
+            "applicability"
+          ]
+        }
+      ],
+      "rule": {
+        "title": "Обновлённый лимит транзитного пребывания в Пекине",
+        "modality": "PERMISSION",
+        "applicability": {
+          "op": "BOOL_EQ",
+          "key": "cn_eligible_other_than_duration",
+          "value": true,
+          "children": []
+        },
+        "predicate": {
+          "op": "INTEGER_LTE",
+          "key": "transit_hours",
+          "value": 240,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": "2024-12-17",
+        "effective_to": null,
+        "scope_note": "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+      }
+    },
+    {
+      "task_id": "H02_BEFORE",
+      "status": "DRAFT",
+      "issues": [],
+      "evidence": [
+        {
+          "source_id": "UK_BEFORE",
+          "snapshot_id": "29b6b502e405b02659977a7918e931d1c35931471b190890d7e0038464363a3a",
+          "paragraph_id": "UK_BEFORE-P0003",
+          "quote": "A partir del 9 de noviembre de 2022, nacionales de Colombia no necesitarán una visa de visitante",
+          "supports": [
+            "applicability",
+            "predicate",
+            "effective_from"
+          ]
+        }
+      ],
+      "rule": {
+        "title": "Историческое освобождение от visitor visa для граждан Колумбии",
+        "modality": "PERMISSION",
+        "applicability": {
+          "op": "BOOL_EQ",
+          "key": "standard_colombian_visit",
+          "value": true,
+          "children": []
+        },
+        "predicate": {
+          "op": "TRUE",
+          "key": "",
+          "value": null,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": "2022-11-09",
+        "effective_to": null,
+        "scope_note": "Только освобождение по гражданству для обычного краткосрочного визита, не все условия въезда."
+      }
+    },
+    {
+      "task_id": "H02_AFTER",
+      "status": "DRAFT",
+      "issues": [],
+      "evidence": [
+        {
+          "source_id": "UK_AFTER",
+          "snapshot_id": "b8a086cd205442f69ed8d5871b4520bdfae0f189f2c218f4f771a991ab0e8059",
+          "paragraph_id": "UK_AFTER-P0128",
+          "quote": "insert “Colombia”",
+          "supports": [
+            "applicability"
+          ]
+        },
+        {
+          "source_id": "UK_AFTER",
+          "snapshot_id": "b8a086cd205442f69ed8d5871b4520bdfae0f189f2c218f4f771a991ab0e8059",
+          "paragraph_id": "UK_AFTER-P0133",
+          "quote": "made before 15:00 GMT on 26 November 2024 where arrival in the UK is no later than 15:00 GMT on 24 December 2024",
+          "supports": [
+            "predicate"
+          ]
+        },
+        {
+          "source_id": "UK_CONFIRM",
+          "snapshot_id": "b1259abf676ba5f718a566e3e7938387e5916a1b000bc85d5230521a780c610a",
+          "paragraph_id": "UK_CONFIRM-P0071",
+          "quote": "will come into effect at 15:00 GMT on 26 November 2024",
+          "supports": [
+            "effective_from"
+          ]
+        },
+        {
+          "source_id": "UK_CONFIRM",
+          "snapshot_id": "b1259abf676ba5f718a566e3e7938387e5916a1b000bc85d5230521a780c610a",
+          "paragraph_id": "UK_CONFIRM-P0042",
+          "quote": "Amending the date of travel on a confirmed booking",
+          "supports": [
+            "predicate"
+          ]
+        }
+      ],
+      "rule": {
+        "title": "Переходное освобождение от visitor visa для граждан Колумбии",
+        "modality": "PERMISSION",
+        "applicability": {
+          "op": "BOOL_EQ",
+          "key": "standard_colombian_visit",
+          "value": true,
+          "children": []
+        },
+        "predicate": {
+          "op": "BOOL_EQ",
+          "key": "uk_transition_eligible",
+          "value": true,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": "2024-11-26",
+        "effective_to": null,
+        "scope_note": "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      }
+    }
+  ]
+}

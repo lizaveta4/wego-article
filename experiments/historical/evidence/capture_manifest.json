@@ -1,0 +1,85 @@
+{
+  "bundle_sha256": "9b94d37c91773eefa0ddff6ac69bdd7b9a119cb3172113bcb69e792fdcaec3a4",
+  "sources": [
+    {
+      "source_id": "CN_AFTER",
+      "url": "https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html",
+      "publisher": "National Immigration Administration / State Council portal",
+      "observed_on": "2026-12-24",
+      "published_on": "2024-12-17",
+      "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+      "raw_sha256": "bf29f3e7fe71c6d23c1d4af86061df45daa6ec331637837c588b365f0748e91e",
+      "content_sha256": "2b12e798ad0144439287509b881a63e2836f9935145701859418f1111a5d898b",
+      "snapshot_id": "893359d1a73387cf284b20f82d3848b863f075cf2d6bd8804ac2cac25b512b64",
+      "paragraph_count": 29,
+      "text_characters": 5374
+    },
+    {
+      "source_id": "CN_BEFORE",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c156086/content.html",
+      "publisher": "National Immigration Administration",
+      "observed_on": "2026-12-24",
+      "published_on": "2024-07-03",
+      "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+      "raw_sha256": "63036ce634b847606134c38bb3f8f3b31402f68e0b55c679ddeada54b7dc2b3b",
+      "content_sha256": "5fd7b95cad5a2b5edcdb916545d7a33fb441fe52f74665660750949fbe082f21",
+      "snapshot_id": "707f292d3828441c5c25d5da345d0417f62e584ba7affafbc9040239b0777808",
+      "paragraph_count": 170,
+      "text_characters": 6811
+    },
+    {
+      "source_id": "CN_CONFIRM",
+      "url": "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html",
+      "publisher": "Beijing municipal government portal",
+      "observed_on": "2026-12-24",
+      "published_on": "2025-01-03",
+      "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+      "raw_sha256": "86f8d81b23dd4a40f3276938b4f93087584734a44bccc343b08375ede1759544",
+      "content_sha256": "d710f121ee1de8020066b030ef7d9ba1c5caa5403c03e4c00d357f898dcf25d8",
+      "snapshot_id": "8b3630f143696a2d805ba675999fab56d0d8ed4ce9c0d26e01d13ad36c56cd07",
+      "paragraph_count": 23,
+      "text_characters": 4952
+    },
+    {
+      "source_id": "UK_AFTER",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible",
+      "publisher": "UK Home Office",
+      "observed_on": "2026-12-24",
+      "published_on": "2024-11-26",
+      "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+      "raw_sha256": "d5ed2bf054fb85427fb7dd1bc7395621410088e72f890b1a97268b7d6ac8311b",
+      "content_sha256": "886e55f247a0965431b7d4427b39f234e1378084ef57f6d1969150a990198c69",
+      "snapshot_id": "b8a086cd205442f69ed8d5871b4520bdfae0f189f2c218f4f771a991ab0e8059",
+      "paragraph_count": 1650,
+      "text_characters": 88322
+    },
+    {
+      "source_id": "UK_BEFORE",
+      "url": "https://www.gov.uk/government/news/el-reino-unido-elimina-visas-de-visitante-para-nacionales-de-colombia.es-419",
+      "publisher": "British Embassy Bogotá",
+      "observed_on": "2026-12-24",
+      "published_on": "2022-10-20",
+      "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+      "raw_sha256": "50a13012b1bad265e1bdf8299dd333f620dfe6fd11306e7257b5e73742502d66",
+      "content_sha256": "62af8b5f3bdec69653719919023a87d1c720a427353b881f18f3e8712ba6763c",
+      "snapshot_id": "29b6b502e405b02659977a7918e931d1c35931471b190890d7e0038464363a3a",
+      "paragraph_count": 22,
+      "text_characters": 2416
+    },
+    {
+      "source_id": "UK_CONFIRM",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible",
+      "publisher": "UK Home Office",
+      "observed_on": "2026-12-24",
+      "published_on": "2024-11-26",
+      "capture_method": "HTTP_CAPTURE_HISTORICAL_PUBLICATION",
+      "raw_sha256": "79c179ce9234907a8bf9674ce6a050fa9eafa4dc43c00c230f49acbf9856443f",
+      "content_sha256": "2599820a1e9cad16e54cc58c8962f6ccd800e67024a3cf747d568c28be042611",
+      "snapshot_id": "b1259abf676ba5f718a566e3e7938387e5916a1b000bc85d5230521a780c610a",
+      "paragraph_count": 124,
+      "text_characters": 25474
+    }
+  ],
+  "historical_publications_captured_now": true,
+  "not_archived_same_url_snapshots": true
+}

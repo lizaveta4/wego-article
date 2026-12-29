@@ -1,0 +1,2431 @@
+[
+  {
+    "id": "CN01",
+    "policy_id": "H01",
+    "date": "2024-12-16",
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "actual": "PERMISSION_CONDITIONS_MET",
+    "match": true,
+    "old_only_catalog_result": "PERMISSION_CONDITIONS_MET",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "CN01",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-16",
+      "version_id": "H01_BEFORE-cf58a9e6b7f3",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://en.nia.gov.cn/n147418/n147463/c156086/content.html"
+      ],
+      "candidate_versions": [
+        "H01_BEFORE-cf58a9e6b7f3"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_BEFORE-cf58a9e6b7f3"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "transit_hours",
+          "actual": 144,
+          "expected": 144,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H01_BEFORE-cf58a9e6b7f3"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Проверяется только продолжительность по применимому на дату режиму; срок рассчитан отдельно."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN02",
+    "policy_id": "H01",
+    "date": "2024-12-16",
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "actual": "PERMISSION_CONDITIONS_NOT_MET",
+    "match": true,
+    "old_only_catalog_result": "PERMISSION_CONDITIONS_NOT_MET",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "CN02",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-16",
+      "version_id": "H01_BEFORE-cf58a9e6b7f3",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://en.nia.gov.cn/n147418/n147463/c156086/content.html"
+      ],
+      "candidate_versions": [
+        "H01_BEFORE-cf58a9e6b7f3"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_BEFORE-cf58a9e6b7f3"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "FALSE",
+          "key": "transit_hours",
+          "actual": 145,
+          "expected": 144,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H01_BEFORE-cf58a9e6b7f3"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Проверяется только продолжительность по применимому на дату режиму; срок рассчитан отдельно."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN03",
+    "policy_id": "H01",
+    "date": "2024-12-16",
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "actual": "PERMISSION_CONDITIONS_NOT_MET",
+    "match": true,
+    "old_only_catalog_result": "PERMISSION_CONDITIONS_NOT_MET",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "CN03",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-16",
+      "version_id": "H01_BEFORE-cf58a9e6b7f3",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://en.nia.gov.cn/n147418/n147463/c156086/content.html"
+      ],
+      "candidate_versions": [
+        "H01_BEFORE-cf58a9e6b7f3"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_BEFORE-cf58a9e6b7f3"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "FALSE",
+          "key": "transit_hours",
+          "actual": 168,
+          "expected": 144,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H01_BEFORE-cf58a9e6b7f3"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Проверяется только продолжительность по применимому на дату режиму; срок рассчитан отдельно."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN04",
+    "policy_id": "H01",
+    "date": "2024-12-17",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "CN04",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-17",
+      "version_id": null,
+      "determination": "VERSION_GAP",
+      "check": "NOT_RUN",
+      "reason": "NO_APPROVED_VERSION_ON_DATE",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [],
+      "candidate_versions": [],
+      "trace": [],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN05",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "actual": "PERMISSION_CONDITIONS_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "CN05",
+          "e1",
+          "H01"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "CN05",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "CN05",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": "H01_AFTER-b8502a9ece49",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_MET",
+          "source_refs": [
+            "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+          ],
+          "candidate_versions": [
+            "H01_AFTER-b8502a9ece49"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "cn_eligible_other_than_duration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "transit_hours",
+              "actual": 168,
+              "expected": 240,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "CN05",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-18",
+      "version_id": "H01_AFTER-b8502a9ece49",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+      ],
+      "candidate_versions": [
+        "H01_AFTER-b8502a9ece49"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "transit_hours",
+          "actual": 168,
+          "expected": 240,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN06",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "actual": "PERMISSION_CONDITIONS_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "CN06",
+          "e1",
+          "H01"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "CN06",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "CN06",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": "H01_AFTER-b8502a9ece49",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_MET",
+          "source_refs": [
+            "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+          ],
+          "candidate_versions": [
+            "H01_AFTER-b8502a9ece49"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "cn_eligible_other_than_duration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "transit_hours",
+              "actual": 240,
+              "expected": 240,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "CN06",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-18",
+      "version_id": "H01_AFTER-b8502a9ece49",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+      ],
+      "candidate_versions": [
+        "H01_AFTER-b8502a9ece49"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "transit_hours",
+          "actual": 240,
+          "expected": 240,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN07",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "actual": "PERMISSION_CONDITIONS_NOT_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "CN07",
+          "e1",
+          "H01"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "CN07",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "CN07",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": "H01_AFTER-b8502a9ece49",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+          "source_refs": [
+            "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+          ],
+          "candidate_versions": [
+            "H01_AFTER-b8502a9ece49"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "cn_eligible_other_than_duration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "FALSE",
+              "key": "transit_hours",
+              "actual": 241,
+              "expected": 240,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "CN07",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-18",
+      "version_id": "H01_AFTER-b8502a9ece49",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+      ],
+      "candidate_versions": [
+        "H01_AFTER-b8502a9ece49"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "FALSE",
+          "key": "transit_hours",
+          "actual": 241,
+          "expected": 240,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN08",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "CN08",
+          "e1",
+          "H01"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "CN08",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "CN08",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": "H01_AFTER-b8502a9ece49",
+          "determination": "SELECTED",
+          "check": "UNKNOWN",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+          ],
+          "candidate_versions": [
+            "H01_AFTER-b8502a9ece49"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "cn_eligible_other_than_duration",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "UNKNOWN",
+              "key": "transit_hours",
+              "actual": null,
+              "expected": 240,
+              "relation": "<=",
+              "reason": "MISSING",
+              "stage": "PREDICATE",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            }
+          ],
+          "missing_facts": [
+            "transit_hours"
+          ],
+          "conditions": [
+            "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "CN08",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-18",
+      "version_id": "H01_AFTER-b8502a9ece49",
+      "determination": "SELECTED",
+      "check": "UNKNOWN",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [
+        "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+      ],
+      "candidate_versions": [
+        "H01_AFTER-b8502a9ece49"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "UNKNOWN",
+          "key": "transit_hours",
+          "actual": null,
+          "expected": 240,
+          "relation": "<=",
+          "reason": "MISSING",
+          "stage": "PREDICATE",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        }
+      ],
+      "missing_facts": [
+        "transit_hours"
+      ],
+      "conditions": [
+        "Только длительность; исключён день изменения, поскольку движок имеет календарную точность."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN09",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "CN09",
+          "e1",
+          "H01"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "CN09",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "CN09",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "UNKNOWN",
+          "check": "NOT_RUN",
+          "reason": "APPLICABILITY_UNKNOWN",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+          ],
+          "candidate_versions": [
+            "H01_AFTER-b8502a9ece49"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "UNKNOWN",
+              "key": "cn_eligible_other_than_duration",
+              "actual": null,
+              "expected": true,
+              "relation": "=",
+              "reason": "MISSING",
+              "stage": "APPLICABILITY",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            }
+          ],
+          "missing_facts": [
+            "cn_eligible_other_than_duration"
+          ],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "CN09",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-18",
+      "version_id": null,
+      "determination": "UNKNOWN",
+      "check": "NOT_RUN",
+      "reason": "APPLICABILITY_UNKNOWN",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [
+        "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+      ],
+      "candidate_versions": [
+        "H01_AFTER-b8502a9ece49"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "UNKNOWN",
+          "key": "cn_eligible_other_than_duration",
+          "actual": null,
+          "expected": true,
+          "relation": "=",
+          "reason": "MISSING",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        }
+      ],
+      "missing_facts": [
+        "cn_eligible_other_than_duration"
+      ],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN10",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "expected": "NOT_APPLICABLE",
+    "actual": "NOT_APPLICABLE",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "CN10",
+          "e1",
+          "H01"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "CN10",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "CN10",
+          "rule_id": "H01",
+          "event_id": "e1",
+          "event_date": "2024-12-18",
+          "version_id": null,
+          "determination": "NOT_APPLICABLE",
+          "check": "NOT_RUN",
+          "reason": "NO_APPLICABLE_VERSION",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H01",
+          "action": "TRANSIT_DURATION_LIMIT_ONLY",
+          "outcome": "NOT_APPLICABLE",
+          "source_refs": [
+            "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+          ],
+          "candidate_versions": [
+            "H01_AFTER-b8502a9ece49"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "cn_eligible_other_than_duration",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H01_AFTER-b8502a9ece49"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "CN10",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2024-12-18",
+      "version_id": null,
+      "determination": "NOT_APPLICABLE",
+      "check": "NOT_RUN",
+      "reason": "NO_APPLICABLE_VERSION",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "NOT_APPLICABLE",
+      "source_refs": [
+        "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html; https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html"
+      ],
+      "candidate_versions": [
+        "H01_AFTER-b8502a9ece49"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "cn_eligible_other_than_duration",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H01_AFTER-b8502a9ece49"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "CN11",
+    "policy_id": "H01",
+    "date": "2025-01-01",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "CN11",
+      "rule_id": "H01",
+      "event_id": "e1",
+      "event_date": "2025-01-01",
+      "version_id": null,
+      "determination": "VERSION_GAP",
+      "check": "NOT_RUN",
+      "reason": "NO_APPROVED_VERSION_ON_DATE",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H01",
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [],
+      "candidate_versions": [],
+      "trace": [],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK01",
+    "policy_id": "H02",
+    "date": "2024-11-25",
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "actual": "PERMISSION_CONDITIONS_MET",
+    "match": true,
+    "old_only_catalog_result": "PERMISSION_CONDITIONS_MET",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "UK01",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-25",
+      "version_id": "H02_BEFORE-b2779c0598c5",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/news/el-reino-unido-elimina-visas-de-visitante-para-nacionales-de-colombia.es-419"
+      ],
+      "candidate_versions": [
+        "H02_BEFORE-b2779c0598c5"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_BEFORE-b2779c0598c5"
+        },
+        {
+          "op": "TRUE",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H02_BEFORE-b2779c0598c5"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Только освобождение по гражданству для обычного краткосрочного визита, не все условия въезда."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK02",
+    "policy_id": "H02",
+    "date": "2024-11-26",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "UK02",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-26",
+      "version_id": null,
+      "determination": "VERSION_GAP",
+      "check": "NOT_RUN",
+      "reason": "NO_APPROVED_VERSION_ON_DATE",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [],
+      "candidate_versions": [],
+      "trace": [],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK03",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "actual": "PERMISSION_CONDITIONS_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK03",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK03",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK03",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": "H02_AFTER-b8680c4b118f",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_MET",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "standard_colombian_visit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "uk_transition_eligible",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK03",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-27",
+      "version_id": "H02_AFTER-b8680c4b118f",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "uk_transition_eligible",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK04",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "actual": "PERMISSION_CONDITIONS_NOT_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK04",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK04",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK04",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": "H02_AFTER-b8680c4b118f",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "standard_colombian_visit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "uk_transition_eligible",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK04",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-27",
+      "version_id": "H02_AFTER-b8680c4b118f",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "uk_transition_eligible",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK05",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "actual": "PERMISSION_CONDITIONS_NOT_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK05",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK05",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK05",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": "H02_AFTER-b8680c4b118f",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "standard_colombian_visit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "uk_transition_eligible",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK05",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-27",
+      "version_id": "H02_AFTER-b8680c4b118f",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "uk_transition_eligible",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK06",
+    "policy_id": "H02",
+    "date": "2024-12-24",
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "actual": "PERMISSION_CONDITIONS_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK06",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK06",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-12-24",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK06",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-12-24",
+          "version_id": "H02_AFTER-b8680c4b118f",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_MET",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "standard_colombian_visit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "uk_transition_eligible",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK06",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-12-24",
+      "version_id": "H02_AFTER-b8680c4b118f",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "uk_transition_eligible",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK07",
+    "policy_id": "H02",
+    "date": "2024-12-24",
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "actual": "PERMISSION_CONDITIONS_NOT_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK07",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK07",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-12-24",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK07",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-12-24",
+          "version_id": "H02_AFTER-b8680c4b118f",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "standard_colombian_visit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "uk_transition_eligible",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK07",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-12-24",
+      "version_id": "H02_AFTER-b8680c4b118f",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "uk_transition_eligible",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK08",
+    "policy_id": "H02",
+    "date": "2024-12-25",
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "actual": "PERMISSION_CONDITIONS_NOT_MET",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK08",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK08",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-12-25",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK08",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-12-25",
+          "version_id": "H02_AFTER-b8680c4b118f",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "standard_colombian_visit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "uk_transition_eligible",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK08",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-12-25",
+      "version_id": "H02_AFTER-b8680c4b118f",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "uk_transition_eligible",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK09",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK09",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK09",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK09",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": "H02_AFTER-b8680c4b118f",
+          "determination": "SELECTED",
+          "check": "UNKNOWN",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "standard_colombian_visit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "UNKNOWN",
+              "key": "uk_transition_eligible",
+              "actual": null,
+              "expected": true,
+              "relation": "=",
+              "reason": "MISSING",
+              "stage": "PREDICATE",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [
+            "uk_transition_eligible"
+          ],
+          "conditions": [
+            "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+          ],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK09",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-27",
+      "version_id": "H02_AFTER-b8680c4b118f",
+      "determination": "SELECTED",
+      "check": "UNKNOWN",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "UNKNOWN",
+          "key": "uk_transition_eligible",
+          "actual": null,
+          "expected": true,
+          "relation": "=",
+          "reason": "MISSING",
+          "stage": "PREDICATE",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [
+        "uk_transition_eligible"
+      ],
+      "conditions": [
+        "Режим введён в 15:00 GMT 26.11.2024. Переходная льгота по подтверждённой неизменённой брони до этого момента и прибытию не позднее 15:00 GMT 24.12.2024. Факт рассчитан отдельно; день введения исключён."
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK10",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "expected": "NOT_APPLICABLE",
+    "actual": "NOT_APPLICABLE",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK10",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK10",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK10",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "NOT_APPLICABLE",
+          "check": "NOT_RUN",
+          "reason": "NO_APPLICABLE_VERSION",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "NOT_APPLICABLE",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "standard_colombian_visit",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK10",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-27",
+      "version_id": null,
+      "determination": "NOT_APPLICABLE",
+      "check": "NOT_RUN",
+      "reason": "NO_APPLICABLE_VERSION",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "NOT_APPLICABLE",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "standard_colombian_visit",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK11",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [
+      {
+        "key": [
+          "UK11",
+          "e1",
+          "H02"
+        ],
+        "kind": "SEMANTIC_CHANGE",
+        "before": {
+          "scenario_id": "UK11",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "VERSION_GAP",
+          "check": "NOT_RUN",
+          "reason": "NO_APPROVED_VERSION_ON_DATE",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-OLD",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        "after": {
+          "scenario_id": "UK11",
+          "rule_id": "H02",
+          "event_id": "e1",
+          "event_date": "2024-11-27",
+          "version_id": null,
+          "determination": "UNKNOWN",
+          "check": "NOT_RUN",
+          "reason": "APPLICABILITY_UNKNOWN",
+          "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+          "modality": "PERMISSION",
+          "title": "H02",
+          "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+          ],
+          "candidate_versions": [
+            "H02_AFTER-b8680c4b118f"
+          ],
+          "trace": [
+            {
+              "op": "BOOL_EQ",
+              "status": "UNKNOWN",
+              "key": "standard_colombian_visit",
+              "actual": null,
+              "expected": true,
+              "relation": "=",
+              "reason": "MISSING",
+              "stage": "APPLICABILITY",
+              "version_id": "H02_AFTER-b8680c4b118f"
+            }
+          ],
+          "missing_facts": [
+            "standard_colombian_visit"
+          ],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      }
+    ],
+    "result": {
+      "scenario_id": "UK11",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-11-27",
+      "version_id": null,
+      "determination": "UNKNOWN",
+      "check": "NOT_RUN",
+      "reason": "APPLICABILITY_UNKNOWN",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "H02_AFTER-b8680c4b118f"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "UNKNOWN",
+          "key": "standard_colombian_visit",
+          "actual": null,
+          "expected": true,
+          "relation": "=",
+          "reason": "MISSING",
+          "stage": "APPLICABILITY",
+          "version_id": "H02_AFTER-b8680c4b118f"
+        }
+      ],
+      "missing_facts": [
+        "standard_colombian_visit"
+      ],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "UK12",
+    "policy_id": "H02",
+    "date": "2024-12-26",
+    "expected": "UNRESOLVED",
+    "actual": "UNRESOLVED",
+    "match": true,
+    "old_only_catalog_result": "UNRESOLVED",
+    "updated_catalog_changes": [],
+    "result": {
+      "scenario_id": "UK12",
+      "rule_id": "H02",
+      "event_id": "e1",
+      "event_date": "2024-12-26",
+      "version_id": null,
+      "determination": "VERSION_GAP",
+      "check": "NOT_RUN",
+      "reason": "NO_APPROVED_VERSION_ON_DATE",
+      "snapshot_id": "HISTORICAL-62fad5caa8d5-NEW",
+      "modality": "PERMISSION",
+      "title": "H02",
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "outcome": "UNRESOLVED",
+      "source_refs": [],
+      "candidate_versions": [],
+      "trace": [],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  }
+]

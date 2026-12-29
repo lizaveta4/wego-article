@@ -1,0 +1,12 @@
+{
+  "observed_on":"2026-12-24",
+  "description":"Короткие подлинные выдержки из официальных источников, а не полные HTML-страницы. Дата обращения; не дата вступления каждой нормы в силу. Пробелы нормализованы.",
+  "documents":[
+    {"source_id":"TR_VISA","text":"Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days."},
+    {"source_id":"TR_GENERAL","text":"The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days."},
+    {"source_id":"SG_ENTRY","text":"All visitors must hold a passport valid for at least six months after their date of arrival in Singapore."},
+    {"source_id":"UK_NEWS","text":"From today all eligible non-European visitors can apply for an ETA and will need one to travel to the UK from 8 January 2025."},
+    {"source_id":"UK_AMEND","text":"A person who already holds a valid entry clearance, or permission to enter or stay, is not required to obtain an ETA."},
+    {"source_id":"CN_FAQ","text":"The visa-free stay period is counted from 00:00 the day following the day of your entry."}
+  ]
+}

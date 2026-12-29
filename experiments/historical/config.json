@@ -1,0 +1,103 @@
+{
+  "contract_version": "history-0.1",
+  "sources": [
+    {
+      "id": "CN_BEFORE",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c156086/content.html",
+      "publisher": "National Immigration Administration",
+      "published": "2024-07-03"
+    },
+    {
+      "id": "CN_AFTER",
+      "url": "https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html",
+      "publisher": "National Immigration Administration / State Council portal",
+      "published": "2024-12-17"
+    },
+    {
+      "id": "CN_CONFIRM",
+      "url": "https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html",
+      "publisher": "Beijing municipal government portal",
+      "published": "2025-01-03"
+    },
+    {
+      "id": "UK_BEFORE",
+      "url": "https://www.gov.uk/government/news/el-reino-unido-elimina-visas-de-visitante-para-nacionales-de-colombia.es-419",
+      "publisher": "British Embassy Bogotá",
+      "published": "2022-10-20"
+    },
+    {
+      "id": "UK_AFTER",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible",
+      "publisher": "UK Home Office",
+      "published": "2024-11-26"
+    },
+    {
+      "id": "UK_CONFIRM",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible",
+      "publisher": "UK Home Office",
+      "published": "2024-11-26"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "H01_BEFORE",
+      "country": "CN",
+      "event": "TRANSIT_LANDSIDE",
+      "sources": [
+        "CN_BEFORE"
+      ],
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "topic": "Извлечь только исторический лимит пребывания по продлённому транзитному режиму в Пекине для путешественника, иные условия которого проверены отдельно. Использовать факт cn_eligible_other_than_duration. Не утверждать общий допуск. Не придумывать дату вступления старой нормы.",
+      "allowed_modalities": [
+        "PERMISSION"
+      ]
+    },
+    {
+      "id": "H01_AFTER",
+      "country": "CN",
+      "event": "TRANSIT_LANDSIDE",
+      "sources": [
+        "CN_AFTER",
+        "CN_CONFIRM"
+      ],
+      "action": "TRANSIT_DURATION_LIMIT_ONLY",
+      "topic": "Извлечь изменённый лимит и историческую дату изменения; иные параметры режима проверяются отдельно. Не утверждать общий допуск.",
+      "allowed_modalities": [
+        "PERMISSION"
+      ]
+    },
+    {
+      "id": "H02_BEFORE",
+      "country": "GB",
+      "event": "ENTRY",
+      "sources": [
+        "UK_BEFORE"
+      ],
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "topic": "Извлечь историческое освобождение от visitor visa для обычного краткосрочного визита гражданина Колумбии; scope standard_colombian_visit. Не утверждать полный допуск.",
+      "allowed_modalities": [
+        "PERMISSION"
+      ]
+    },
+    {
+      "id": "H02_AFTER",
+      "country": "GB",
+      "event": "ENTRY",
+      "sources": [
+        "UK_AFTER",
+        "UK_CONFIRM"
+      ],
+      "action": "VISITOR_VISA_EXEMPTION_NATIONALITY_ONLY",
+      "topic": "Извлечь условия сохранения освобождения от visitor visa для гражданина Колумбии после изменения режима, включая переходную льготу. Факт uk_transition_eligible вычисляется отдельно из времени бронирования, неизменности даты брони и прибытия. Дата вступления — календарная часть указанного момента, точное время указать в scope_note. Не давать полного разрешения въезда.",
+      "allowed_modalities": [
+        "PERMISSION"
+      ]
+    }
+  ],
+  "facts": {
+    "cn_eligible_other_than_duration": "BOOLEAN: прочие условия именно продлённого транзитного режима для Пекина в соответствующей версии установлены отдельно, без проверки длительности; нет альтернативного основания",
+    "transit_hours": "INTEGER: длительность по установленному для соответствующего исторического режима способу расчёта, в часах; не рассчитывать по времени пересадки внутри выражения",
+    "standard_colombian_visit": "BOOLEAN: обычный краткосрочный визит (до шести месяцев) гражданина Колумбии, без другого действующего иммиграционного основания/особого освобождения, кроме анализируемой переходной льготы",
+    "uk_transition_eligible": "BOOLEAN: подтверждена переходная льгота по дате и времени бронирования и прибытия; если неизвестно, MISSING"
+  }
+}

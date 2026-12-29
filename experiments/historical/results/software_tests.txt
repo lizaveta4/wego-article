@@ -1,0 +1,18 @@
+test_all_replay_cases (test_historical_monitor.Tests.test_all_replay_cases) ... ok
+test_candidate_changed_receipt_invalid (test_historical_monitor.Tests.test_candidate_changed_receipt_invalid) ... ok
+test_four_structurally_valid (test_historical_monitor.Tests.test_four_structurally_valid) ... ok
+test_missing_receipt (test_historical_monitor.Tests.test_missing_receipt) ... ok
+test_missing_with_known_disqualifier (test_historical_monitor.Tests.test_missing_with_known_disqualifier) ... ok
+test_naive_timestamp_refused (test_historical_monitor.Tests.test_naive_timestamp_refused) ... ok
+test_old_versions_preserved_no_full_coverage (test_historical_monitor.Tests.test_old_versions_preserved_no_full_coverage) ... ok
+test_same_url_changed_text_detected_not_published (test_historical_monitor.Tests.test_same_url_changed_text_detected_not_published) ... ok
+test_same_url_no_difference (test_historical_monitor.Tests.test_same_url_no_difference) ... ok
+test_transition_arrival_boundary_inclusive (test_historical_monitor.Tests.test_transition_arrival_boundary_inclusive) ... ok
+test_transition_booking_boundary_exclusive (test_historical_monitor.Tests.test_transition_booking_boundary_exclusive) ... ok
+test_two_real_documents_changed (test_historical_monitor.Tests.test_two_real_documents_changed) ... ok
+test_wrong_hash_and_wrong_scope (test_historical_monitor.Tests.test_wrong_hash_and_wrong_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.849s
+
+OK

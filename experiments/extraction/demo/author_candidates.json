@@ -1,0 +1,207 @@
+{
+  "bundle_sha256": "ce4d45d18772b94414ba1684677e58df6bcbf10e7a01b31fe75eb1c98829cfaf",
+  "items": [
+    {
+      "task_id": "E01",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Безвизовое пребывание по лимиту одной поездки",
+        "modality": "PERMISSION",
+        "applicability": {
+          "op": "AND",
+          "key": "",
+          "value": null,
+          "children": [
+            {
+              "op": "STRING_EQ",
+              "key": "passport_country",
+              "value": "RUS",
+              "children": []
+            },
+            {
+              "op": "STRING_EQ",
+              "key": "passport_type",
+              "value": "ordinary",
+              "children": []
+            },
+            {
+              "op": "STRING_IN",
+              "key": "purpose",
+              "value": [
+                "tourism",
+                "business"
+              ],
+              "children": []
+            }
+          ]
+        },
+        "predicate": {
+          "op": "INTEGER_LTE",
+          "key": "stay_days",
+          "value": 60,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Только указанная категория паспорта, целей и длительность одной поездки; не весь допуск к въезду."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_VISA",
+          "snapshot_id": "b0bf23d76536cc7dd1137b7979c7eaecd4c298e22c577597f8a34dedc6df1a98",
+          "paragraph_id": "TR_VISA-P0001",
+          "quote": "Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days.",
+          "supports": [
+            "applicability",
+            "predicate"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E02",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Общее ограничение срока пребывания",
+        "modality": "OBLIGATION",
+        "applicability": {
+          "op": "BOOL_EQ",
+          "key": "visa_or_exemption",
+          "value": true,
+          "children": []
+        },
+        "predicate": {
+          "op": "INTEGER_LTE",
+          "key": "max_days_in_180",
+          "value": 90,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Общий лимит при применимости режимов визы или освобождения; максимум дней вычислен отдельно."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_GENERAL",
+          "snapshot_id": "e5240b05a47fec152f76f0999f49e48b0047951c74df23be5459a20533cc0144",
+          "paragraph_id": "TR_GENERAL-P0001",
+          "quote": "The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days.",
+          "supports": [
+            "applicability",
+            "predicate"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E03",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Остаточный срок действия паспорта посетителя",
+        "modality": "OBLIGATION",
+        "applicability": {
+          "op": "STRING_EQ",
+          "key": "traveller_type",
+          "value": "visitor",
+          "children": []
+        },
+        "predicate": {
+          "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+          "key": "passport_expiry",
+          "value": 6,
+          "children": []
+        },
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Только срок паспорта для посетителя; не визовая готовность."
+      },
+      "evidence": [
+        {
+          "source_id": "SG_ENTRY",
+          "snapshot_id": "501b0240c6a8917be4a441a648cf9c6405ee5a74e597de49735b8ee9e6919bfc",
+          "paragraph_id": "SG_ENTRY-P0001",
+          "quote": "All visitors must hold a passport valid for at least six months after their date of arrival in Singapore.",
+          "supports": [
+            "applicability",
+            "predicate"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E04",
+      "status": "DRAFT",
+      "rule": {
+        "title": "ETA для применимой категории неевропейских посетителей",
+        "modality": "OBLIGATION",
+        "applicability": {
+          "op": "BOOL_EQ",
+          "key": "eligible_non_european_visitor",
+          "value": true,
+          "children": []
+        },
+        "predicate": {
+          "op": "BOOL_EQ",
+          "key": "eta_valid",
+          "value": true,
+          "children": []
+        },
+        "exception": {
+          "op": "BOOL_EQ",
+          "key": "uk_permission_valid",
+          "value": true,
+          "children": []
+        },
+        "effective_from": "2025-01-08",
+        "effective_to": null,
+        "scope_note": "Категория посетителя установлена отдельно; проверены только указанное введение ETA и известное исключение, не все освобождения."
+      },
+      "evidence": [
+        {
+          "source_id": "UK_NEWS",
+          "snapshot_id": "3d59bf37368f81d70b0342c927490d419e968ce305465a9bc2f0e91cb2ec604f",
+          "paragraph_id": "UK_NEWS-P0001",
+          "quote": "From today all eligible non-European visitors can apply for an ETA and will need one to travel to the UK from 8 January 2025.",
+          "supports": [
+            "applicability",
+            "predicate",
+            "effective_from"
+          ]
+        },
+        {
+          "source_id": "UK_AMEND",
+          "snapshot_id": "3ba29f9f5fc0ca4bc7b21b59564409b125a01d7ee04b37239b24dec3c55f9367",
+          "paragraph_id": "UK_AMEND-P0001",
+          "quote": "A person who already holds a valid entry clearance, or permission to enter or stay, is not required to obtain an ETA.",
+          "supports": [
+            "exception"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E05",
+      "status": "NEEDS_REVIEW",
+      "rule": null,
+      "evidence": [
+        {
+          "source_id": "CN_FAQ",
+          "snapshot_id": "b8fcaa69f7f6be6474e859f5c0b74ba49aa43daf5b354b46c7354c62ea4c66db",
+          "paragraph_id": "CN_FAQ-P0001",
+          "quote": "The visa-free stay period is counted from 00:00 the day following the day of your entry.",
+          "supports": []
+        }
+      ],
+      "issues": [
+        "Фрагмент указывает начало отсчёта времени, но не полный перечень условий получения разрешения, правомочные категории, предел срока или решение пограничного органа."
+      ]
+    }
+  ]
+}

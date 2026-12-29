@@ -1,0 +1,34 @@
+﻿source_id,url,aliases,publishers,datasets,published_on,observed_on
+S01,https://athens.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-to-start-on-1-m?cate=62de4e9e67087a1ba066a7a3,TH_ANNOUNCE,Посольство Таиланда в Афинах,R,2025-04-09,2026-12-24
+S02,https://en.nia.gov.cn/n147418/n147463/c156086/content.html,CN_BEFORE,National Immigration Administration,R | historical_1 | historical_2,2024-07-03,2026-12-24
+S03,https://en.nia.gov.cn/n147418/n147463/c183412/content.html,CN_TRANSIT,"China National Immigration Administration, 20.08.2026",C,,2026-12-24
+S04,https://english.beijing.gov.cn/contactus/faqs/list/202502/t20250226_4019778.html,CN_FAQ,Beijing municipal government,pilot,,2026-12-24
+S05,https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html,CN_CONFIRM,Beijing municipal government portal,R | historical_1 | historical_2,2025-01-03,2026-12-24
+S06,https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html,CN_AFTER,National Immigration Administration / State Council portal,R | historical_1 | historical_2,2024-12-17,2026-12-24
+S07,https://eur-lex.europa.eu/eli/reg/2016/399/oj/eng,EU_CODE,"EUR-Lex, Regulation (EU) 2016/399, Article 6(2)",C,,2026-12-24
+S08,https://home-affairs.ec.europa.eu/document/download/24aebdd7-ded8-470e-9a73-d020e7dd7bc5_en?filename=part_i_travel_documents_issued_by_third_countries_and_territorial_entities_en.pdf,FR_MATRIX,"European Commission, Part I travel documents, table Russian Federation, C19",C,,2026-12-24
+S09,https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en,EU_VISA,European Commission,C,,2026-12-24
+S10,https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en,EU_CALC,European Commission,C,,2026-12-24
+S11,https://indianvisaonline.gov.in/evisa/,IN_PORTS,"Government of India, e-Visa, Authorized Immigration Checkposts",C,,2026-12-24
+S12,https://paris.mfa.gov.sg/consular-services/visa-information/,SG_ENTRY,Embassy of Singapore in Paris,E | pilot,,2026-12-24
+S13,https://ru.china-embassy.gov.cn/rus/lsfw_143010/zytz_142816/202605/t20260520_11914284.htm,CN_EXEMPT,"China Embassy in Russia, 20.05.2026",C,,2026-12-24
+S14,https://tdac.immigration.go.th/manual/en/faq.html,TH_FAQ | TH_TDAC,"Immigration Bureau Thailand | Thailand Immigration Bureau, TDAC FAQ",C | R,,2026-12-24
+S15,https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/transit-visa,AE_TRANSIT,UAE Government,C,,2026-12-24
+S16,https://www.eta.gov.lk/slvisa/visainfo/shortvisit.jsp?locale=en_US,LK_ETA,"Department of Immigration and Emigration, ETA",C,,2026-12-24
+S17,https://www.france-visas.gouv.fr/ru/web/france-visas/russie,FR_VISAS,France-Visas,C,,2026-12-24
+S18,https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije,ME_SERVICE,МИД Черногории: разъяснения,R,2026-10-31,2026-12-24
+S19,https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa,ME_ANNOUNCE,МИД Черногории: объявление,R,2026-07-27,2026-12-24
+S20,https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation,ME_REGIME,МИД Черногории: режим для РФ,R,,2026-12-24
+S21,https://www.gov.uk/government/news/el-reino-unido-elimina-visas-de-visitante-para-nacionales-de-colombia.es-419,UK_BEFORE,British Embassy Bogotá,historical_1 | historical_2,2022-10-20,2026-12-24
+S22,https://www.gov.uk/government/news/uk-opens-pre-travel-requirement-to-non-europeans,UK_NEWS,UK Home Office,pilot,2024-11-27,2026-12-24
+S23,https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024-accessible-version,UK_AMEND,UK Home Office,pilot,2024-09-10,2026-12-24
+S24,https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible,UK_CONFIRM,UK Home Office,R | historical_1 | historical_2,2024-11-26,2026-12-24
+S25,https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible,UK_AFTER,UK Home Office,R | historical_1 | historical_2,2024-11-26,2026-12-24
+S26,https://www.immigration.gov.lk/pages_e.php?id=15&locale=en_US,LK_EXTENSION,"Sri Lanka Immigration, Visit Visa",C,,2026-12-24
+S27,https://www.kdmid.ru/docs/egypt/information-about-the-country/,EG_MID,Консульский департамент МИД РФ,C,,2026-12-24
+S28,https://www.kdmid.ru/docs/montenegro/information-about-the-country/,ME_MID,Консульский департамент МИД РФ,R,,2026-12-24
+S29,https://www.kdmid.ru/docs/united-arab-emirates/information-about-the-country/,AE_MID,Консульский департамент МИД РФ,C,,2026-12-24
+S30,https://www.mfa.go.th/en/content/weeklypress10apr-en,TH_MFA,МИД Таиланда,R,2025-04-10,2026-12-24
+S31,https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa,TR_GENERAL,Türkiye Ministry of Foreign Affairs,E | pilot,,2026-12-24
+S32,https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa,TR_PASS,Türkiye MFA,C,,2026-12-24
+S33,https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa,TR_EXEMPT | TR_VISA,Türkiye MFA | Türkiye Ministry of Foreign Affairs,C | E | pilot,,2026-12-24

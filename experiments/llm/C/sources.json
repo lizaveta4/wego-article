@@ -1,0 +1,130 @@
+[
+  {
+    "id": "EU_VISA",
+    "publisher": "European Commission",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "observed": "2026-12-24",
+    "evidence_summary": "Общие шенгенские визы: однократный въезд через внешнюю границу, перемещения внутри зоны.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "EU_CALC",
+    "publisher": "European Commission",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
+    "observed": "2026-12-24",
+    "evidence_summary": "Для каждого дня краткого пребывания применяется окно 180 дней, максимум 90; не включаются периоды по долгосрочной визе или ВНЖ; более короткая разрешённая длительность визы проверяется отдельно.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "EU_CODE",
+    "publisher": "EUR-Lex, Regulation (EU) 2016/399, Article 6(2)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/399/oj/eng",
+    "observed": "2026-12-24",
+    "evidence_summary": "Дни въезда и выезда входят в срок пребывания. Первоначальный текст регламента, это правило дополнительно проверяется по актуальному калькулятору.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "FR_VISAS",
+    "publisher": "France-Visas",
+    "url": "https://www.france-visas.gouv.fr/ru/web/france-visas/russie",
+    "observed": "2026-12-24",
+    "evidence_summary": "Объявление о непризнании российских небиометрических паспортов с 14.04.2025; возрастное исключение — менее 15 лет. Проверяем именно это условие по исторической редакции, не все основания признания.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "FR_MATRIX",
+    "publisher": "European Commission, Part I travel documents, table Russian Federation, C19",
+    "url": "https://home-affairs.ec.europa.eu/document/download/24aebdd7-ded8-470e-9a73-d020e7dd7bc5_en?filename=part_i_travel_documents_issued_by_third_countries_and_territorial_entities_en.pdf",
+    "observed": "2026-12-24",
+    "evidence_summary": "Строка Франции C19, дата страницы 12/11/2026: также предусмотрены действующая французская виза, выданная до 01.06.2025, либо французский ВНЖ. В сценарии они явно отсутствуют.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "EG_MID",
+    "publisher": "Консульский департамент МИД РФ",
+    "url": "https://www.kdmid.ru/docs/egypt/information-about-the-country/",
+    "observed": "2026-12-24",
+    "evidence_summary": "Въезд через аэропорт Шарм-эш-Шейх и пребывание только в курортной зоне Южного Синая: штамп на срок до 15 дней; в других случаях проверяется визовое основание.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "IN_PORTS",
+    "publisher": "Government of India, e-Visa, Authorized Immigration Checkposts",
+    "url": "https://indianvisaonline.gov.in/evisa/",
+    "observed": "2026-12-24",
+    "evidence_summary": "В разделе Entry Points есть Delhi, Patna отсутствует; в Exit Points присутствуют оба. Прямой текст официального сайта без www открыт 24.12.2026. Маршруты условны, наличие рейса не проверяется.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "LK_ETA",
+    "publisher": "Department of Immigration and Emigration, ETA",
+    "url": "https://www.eta.gov.lk/slvisa/visainfo/shortvisit.jsp?locale=en_US",
+    "observed": "2026-12-24",
+    "evidence_summary": "Туристическая ETA на 30 дней с двумя въездами, второй въезд в пределах первого 30-дневного периода.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "LK_EXTENSION",
+    "publisher": "Sri Lanka Immigration, Visit Visa",
+    "url": "https://www.immigration.gov.lk/pages_e.php?id=15&locale=en_US",
+    "observed": "2026-12-24",
+    "evidence_summary": "Продление, запрошенное/полученное в первом 30-дневном периоде, аннулирует возможность второго въезда; выезд в продлённый период аннулирует продление. Обновление страницы 17.12.2026.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "AE_MID",
+    "publisher": "Консульский департамент МИД РФ",
+    "url": "https://www.kdmid.ru/docs/united-arab-emirates/information-about-the-country/",
+    "observed": "2026-12-24",
+    "evidence_summary": "Граждане России без визы для допустимых целей; максимум 90 дней в 180, паспорт не менее 6 месяцев. Здесь проверяем отдельно срок паспорта и возможность выйти по соглашению.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "AE_TRANSIT",
+    "publisher": "UAE Government",
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/transit-visa",
+    "observed": "2026-12-24",
+    "evidence_summary": "Отдельная транзитная виза предусмотрена для тех, кто хочет выйти из аэропорта и не имеет права на безвизовый въезд или визу по прибытии.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "TR_EXEMPT",
+    "publisher": "Türkiye MFA",
+    "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "observed": "2026-12-24",
+    "evidence_summary": "Обычные российские паспорта: туристические и деловые поездки без визы до 60 дней.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "TR_PASS",
+    "publisher": "Türkiye MFA",
+    "url": "https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa",
+    "observed": "2026-12-24",
+    "evidence_summary": "Минимум 60 дней сверх разрешённого срока визы/освобождения; 6 месяцев в источнике отдельно рекомендуется, а не используется как проверяемый юридический минимум.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "CN_TRANSIT",
+    "publisher": "China National Immigration Administration, 20.08.2026",
+    "url": "https://en.nia.gov.cn/n147418/n147463/c183412/content.html",
+    "observed": "2026-12-24",
+    "evidence_summary": "240-часовой транзит требует следования в третью страну или регион и других условий.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "CN_EXEMPT",
+    "publisher": "China Embassy in Russia, 20.05.2026",
+    "url": "https://ru.china-embassy.gov.cn/rus/lsfw_143010/zytz_142816/202605/t20260520_11914284.htm",
+    "observed": "2026-12-24",
+    "evidence_summary": "Для обычного паспорта РФ установлено освобождение для туризма и иных перечисленных целей до 30 дней; срок политики продлён до 31.12.2027.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  },
+  {
+    "id": "TH_TDAC",
+    "publisher": "Thailand Immigration Bureau, TDAC FAQ",
+    "url": "https://tdac.immigration.go.th/manual/en/faq.html",
+    "observed": "2026-12-24",
+    "evidence_summary": "TDAC одноразовая, привязана к одному въезду; повторный въезд требует новой карточки, транзит без иммиграционного контроля исключён.",
+    "provenance": "Официальная веб-публикация; краткая авторская привязка к полученному веб-тексту, не архив сырых байтов."
+  }
+]

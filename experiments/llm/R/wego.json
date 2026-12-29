@@ -1,0 +1,1994 @@
+[
+  {
+    "id": "R01",
+    "group": "CN",
+    "expected": "FAIL",
+    "verdict": "FAIL",
+    "match": true,
+    "reviewed_version": "CN-144",
+    "source_ids": [
+      "CN_BEFORE"
+    ],
+    "source_hashes": {
+      "CN_BEFORE": "5fd7b95cad5a2b5edcdb916545d7a33fb441fe52f74665660750949fbe082f21"
+    },
+    "explanation": "2024-12-16: 168 ч превышают установленный предел 144 ч.",
+    "user_message": "Сократите срок на 24 ч либо проверьте другое законное основание.",
+    "derived_facts": {
+      "duration_hours": 168,
+      "eligible_other_than_duration": true
+    },
+    "trace": {
+      "scenario_id": "R01",
+      "rule_id": "CN-LIMIT",
+      "event_id": "e",
+      "event_date": "2024-12-16",
+      "version_id": "CN-144",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Лимит продлённого транзита",
+      "action": "TRANSIT_DURATION",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://en.nia.gov.cn/n147418/n147463/c156086/content.html"
+      ],
+      "candidate_versions": [
+        "CN-144"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "CN-144"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "FALSE",
+          "key": "duration_hours",
+          "actual": 168,
+          "expected": 144,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "CN-144"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Остальные условия режима проверены отдельно"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "144 ч"
+        ]
+      ],
+      "remediation": "Сократить продолжительность либо проверить другое основание."
+    }
+  },
+  {
+    "id": "R02",
+    "group": "CN",
+    "expected": "PASS",
+    "verdict": "PASS",
+    "match": true,
+    "reviewed_version": "CN-240",
+    "source_ids": [
+      "CN_AFTER",
+      "CN_CONFIRM"
+    ],
+    "source_hashes": {
+      "CN_AFTER": "2b12e798ad0144439287509b881a63e2836f9935145701859418f1111a5d898b",
+      "CN_CONFIRM": "d710f121ee1de8020066b030ef7d9ba1c5caa5403c03e4c00d357f898dcf25d8"
+    },
+    "explanation": "2024-12-18: 168 ч не превышают установленный предел 240 ч.",
+    "user_message": "Лимит соблюдён. Остальные условия должны быть проверены отдельно.",
+    "derived_facts": {
+      "duration_hours": 168,
+      "eligible_other_than_duration": true
+    },
+    "trace": {
+      "scenario_id": "R02",
+      "rule_id": "CN-LIMIT",
+      "event_id": "e",
+      "event_date": "2024-12-18",
+      "version_id": "CN-240",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Лимит продлённого транзита",
+      "action": "TRANSIT_DURATION",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html; https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html"
+      ],
+      "candidate_versions": [
+        "CN-240"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "CN-240"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "duration_hours",
+          "actual": 168,
+          "expected": 240,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "CN-240"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Остальные условия режима проверены отдельно"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "240 ч"
+        ]
+      ],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R03",
+    "group": "CN",
+    "expected": "PASS",
+    "verdict": "PASS",
+    "match": true,
+    "reviewed_version": "CN-240",
+    "source_ids": [
+      "CN_AFTER",
+      "CN_CONFIRM"
+    ],
+    "source_hashes": {
+      "CN_AFTER": "2b12e798ad0144439287509b881a63e2836f9935145701859418f1111a5d898b",
+      "CN_CONFIRM": "d710f121ee1de8020066b030ef7d9ba1c5caa5403c03e4c00d357f898dcf25d8"
+    },
+    "explanation": "2024-12-18: 240 ч не превышают установленный предел 240 ч.",
+    "user_message": "Лимит соблюдён. Остальные условия должны быть проверены отдельно.",
+    "derived_facts": {
+      "duration_hours": 240,
+      "eligible_other_than_duration": true
+    },
+    "trace": {
+      "scenario_id": "R03",
+      "rule_id": "CN-LIMIT",
+      "event_id": "e",
+      "event_date": "2024-12-18",
+      "version_id": "CN-240",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Лимит продлённого транзита",
+      "action": "TRANSIT_DURATION",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html; https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html"
+      ],
+      "candidate_versions": [
+        "CN-240"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "CN-240"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "duration_hours",
+          "actual": 240,
+          "expected": 240,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "CN-240"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Остальные условия режима проверены отдельно"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "240 ч"
+        ]
+      ],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R04",
+    "group": "CN",
+    "expected": "FAIL",
+    "verdict": "FAIL",
+    "match": true,
+    "reviewed_version": "CN-240",
+    "source_ids": [
+      "CN_AFTER",
+      "CN_CONFIRM"
+    ],
+    "source_hashes": {
+      "CN_AFTER": "2b12e798ad0144439287509b881a63e2836f9935145701859418f1111a5d898b",
+      "CN_CONFIRM": "d710f121ee1de8020066b030ef7d9ba1c5caa5403c03e4c00d357f898dcf25d8"
+    },
+    "explanation": "2024-12-18: 241 ч превышают установленный предел 240 ч.",
+    "user_message": "Сократите срок на 1 ч либо проверьте другое законное основание.",
+    "derived_facts": {
+      "duration_hours": 241,
+      "eligible_other_than_duration": true
+    },
+    "trace": {
+      "scenario_id": "R04",
+      "rule_id": "CN-LIMIT",
+      "event_id": "e",
+      "event_date": "2024-12-18",
+      "version_id": "CN-240",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Лимит продлённого транзита",
+      "action": "TRANSIT_DURATION",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html; https://english.beijing.gov.cn/latest/news/202501/t20250103_3980627.html"
+      ],
+      "candidate_versions": [
+        "CN-240"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "eligible_other_than_duration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "CN-240"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "FALSE",
+          "key": "duration_hours",
+          "actual": 241,
+          "expected": 240,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "CN-240"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Остальные условия режима проверены отдельно"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "240 ч"
+        ]
+      ],
+      "remediation": "Сократить продолжительность либо проверить другое основание."
+    }
+  },
+  {
+    "id": "R05",
+    "group": "ME",
+    "expected": "PASS",
+    "verdict": "PASS",
+    "match": true,
+    "reviewed_version": "ME-ENTRY-OLD",
+    "source_ids": [
+      "ME_REGIME",
+      "ME_SERVICE"
+    ],
+    "source_hashes": {
+      "ME_REGIME": "ad48e16f913160575f60457df02815e85a13be7603610fee876d9e548f3502d9",
+      "ME_SERVICE": "f27ba3a71619642610be6f5369ddc84d95c75f6e433a217e1aa864e4c92911a0"
+    },
+    "explanation": "2026-10-31: прежний режим до 31.10.2026, 10 дней из 30.",
+    "user_message": "Отдельная виза по проверенному прежнему режиму не нужна; непрерывное пребывание ограничено 30 днями с законного въезда.",
+    "derived_facts": {
+      "ordinary_russian_tourism": true,
+      "stay_days": 10,
+      "alt_present": false,
+      "alt_kind": null,
+      "alt_issuer": null,
+      "alt_covers_stay": null,
+      "lawful_entry_before_change": null
+    },
+    "trace": {
+      "scenario_id": "R05",
+      "rule_id": "ME-ENTRY",
+      "event_id": "e",
+      "event_date": "2026-10-31",
+      "version_id": "ME-ENTRY-OLD",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Освобождение от отдельной визы",
+      "action": "ME_VISA_EXEMPTION",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation; https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije"
+      ],
+      "candidate_versions": [
+        "ME-ENTRY-OLD"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "ordinary_russian_tourism",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "ME-ENTRY-OLD"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "stay_days",
+          "actual": 10,
+          "expected": 30,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-OLD"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Законный въезд до начала нового режима"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "30 дней суммарно"
+        ]
+      ],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R06",
+    "group": "ME",
+    "expected": "FAIL",
+    "verdict": "FAIL",
+    "match": true,
+    "reviewed_version": "ME-ENTRY-NEW",
+    "source_ids": [
+      "ME_SERVICE",
+      "ME_ANNOUNCE",
+      "ME_MID"
+    ],
+    "source_hashes": {
+      "ME_SERVICE": "f27ba3a71619642610be6f5369ddc84d95c75f6e433a217e1aa864e4c92911a0",
+      "ME_ANNOUNCE": "c180a609aa2711eb1716a75f4df17cea42990e0608390b6f2d067c38696900c0",
+      "ME_MID": "8cd70eede13d965b78e66eac30e1f54dfca8796ea7968923fcc4d1558187ef53"
+    },
+    "explanation": "С 01.11.2026 действует новый режим, предусмотренного альтернативного документа нет.",
+    "user_message": "Для этого визита нужно оформить черногорскую визу или подтвердить иное законное основание.",
+    "derived_facts": {
+      "ordinary_russian_tourism": true,
+      "stay_days": 10,
+      "alt_present": false,
+      "alt_kind": null,
+      "alt_issuer": null,
+      "alt_covers_stay": null,
+      "lawful_entry_before_change": null
+    },
+    "trace": {
+      "scenario_id": "R06",
+      "rule_id": "ME-ENTRY",
+      "event_id": "e",
+      "event_date": "2026-11-01",
+      "version_id": "ME-ENTRY-NEW",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Освобождение от отдельной визы",
+      "action": "ME_VISA_EXEMPTION",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije; https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa; https://www.kdmid.ru/docs/montenegro/information-about-the-country/"
+      ],
+      "candidate_versions": [
+        "ME-ENTRY-NEW"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "ordinary_russian_tourism",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "stay_days",
+          "actual": 10,
+          "expected": 30,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "alt_present",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "STRING_IN",
+          "status": "UNKNOWN",
+          "key": "alt_kind",
+          "actual": null,
+          "expected": [
+            "VISA",
+            "RESIDENCE"
+          ],
+          "relation": "IN",
+          "reason": "MISSING",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "STRING_IN",
+          "status": "UNKNOWN",
+          "key": "alt_issuer",
+          "actual": null,
+          "expected": [
+            "SCHENGEN",
+            "AUSTRALIA",
+            "JAPAN",
+            "CANADA",
+            "NEW_ZEALAND",
+            "IRELAND",
+            "USA",
+            "UK"
+          ],
+          "relation": "IN",
+          "reason": "MISSING",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "UNKNOWN",
+          "key": "alt_covers_stay",
+          "actual": null,
+          "expected": true,
+          "relation": "=",
+          "reason": "MISSING",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "AND",
+          "status": "FALSE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Отдельное предусмотренное основание для освобождения"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "30 дней, не позднее окончания действия основания"
+        ]
+      ],
+      "remediation": "Проверить срок поездки или оформить требуемую визу."
+    }
+  },
+  {
+    "id": "R07",
+    "group": "ME",
+    "expected": "PASS",
+    "verdict": "PASS",
+    "match": true,
+    "reviewed_version": "ME-ENTRY-NEW",
+    "source_ids": [
+      "ME_SERVICE",
+      "ME_ANNOUNCE",
+      "ME_MID"
+    ],
+    "source_hashes": {
+      "ME_SERVICE": "f27ba3a71619642610be6f5369ddc84d95c75f6e433a217e1aa864e4c92911a0",
+      "ME_ANNOUNCE": "c180a609aa2711eb1716a75f4df17cea42990e0608390b6f2d067c38696900c0",
+      "ME_MID": "8cd70eede13d965b78e66eac30e1f54dfca8796ea7968923fcc4d1558187ef53"
+    },
+    "explanation": "С 01.11.2026 применяем исключение: RESIDENCE (CANADA) в перечне, действует до 2026-12-31; 12 дней из 30.",
+    "user_message": "Отдельная виза не нужна по проверенному исключению на данный срок. Остальные требования проверяются отдельно.",
+    "derived_facts": {
+      "ordinary_russian_tourism": true,
+      "stay_days": 12,
+      "alt_present": true,
+      "alt_kind": "RESIDENCE",
+      "alt_issuer": "CANADA",
+      "alt_covers_stay": true,
+      "lawful_entry_before_change": null
+    },
+    "trace": {
+      "scenario_id": "R07",
+      "rule_id": "ME-ENTRY",
+      "event_id": "e",
+      "event_date": "2026-11-05",
+      "version_id": "ME-ENTRY-NEW",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Освобождение от отдельной визы",
+      "action": "ME_VISA_EXEMPTION",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije; https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa; https://www.kdmid.ru/docs/montenegro/information-about-the-country/"
+      ],
+      "candidate_versions": [
+        "ME-ENTRY-NEW"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "ordinary_russian_tourism",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "stay_days",
+          "actual": 12,
+          "expected": 30,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "alt_present",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "STRING_IN",
+          "status": "TRUE",
+          "key": "alt_kind",
+          "actual": "RESIDENCE",
+          "expected": [
+            "VISA",
+            "RESIDENCE"
+          ],
+          "relation": "IN",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "STRING_IN",
+          "status": "TRUE",
+          "key": "alt_issuer",
+          "actual": "CANADA",
+          "expected": [
+            "SCHENGEN",
+            "AUSTRALIA",
+            "JAPAN",
+            "CANADA",
+            "NEW_ZEALAND",
+            "IRELAND",
+            "USA",
+            "UK"
+          ],
+          "relation": "IN",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "alt_covers_stay",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "AND",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Отдельное предусмотренное основание для освобождения"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "30 дней, не позднее окончания действия основания"
+        ]
+      ],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R08",
+    "group": "ME",
+    "expected": "FAIL",
+    "verdict": "FAIL",
+    "match": true,
+    "reviewed_version": "ME-ENTRY-NEW",
+    "source_ids": [
+      "ME_SERVICE",
+      "ME_ANNOUNCE",
+      "ME_MID"
+    ],
+    "source_hashes": {
+      "ME_SERVICE": "f27ba3a71619642610be6f5369ddc84d95c75f6e433a217e1aa864e4c92911a0",
+      "ME_ANNOUNCE": "c180a609aa2711eb1716a75f4df17cea42990e0608390b6f2d067c38696900c0",
+      "ME_MID": "8cd70eede13d965b78e66eac30e1f54dfca8796ea7968923fcc4d1558187ef53"
+    },
+    "explanation": "С 01.11.2026 льгота не дольше 30 дней и срока документа; документ истекает 2026-11-05, раньше окончания заявленного 10-дневного визита.",
+    "user_message": "Льгота не покрывает всю поездку. Сократите срок до окончания документа либо оформите необходимую визу.",
+    "derived_facts": {
+      "ordinary_russian_tourism": true,
+      "stay_days": 10,
+      "alt_present": true,
+      "alt_kind": "VISA",
+      "alt_issuer": "SCHENGEN",
+      "alt_covers_stay": false,
+      "lawful_entry_before_change": null
+    },
+    "trace": {
+      "scenario_id": "R08",
+      "rule_id": "ME-ENTRY",
+      "event_id": "e",
+      "event_date": "2026-11-01",
+      "version_id": "ME-ENTRY-NEW",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Освобождение от отдельной визы",
+      "action": "ME_VISA_EXEMPTION",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije; https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa; https://www.kdmid.ru/docs/montenegro/information-about-the-country/"
+      ],
+      "candidate_versions": [
+        "ME-ENTRY-NEW"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "ordinary_russian_tourism",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "stay_days",
+          "actual": 10,
+          "expected": 30,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "alt_present",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "STRING_IN",
+          "status": "TRUE",
+          "key": "alt_kind",
+          "actual": "VISA",
+          "expected": [
+            "VISA",
+            "RESIDENCE"
+          ],
+          "relation": "IN",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "STRING_IN",
+          "status": "TRUE",
+          "key": "alt_issuer",
+          "actual": "SCHENGEN",
+          "expected": [
+            "SCHENGEN",
+            "AUSTRALIA",
+            "JAPAN",
+            "CANADA",
+            "NEW_ZEALAND",
+            "IRELAND",
+            "USA",
+            "UK"
+          ],
+          "relation": "IN",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "alt_covers_stay",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        },
+        {
+          "op": "AND",
+          "status": "FALSE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-ENTRY-NEW"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Отдельное предусмотренное основание для освобождения"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "30 дней, не позднее окончания действия основания"
+        ]
+      ],
+      "remediation": "Проверить срок поездки или оформить требуемую визу."
+    }
+  },
+  {
+    "id": "R09",
+    "group": "ME",
+    "expected": "PASS",
+    "verdict": "PASS",
+    "match": true,
+    "reviewed_version": "ME-STAY-TRANSITION",
+    "source_ids": [
+      "ME_SERVICE"
+    ],
+    "source_hashes": {
+      "ME_SERVICE": "f27ba3a71619642610be6f5369ddc84d95c75f6e433a217e1aa864e4c92911a0"
+    },
+    "explanation": "Законный въезд до 01.11.2026, непрерывное пребывание 20 дней из 30.",
+    "user_message": "Можно продолжить указанное непрерывное пребывание по переходному правилу; новый въезд оценивается отдельно.",
+    "derived_facts": {
+      "ordinary_russian_tourism": true,
+      "stay_days": 20,
+      "alt_present": null,
+      "alt_kind": null,
+      "alt_issuer": null,
+      "alt_covers_stay": null,
+      "lawful_entry_before_change": true
+    },
+    "trace": {
+      "scenario_id": "R09",
+      "rule_id": "ME-STAY",
+      "event_id": "e",
+      "event_date": "2026-11-01",
+      "version_id": "ME-STAY-TRANSITION",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Переходное продолжение пребывания",
+      "action": "ME_TRANSITION_STAY",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije"
+      ],
+      "candidate_versions": [
+        "ME-STAY-TRANSITION"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "ordinary_russian_tourism",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "ME-STAY-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "lawful_entry_before_change",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-STAY-TRANSITION"
+        },
+        {
+          "op": "INTEGER_LTE",
+          "status": "TRUE",
+          "key": "stay_days",
+          "actual": 20,
+          "expected": 30,
+          "relation": "<=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-STAY-TRANSITION"
+        },
+        {
+          "op": "AND",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "ME-STAY-TRANSITION"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Законно въехал до начала нового режима, непрерывно остаётся"
+      ],
+      "limitations": [
+        [
+          "Предел",
+          "30 дней суммарно с даты въезда"
+        ]
+      ],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R10",
+    "group": "GB",
+    "expected": "PASS",
+    "verdict": "PASS",
+    "match": true,
+    "reviewed_version": "UK-CO-TRANSITION",
+    "source_ids": [
+      "UK_AFTER",
+      "UK_CONFIRM"
+    ],
+    "source_hashes": {
+      "UK_AFTER": "886e55f247a0965431b7d4427b39f234e1378084ef57f6d1969150a990198c69",
+      "UK_CONFIRM": "2599820a1e9cad16e54cc58c8962f6ccd800e67024a3cf747d568c28be042611"
+    },
+    "explanation": "Бронь требуется строго до 26.11.2024 15:00 GMT, прибытие — не позднее 24.12.2024 15:00 GMT. Обе границы соблюдены.",
+    "user_message": "Переходное освобождение от visitor visa применимо при указанных условиях.",
+    "derived_facts": {
+      "standard_colombian_visit": true,
+      "confirmed": true,
+      "unchanged": true,
+      "booking_strictly_before_cutoff": true,
+      "arrival_no_later_than_cutoff": true
+    },
+    "trace": {
+      "scenario_id": "R10",
+      "rule_id": "UK-CO",
+      "event_id": "e",
+      "event_date": "2024-12-24",
+      "version_id": "UK-CO-TRANSITION",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Переходное освобождение visitor visa",
+      "action": "UK_VISITOR_VISA_EXEMPTION",
+      "outcome": "PERMISSION_CONDITIONS_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "UK-CO-TRANSITION"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "confirmed",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "unchanged",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "booking_strictly_before_cutoff",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "arrival_no_later_than_cutoff",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "AND",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Подтверждённое неизменённое бронирование"
+      ],
+      "limitations": [
+        [
+          "Бронирование",
+          "строго до 26.11.2024 15:00 GMT"
+        ],
+        [
+          "Прибытие",
+          "не позднее 24.12.2024 15:00 GMT"
+        ]
+      ],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R11",
+    "group": "GB",
+    "expected": "FAIL",
+    "verdict": "FAIL",
+    "match": true,
+    "reviewed_version": "UK-CO-TRANSITION",
+    "source_ids": [
+      "UK_AFTER",
+      "UK_CONFIRM"
+    ],
+    "source_hashes": {
+      "UK_AFTER": "886e55f247a0965431b7d4427b39f234e1378084ef57f6d1969150a990198c69",
+      "UK_CONFIRM": "2599820a1e9cad16e54cc58c8962f6ccd800e67024a3cf747d568c28be042611"
+    },
+    "explanation": "Бронь требуется строго до 26.11.2024 15:00 GMT, прибытие — не позднее 24.12.2024 15:00 GMT. Бронь оформлена не раньше предельного момента.",
+    "user_message": "Переходное освобождение не применяется; для такого визита требуется visitor visa.",
+    "derived_facts": {
+      "standard_colombian_visit": true,
+      "confirmed": true,
+      "unchanged": true,
+      "booking_strictly_before_cutoff": false,
+      "arrival_no_later_than_cutoff": true
+    },
+    "trace": {
+      "scenario_id": "R11",
+      "rule_id": "UK-CO",
+      "event_id": "e",
+      "event_date": "2024-11-27",
+      "version_id": "UK-CO-TRANSITION",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Переходное освобождение visitor visa",
+      "action": "UK_VISITOR_VISA_EXEMPTION",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "UK-CO-TRANSITION"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "confirmed",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "unchanged",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "booking_strictly_before_cutoff",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "arrival_no_later_than_cutoff",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "AND",
+          "status": "FALSE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Подтверждённое неизменённое бронирование"
+      ],
+      "limitations": [
+        [
+          "Бронирование",
+          "строго до 26.11.2024 15:00 GMT"
+        ],
+        [
+          "Прибытие",
+          "не позднее 24.12.2024 15:00 GMT"
+        ]
+      ],
+      "remediation": "При неприменимости льготы для визита требуется отдельная visitor visa."
+    }
+  },
+  {
+    "id": "R12",
+    "group": "GB",
+    "expected": "FAIL",
+    "verdict": "FAIL",
+    "match": true,
+    "reviewed_version": "UK-CO-TRANSITION",
+    "source_ids": [
+      "UK_AFTER",
+      "UK_CONFIRM"
+    ],
+    "source_hashes": {
+      "UK_AFTER": "886e55f247a0965431b7d4427b39f234e1378084ef57f6d1969150a990198c69",
+      "UK_CONFIRM": "2599820a1e9cad16e54cc58c8962f6ccd800e67024a3cf747d568c28be042611"
+    },
+    "explanation": "Бронь требуется строго до 26.11.2024 15:00 GMT, прибытие — не позднее 24.12.2024 15:00 GMT. Прибытие позже окончания льготы.",
+    "user_message": "Переходное освобождение не применяется; для такого визита требуется visitor visa.",
+    "derived_facts": {
+      "standard_colombian_visit": true,
+      "confirmed": true,
+      "unchanged": true,
+      "booking_strictly_before_cutoff": true,
+      "arrival_no_later_than_cutoff": false
+    },
+    "trace": {
+      "scenario_id": "R12",
+      "rule_id": "UK-CO",
+      "event_id": "e",
+      "event_date": "2024-12-24",
+      "version_id": "UK-CO-TRANSITION",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Переходное освобождение visitor visa",
+      "action": "UK_VISITOR_VISA_EXEMPTION",
+      "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "UK-CO-TRANSITION"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "confirmed",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "unchanged",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "booking_strictly_before_cutoff",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "arrival_no_later_than_cutoff",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "AND",
+          "status": "FALSE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Подтверждённое неизменённое бронирование"
+      ],
+      "limitations": [
+        [
+          "Бронирование",
+          "строго до 26.11.2024 15:00 GMT"
+        ],
+        [
+          "Прибытие",
+          "не позднее 24.12.2024 15:00 GMT"
+        ]
+      ],
+      "remediation": "При неприменимости льготы для визита требуется отдельная visitor visa."
+    }
+  },
+  {
+    "id": "R13",
+    "group": "GB",
+    "expected": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "match": true,
+    "reviewed_version": "UK-CO-TRANSITION",
+    "source_ids": [
+      "UK_AFTER",
+      "UK_CONFIRM"
+    ],
+    "source_hashes": {
+      "UK_AFTER": "886e55f247a0965431b7d4427b39f234e1378084ef57f6d1969150a990198c69",
+      "UK_CONFIRM": "2599820a1e9cad16e54cc58c8962f6ccd800e67024a3cf747d568c28be042611"
+    },
+    "explanation": "Бронь требуется строго до 26.11.2024 15:00 GMT, прибытие — не позднее 24.12.2024 15:00 GMT. Время первоначальной брони неизвестно.",
+    "user_message": "Уточните дату и время первоначального подтверждённого бронирования; без этого льготу нельзя подтвердить.",
+    "derived_facts": {
+      "standard_colombian_visit": true,
+      "confirmed": true,
+      "unchanged": true,
+      "booking_strictly_before_cutoff": null,
+      "arrival_no_later_than_cutoff": true
+    },
+    "trace": {
+      "scenario_id": "R13",
+      "rule_id": "UK-CO",
+      "event_id": "e",
+      "event_date": "2024-11-27",
+      "version_id": "UK-CO-TRANSITION",
+      "determination": "SELECTED",
+      "check": "UNKNOWN",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "PERMISSION",
+      "title": "Переходное освобождение visitor visa",
+      "action": "UK_VISITOR_VISA_EXEMPTION",
+      "outcome": "UNRESOLVED",
+      "source_refs": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-334-26-november-2024-accessible"
+      ],
+      "candidate_versions": [
+        "UK-CO-TRANSITION"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "standard_colombian_visit",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "confirmed",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "unchanged",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "UNKNOWN",
+          "key": "booking_strictly_before_cutoff",
+          "actual": null,
+          "expected": true,
+          "relation": "=",
+          "reason": "MISSING",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "arrival_no_later_than_cutoff",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        },
+        {
+          "op": "AND",
+          "status": "UNKNOWN",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "UK-CO-TRANSITION"
+        }
+      ],
+      "missing_facts": [
+        "booking_strictly_before_cutoff"
+      ],
+      "conditions": [
+        "Подтверждённое неизменённое бронирование"
+      ],
+      "limitations": [
+        [
+          "Бронирование",
+          "строго до 26.11.2024 15:00 GMT"
+        ],
+        [
+          "Прибытие",
+          "не позднее 24.12.2024 15:00 GMT"
+        ]
+      ],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R14",
+    "group": "TH",
+    "expected": "NOT_APPLICABLE",
+    "verdict": "NOT_APPLICABLE",
+    "match": true,
+    "reviewed_version": "TH-BEFORE-TDAC",
+    "source_ids": [
+      "TH_ANNOUNCE",
+      "TH_MFA"
+    ],
+    "source_hashes": {
+      "TH_ANNOUNCE": "ba4db7eb0f11720cc5ddcafb8fb3ff5cf2c2c7847ee8479c3854ab8700149622",
+      "TH_MFA": "b4db9a778babd87b95273deb089a9cd221d87a0ea5cb17b9b81ff6495f9d611f"
+    },
+    "explanation": "TDAC введена с 01.05.2025; на 30.04.2025 это требование не действовало.",
+    "user_message": "TDAC для указанной даты не требуется; другие въездные документы проверяются отдельно.",
+    "derived_facts": {
+      "foreign_national": true,
+      "passes_immigration": true,
+      "border_pass": false,
+      "tdac_present": false
+    },
+    "trace": {
+      "scenario_id": "R14",
+      "rule_id": "TH-TDAC",
+      "event_id": "e",
+      "event_date": "2025-04-30",
+      "version_id": null,
+      "determination": "NOT_APPLICABLE",
+      "check": "NOT_RUN",
+      "reason": "NO_APPLICABLE_VERSION",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "OBLIGATION",
+      "title": "Требование электронной карты прибытия TDAC",
+      "action": "",
+      "outcome": "NOT_APPLICABLE",
+      "source_refs": [
+        "https://athens.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-to-start-on-1-m?cate=62de4e9e67087a1ba066a7a3; https://www.mfa.go.th/en/content/weeklypress10apr-en"
+      ],
+      "candidate_versions": [
+        "TH-BEFORE-TDAC"
+      ],
+      "trace": [
+        {
+          "op": "FALSE",
+          "status": "FALSE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-BEFORE-TDAC"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R15",
+    "group": "TH",
+    "expected": "FAIL",
+    "verdict": "FAIL",
+    "match": true,
+    "reviewed_version": "TH-TDAC",
+    "source_ids": [
+      "TH_ANNOUNCE",
+      "TH_MFA",
+      "TH_FAQ"
+    ],
+    "source_hashes": {
+      "TH_ANNOUNCE": "ba4db7eb0f11720cc5ddcafb8fb3ff5cf2c2c7847ee8479c3854ab8700149622",
+      "TH_MFA": "b4db9a778babd87b95273deb089a9cd221d87a0ea5cb17b9b81ff6495f9d611f",
+      "TH_FAQ": "5cf7dbf5bbd6a58ce60ea577a22327729ac5e37d865ea263333cb63a29c0d6e0"
+    },
+    "explanation": "С 01.05.2025 для въезжающих иностранцев TDAC обязательна отдельно от визы; контроль проходится.",
+    "user_message": "Виза не заменяет TDAC. Оформите карту перед прохождением контроля.",
+    "derived_facts": {
+      "foreign_national": true,
+      "passes_immigration": true,
+      "border_pass": false,
+      "tdac_present": false
+    },
+    "trace": {
+      "scenario_id": "R15",
+      "rule_id": "TH-TDAC",
+      "event_id": "e",
+      "event_date": "2025-05-01",
+      "version_id": "TH-TDAC",
+      "determination": "SELECTED",
+      "check": "UNSATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "OBLIGATION",
+      "title": "Требование электронной карты прибытия TDAC",
+      "action": "",
+      "outcome": "OBLIGATION_NOT_MET",
+      "source_refs": [
+        "https://athens.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-to-start-on-1-m?cate=62de4e9e67087a1ba066a7a3; https://www.mfa.go.th/en/content/weeklypress10apr-en; https://tdac.immigration.go.th/manual/en/faq.html"
+      ],
+      "candidate_versions": [
+        "TH-TDAC"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "foreign_national",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "passes_immigration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "border_pass",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "NOT",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "AND",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "tdac_present",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "TH-TDAC"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Иностранные путешественники, проходящие иммиграционный контроль, без Border Pass"
+      ],
+      "limitations": [],
+      "remediation": "Оформить действующую TDAC для этой поездки."
+    }
+  },
+  {
+    "id": "R16",
+    "group": "TH",
+    "expected": "PASS",
+    "verdict": "PASS",
+    "match": true,
+    "reviewed_version": "TH-TDAC",
+    "source_ids": [
+      "TH_ANNOUNCE",
+      "TH_MFA",
+      "TH_FAQ"
+    ],
+    "source_hashes": {
+      "TH_ANNOUNCE": "ba4db7eb0f11720cc5ddcafb8fb3ff5cf2c2c7847ee8479c3854ab8700149622",
+      "TH_MFA": "b4db9a778babd87b95273deb089a9cd221d87a0ea5cb17b9b81ff6495f9d611f",
+      "TH_FAQ": "5cf7dbf5bbd6a58ce60ea577a22327729ac5e37d865ea263333cb63a29c0d6e0"
+    },
+    "explanation": "С 01.05.2025 для въезжающих иностранцев TDAC обязательна отдельно от визы; контроль проходится.",
+    "user_message": "Требование выполнено: действующая TDAC для этой поездки имеется.",
+    "derived_facts": {
+      "foreign_national": true,
+      "passes_immigration": true,
+      "border_pass": false,
+      "tdac_present": true
+    },
+    "trace": {
+      "scenario_id": "R16",
+      "rule_id": "TH-TDAC",
+      "event_id": "e",
+      "event_date": "2025-05-01",
+      "version_id": "TH-TDAC",
+      "determination": "SELECTED",
+      "check": "SATISFIED",
+      "reason": "PREDICATE_EVALUATED",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "OBLIGATION",
+      "title": "Требование электронной карты прибытия TDAC",
+      "action": "",
+      "outcome": "OBLIGATION_MET",
+      "source_refs": [
+        "https://athens.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-to-start-on-1-m?cate=62de4e9e67087a1ba066a7a3; https://www.mfa.go.th/en/content/weeklypress10apr-en; https://tdac.immigration.go.th/manual/en/faq.html"
+      ],
+      "candidate_versions": [
+        "TH-TDAC"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "foreign_national",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "passes_immigration",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "border_pass",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "NOT",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "AND",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "tdac_present",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "PREDICATE",
+          "version_id": "TH-TDAC"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [
+        "Иностранные путешественники, проходящие иммиграционный контроль, без Border Pass"
+      ],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R17",
+    "group": "TH",
+    "expected": "NOT_APPLICABLE",
+    "verdict": "NOT_APPLICABLE",
+    "match": true,
+    "reviewed_version": "TH-TDAC",
+    "source_ids": [
+      "TH_ANNOUNCE",
+      "TH_MFA",
+      "TH_FAQ"
+    ],
+    "source_hashes": {
+      "TH_ANNOUNCE": "ba4db7eb0f11720cc5ddcafb8fb3ff5cf2c2c7847ee8479c3854ab8700149622",
+      "TH_MFA": "b4db9a778babd87b95273deb089a9cd221d87a0ea5cb17b9b81ff6495f9d611f",
+      "TH_FAQ": "5cf7dbf5bbd6a58ce60ea577a22327729ac5e37d865ea263333cb63a29c0d6e0"
+    },
+    "explanation": "С 01.05.2025 действует TDAC, но транзит без иммиграционного контроля освобождён.",
+    "user_message": "При подтверждённой пересадке без прохождения контроля TDAC не нужна.",
+    "derived_facts": {
+      "foreign_national": true,
+      "passes_immigration": false,
+      "border_pass": false,
+      "tdac_present": false
+    },
+    "trace": {
+      "scenario_id": "R17",
+      "rule_id": "TH-TDAC",
+      "event_id": "e",
+      "event_date": "2025-05-02",
+      "version_id": null,
+      "determination": "NOT_APPLICABLE",
+      "check": "NOT_RUN",
+      "reason": "NO_APPLICABLE_VERSION",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "OBLIGATION",
+      "title": "Требование электронной карты прибытия TDAC",
+      "action": "",
+      "outcome": "NOT_APPLICABLE",
+      "source_refs": [
+        "https://athens.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-to-start-on-1-m?cate=62de4e9e67087a1ba066a7a3; https://www.mfa.go.th/en/content/weeklypress10apr-en; https://tdac.immigration.go.th/manual/en/faq.html"
+      ],
+      "candidate_versions": [
+        "TH-TDAC"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "foreign_national",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "passes_immigration",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "border_pass",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "NOT",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "AND",
+          "status": "FALSE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        }
+      ],
+      "missing_facts": [],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  },
+  {
+    "id": "R18",
+    "group": "TH",
+    "expected": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "match": true,
+    "reviewed_version": "TH-TDAC",
+    "source_ids": [
+      "TH_ANNOUNCE",
+      "TH_MFA",
+      "TH_FAQ"
+    ],
+    "source_hashes": {
+      "TH_ANNOUNCE": "ba4db7eb0f11720cc5ddcafb8fb3ff5cf2c2c7847ee8479c3854ab8700149622",
+      "TH_MFA": "b4db9a778babd87b95273deb089a9cd221d87a0ea5cb17b9b81ff6495f9d611f",
+      "TH_FAQ": "5cf7dbf5bbd6a58ce60ea577a22327729ac5e37d865ea263333cb63a29c0d6e0"
+    },
+    "explanation": "TDAC с 01.05.2025, исключение зависит от прохождения иммиграционного контроля.",
+    "user_message": "Уточните у перевозчика, потребуется ли пройти иммиграционный контроль. При прохождении оформите TDAC.",
+    "derived_facts": {
+      "foreign_national": true,
+      "passes_immigration": null,
+      "border_pass": false,
+      "tdac_present": false
+    },
+    "trace": {
+      "scenario_id": "R18",
+      "rule_id": "TH-TDAC",
+      "event_id": "e",
+      "event_date": "2025-05-02",
+      "version_id": null,
+      "determination": "UNKNOWN",
+      "check": "NOT_RUN",
+      "reason": "APPLICABILITY_UNKNOWN",
+      "snapshot_id": "REAL-CHANGE-FINAL-AUTHOR-DEMO-20261224",
+      "modality": "OBLIGATION",
+      "title": "Требование электронной карты прибытия TDAC",
+      "action": "",
+      "outcome": "UNRESOLVED",
+      "source_refs": [
+        "https://athens.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-to-start-on-1-m?cate=62de4e9e67087a1ba066a7a3; https://www.mfa.go.th/en/content/weeklypress10apr-en; https://tdac.immigration.go.th/manual/en/faq.html"
+      ],
+      "candidate_versions": [
+        "TH-TDAC"
+      ],
+      "trace": [
+        {
+          "op": "BOOL_EQ",
+          "status": "TRUE",
+          "key": "foreign_national",
+          "actual": true,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "UNKNOWN",
+          "key": "passes_immigration",
+          "actual": null,
+          "expected": true,
+          "relation": "=",
+          "reason": "MISSING",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "BOOL_EQ",
+          "status": "FALSE",
+          "key": "border_pass",
+          "actual": false,
+          "expected": true,
+          "relation": "=",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "NOT",
+          "status": "TRUE",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        },
+        {
+          "op": "AND",
+          "status": "UNKNOWN",
+          "key": "",
+          "actual": null,
+          "expected": null,
+          "relation": "",
+          "reason": "",
+          "stage": "APPLICABILITY",
+          "version_id": "TH-TDAC"
+        }
+      ],
+      "missing_facts": [
+        "passes_immigration"
+      ],
+      "conditions": [],
+      "limitations": [],
+      "remediation": ""
+    }
+  }
+]

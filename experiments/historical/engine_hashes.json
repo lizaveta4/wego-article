@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "62732da9f1428e9f66cc0d3df4f9ecdbb2d1ef03a97ccbfb87f914c99ad691d6",
+  "files": {
+    "baseline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline/engine.py": "8c06f669593cbcf2b5b043dd5a48af2887067784d39b17e94dd5f3c06ff13d81",
+    "baseline/metrics.py": "fe7dbc27a6f1076065d4073833e937347a175f3daacf4b65df4d9200723198d4",
+    "baseline/scenarios.py": "26143ff3b0227db91586552f0a47bff5a305fb011aea5e62ffde4b45bba6e5e1",
+    "baseline/test_experiment.py": "5cc228afb9f544577d74996fd6180cb8c90ff0ada515c72a8e006fba2595d5bc",
+    "baseline/test_holdout.py": "0389e046c0ce505cfa23dee12f2c10e415a6010dc05cbe5ad4c04998fb8793b4",
+    "demo.py": "69f8b81c83d04c58f095135e15d0719a4c9477e5242535865a4e480f169abe41",
+    "scenario_suite.py": "209a49b6c14936e7056544c13fee8f08962b3d80b33e54b60ed885d2cbf2a634",
+    "test_extended.py": "6df8e97642f7248417c717db3bfcf7bcbe350d6f6d2d13109c123fc32d61d460",
+    "test_scenario_suite.py": "2600990961a97d36e4ed5c7299b26b6fc06e13b34eae400299c1d5ba6037c706",
+    "vigo_engine.py": "f19781c76e9ff25d4f0d635a39378a394d76812fc4efd7136bc466b42bc6c1e0"
+  }
+}

@@ -1,0 +1,2097 @@
+{
+  "cases": [
+    {
+      "case_id": "M01",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "e1",
+              "rule_id": "DEP",
+              "version_id": "DEP-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "LAND-P",
+              "version_id": "LAND-P-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "LAND-B",
+              "version_id": "LAND-B-27",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PROHIBITION_NOT_TRIGGERED"
+            },
+            {
+              "event_id": "e3",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "LAND-P",
+              "version_id": "LAND-P-27",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_NOT_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "LAND-B",
+              "version_id": "LAND-B-27",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PROHIBITION_NOT_TRIGGERED"
+            },
+            {
+              "event_id": "e6",
+              "rule_id": "RET",
+              "version_id": "RET-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "e2",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            },
+            {
+              "event_id": "e5",
+              "action": "EXIT_TO_CITY",
+              "status": "CONDITIONS_NOT_MET"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "e1",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e2",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e3",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e4",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e5",
+              "status": "OBSTACLE"
+            },
+            {
+              "event_id": "e6",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M02",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "e1",
+              "rule_id": "DEP",
+              "version_id": "DEP-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "AIR-P",
+              "version_id": "AIR-P-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "AIR-O",
+              "version_id": "AIR-O-27",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "e3",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "RET",
+              "version_id": "RET-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "e2",
+              "action": "STAY_AIRSIDE",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "e1",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e2",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "e3",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e4",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e5",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M03",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "e1",
+              "rule_id": "DEP",
+              "version_id": "DEP-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "AIR-P",
+              "version_id": "AIR-P-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "AIR-O",
+              "version_id": "AIR-O-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-27",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-X-27",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e6",
+              "rule_id": "RET",
+              "version_id": "RET-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "e2",
+              "action": "STAY_AIRSIDE",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            },
+            {
+              "event_id": "e3",
+              "action": "STAY_AIRSIDE",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "e1",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e2",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e3",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "e4",
+              "status": "OBSTACLE"
+            },
+            {
+              "event_id": "e5",
+              "status": "OBSTACLE"
+            },
+            {
+              "event_id": "e6",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M04",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "e1",
+              "rule_id": "DEP",
+              "version_id": "DEP-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "LAND-P",
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "LAND-B",
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "e3",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "RET",
+              "version_id": "RET-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "e2",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "e1",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e2",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "e3",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e4",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e5",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M05",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "e1",
+              "rule_id": "DEP",
+              "version_id": "DEP-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "LAND-P",
+              "version_id": "LAND-P-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "e2",
+              "rule_id": "LAND-B",
+              "version_id": "LAND-B-27",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PROHIBITION_NOT_TRIGGERED"
+            },
+            {
+              "event_id": "e3",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e4",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "LAND-P",
+              "version_id": "LAND-P-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "e5",
+              "rule_id": "LAND-B",
+              "version_id": "LAND-B-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PROHIBITION_TRIGGERED"
+            },
+            {
+              "event_id": "e6",
+              "rule_id": "RET",
+              "version_id": "RET-27",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "e2",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            },
+            {
+              "event_id": "e5",
+              "action": "EXIT_TO_CITY",
+              "status": "CONFLICT"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "e1",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e2",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e3",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e4",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "e5",
+              "status": "OBSTACLE"
+            },
+            {
+              "event_id": "e6",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M06",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "normal",
+              "rule_id": "PASS-E",
+              "version_id": "PASS-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "leap",
+              "rule_id": "PASS-E",
+              "version_id": "PASS-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M07",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "early",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "start",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "end",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "late",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M08",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "first",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "second",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "third",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M09",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "entry",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "PASS-E",
+              "version_id": "PASS-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": [
+            {
+              "event_id": "entry",
+              "status": "OBSTACLE"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M10",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "entry",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "PASS-E",
+              "version_id": "PASS-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "INS-E",
+              "version_id": "INS-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "exit",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-X-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "exit",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "exit",
+              "rule_id": "INS-X",
+              "version_id": "INS-X-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": [
+            {
+              "event_id": "entry",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "exit",
+              "status": "OBSTACLE"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M11",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "has-card",
+              "rule_id": "VISA-X",
+              "version_id": null,
+              "determination": "NOT_APPLICABLE",
+              "check": "NOT_RUN",
+              "outcome": "NOT_APPLICABLE"
+            },
+            {
+              "event_id": "no-card",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-X-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "unknown-card",
+              "rule_id": "VISA-X",
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "other-citizen",
+              "rule_id": "VISA-X",
+              "version_id": null,
+              "determination": "NOT_APPLICABLE",
+              "check": "NOT_RUN",
+              "outcome": "NOT_APPLICABLE"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M12",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "priority",
+              "rule_id": "VISA-TIER",
+              "version_id": null,
+              "determination": "VERSION_OVERLAP",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "ordinary",
+              "rule_id": "VISA-TIER",
+              "version_id": "VISA-TIER-A",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "unknown-class",
+              "rule_id": "VISA-TIER",
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M13",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "last-old",
+              "rule_id": "ENTRY-REG",
+              "version_id": "ENTRY-REG-A",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "gap-start",
+              "rule_id": "ENTRY-REG",
+              "version_id": null,
+              "determination": "VERSION_GAP",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "gap-end",
+              "rule_id": "ENTRY-REG",
+              "version_id": null,
+              "determination": "VERSION_GAP",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "first-new",
+              "rule_id": "ENTRY-REG",
+              "version_id": "ENTRY-REG-B",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M14",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "CITY-APPROVED",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-INS",
+              "version_id": null,
+              "determination": "CATALOG_UNAVAILABLE",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "transit",
+              "status": "UNCONFIRMED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M15",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "BORDER-B",
+              "version_id": "BORDER-B-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PROHIBITION_TRIGGERED"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            },
+            {
+              "event_id": "transit",
+              "action": "VISIT_BORDER_REGION",
+              "status": "PROHIBITED_BY_CHECKED_RULE"
+            },
+            {
+              "event_id": "transit",
+              "action": "OVERNIGHT_STAY",
+              "status": "NO_PERMISSION_ESTABLISHED"
+            }
+          ],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M16",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "absent",
+              "rule_id": "VISA-CHECK",
+              "version_id": "VISA-CHECK-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "expiry-missing",
+              "rule_id": "VISA-CHECK",
+              "version_id": "VISA-CHECK-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "expiry-conflict",
+              "rule_id": "VISA-CHECK",
+              "version_id": "VISA-CHECK-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M17",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "one-known",
+              "rule_id": "ALT-DOC",
+              "version_id": "ALT-DOC-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "other-unknown",
+              "rule_id": "ALT-DOC",
+              "version_id": "ALT-DOC-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "both-absent",
+              "rule_id": "ALT-DOC",
+              "version_id": "ALT-DOC-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M18",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "hours-text",
+              "rule_id": "LAND-LIMIT",
+              "version_id": "LAND-LIMIT-V1",
+              "determination": "SELECTED",
+              "check": "ERROR",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "hours-text",
+              "rule_id": "TICKET",
+              "version_id": "TICKET-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "ticket-number",
+              "rule_id": "LAND-LIMIT",
+              "version_id": "LAND-LIMIT-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "ticket-number",
+              "rule_id": "TICKET",
+              "version_id": "TICKET-V1",
+              "determination": "SELECTED",
+              "check": "ERROR",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "citizenship-number",
+              "rule_id": "LAND-LIMIT",
+              "version_id": null,
+              "determination": "ERROR",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "citizenship-number",
+              "rule_id": "TICKET",
+              "version_id": "TICKET-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "valid-types",
+              "rule_id": "LAND-LIMIT",
+              "version_id": "LAND-LIMIT-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "valid-types",
+              "rule_id": "TICKET",
+              "version_id": "TICKET-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "hours-text",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "ticket-number",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "citizenship-number",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "valid-types",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            }
+          ],
+          "route": []
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M19",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": null,
+              "rule_id": null,
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "transit",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "entry",
+              "status": "OBSTACLE"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M20",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "conflicting-ban",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "conflicting-ban",
+              "rule_id": "CITY-B",
+              "version_id": "CITY-B-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "missing-ban",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "missing-ban",
+              "rule_id": "CITY-B",
+              "version_id": "CITY-B-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "confirmed-no-ban",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "confirmed-no-ban",
+              "rule_id": "CITY-B",
+              "version_id": "CITY-B-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PROHIBITION_NOT_TRIGGERED"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "conflicting-ban",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "missing-ban",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "confirmed-no-ban",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "conflicting-ban",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "missing-ban",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "confirmed-no-ban",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M21",
+      "phases": [
+        {
+          "phase": "before",
+          "rows": [
+            {
+              "event_id": "early",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-24-OPEN",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "late-long",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-24-OPEN",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "late-short",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-24-OPEN",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "early",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            },
+            {
+              "event_id": "late-long",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            },
+            {
+              "event_id": "late-short",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            }
+          ],
+          "route": []
+        },
+        {
+          "phase": "after",
+          "rows": [
+            {
+              "event_id": "early",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-24-CLOSED",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "late-long",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-12",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_NOT_MET"
+            },
+            {
+              "event_id": "late-short",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-12",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "early",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            },
+            {
+              "event_id": "late-long",
+              "action": "EXIT_TO_CITY",
+              "status": "CONDITIONS_NOT_MET"
+            },
+            {
+              "event_id": "late-short",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            }
+          ],
+          "route": []
+        }
+      ],
+      "changes": [
+        {
+          "event_id": "early",
+          "rule_id": "CITY-LIMIT",
+          "kind": "PROVENANCE_ONLY"
+        },
+        {
+          "event_id": "late-long",
+          "rule_id": "CITY-LIMIT",
+          "kind": "SEMANTIC_CHANGE"
+        },
+        {
+          "event_id": "late-short",
+          "rule_id": "CITY-LIMIT",
+          "kind": "SEMANTIC_CHANGE"
+        }
+      ]
+    },
+    {
+      "case_id": "M22",
+      "phases": [
+        {
+          "phase": "before",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            }
+          ],
+          "route": []
+        },
+        {
+          "phase": "after",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "INS-O",
+              "version_id": "INS-O-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": []
+        }
+      ],
+      "changes": [
+        {
+          "event_id": "transit",
+          "rule_id": "INS-O",
+          "kind": "ADDED_RESULT"
+        }
+      ]
+    },
+    {
+      "case_id": "M23",
+      "phases": [
+        {
+          "phase": "before",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "TICKET-O",
+              "version_id": "TICKET-O-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-BAN",
+              "version_id": "CITY-BAN-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PROHIBITION_TRIGGERED"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "PROHIBITED_BY_CHECKED_RULE"
+            }
+          ],
+          "route": []
+        },
+        {
+          "phase": "after",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "TICKET-O",
+              "version_id": "TICKET-O-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": []
+        }
+      ],
+      "changes": [
+        {
+          "event_id": "transit",
+          "rule_id": "CITY-BAN",
+          "kind": "REMOVED_REQUIRES_REVIEW"
+        }
+      ]
+    },
+    {
+      "case_id": "M24",
+      "phases": [
+        {
+          "phase": "before",
+          "rows": [
+            {
+              "event_id": "present",
+              "rule_id": "ENTRY-DOC",
+              "version_id": "ENTRY-DOC-OLD",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "absent",
+              "rule_id": "ENTRY-DOC",
+              "version_id": "ENTRY-DOC-OLD",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        },
+        {
+          "phase": "after",
+          "rows": [
+            {
+              "event_id": "present",
+              "rule_id": "ENTRY-DOC",
+              "version_id": "ENTRY-DOC-NEW",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "absent",
+              "rule_id": "ENTRY-DOC",
+              "version_id": "ENTRY-DOC-NEW",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": [
+        {
+          "event_id": "present",
+          "rule_id": "ENTRY-DOC",
+          "kind": "PROVENANCE_ONLY"
+        },
+        {
+          "event_id": "absent",
+          "rule_id": "ENTRY-DOC",
+          "kind": "PROVENANCE_ONLY"
+        }
+      ]
+    },
+    {
+      "case_id": "M25",
+      "phases": [
+        {
+          "phase": "before",
+          "rows": [
+            {
+              "event_id": "early",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-OPEN",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "late-card",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-OPEN",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "late-unknown",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-OPEN",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        },
+        {
+          "phase": "after",
+          "rows": [
+            {
+              "event_id": "early",
+              "rule_id": "VISA-X",
+              "version_id": "VISA-CLOSED",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "late-card",
+              "rule_id": "VISA-X",
+              "version_id": null,
+              "determination": "NOT_APPLICABLE",
+              "check": "NOT_RUN",
+              "outcome": "NOT_APPLICABLE"
+            },
+            {
+              "event_id": "late-unknown",
+              "rule_id": "VISA-X",
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            }
+          ],
+          "opportunities": [],
+          "route": []
+        }
+      ],
+      "changes": [
+        {
+          "event_id": "early",
+          "rule_id": "VISA-X",
+          "kind": "PROVENANCE_ONLY"
+        },
+        {
+          "event_id": "late-card",
+          "rule_id": "VISA-X",
+          "kind": "SEMANTIC_CHANGE"
+        },
+        {
+          "event_id": "late-unknown",
+          "rule_id": "VISA-X",
+          "kind": "SEMANTIC_CHANGE"
+        }
+      ]
+    },
+    {
+      "case_id": "M26",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "dep",
+              "rule_id": "DEP",
+              "version_id": "DEP-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-B",
+              "version_id": "CITY-B-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PROHIBITION_NOT_TRIGGERED"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "VISA-E",
+              "version_id": null,
+              "determination": "NOT_APPLICABLE",
+              "check": "NOT_RUN",
+              "outcome": "NOT_APPLICABLE"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "PASS-E",
+              "version_id": "PASS-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "exit",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "return",
+              "rule_id": "RET",
+              "version_id": "RET-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "dep",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "transit",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "entry",
+              "status": "OBSTACLE"
+            },
+            {
+              "event_id": "exit",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "return",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M27",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-P",
+              "version_id": "CITY-P-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-B",
+              "version_id": "CITY-B-V1",
+              "determination": "SELECTED",
+              "check": "UNKNOWN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "TRANSIT-PERMIT",
+              "version_id": "TRANSIT-PERMIT-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "transit",
+              "status": "OBSTACLE"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M28",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": "dep",
+              "rule_id": "DEP",
+              "version_id": null,
+              "determination": "VERSION_OVERLAP",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "date-missing",
+              "rule_id": "AIR-P",
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "VISA-E",
+              "version_id": "VISA-E-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            },
+            {
+              "event_id": "exit",
+              "rule_id": "PASS-X",
+              "version_id": "PASS-X-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "return",
+              "rule_id": "RET",
+              "version_id": "RET-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "uncovered",
+              "action": "STAY_AIRSIDE",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "date-missing",
+              "action": "STAY_AIRSIDE",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "dep",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "uncovered",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "date-missing",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "entry",
+              "status": "OBSTACLE"
+            },
+            {
+              "event_id": "exit",
+              "status": "CHECKED"
+            },
+            {
+              "event_id": "return",
+              "status": "CHECKED"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    },
+    {
+      "case_id": "M29",
+      "phases": [
+        {
+          "phase": "before",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-48",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "TICKET",
+              "version_id": "TICKET-OLD",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-B",
+              "version_id": "CITY-B-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "PROHIBITION_NOT_TRIGGERED"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "AVAILABLE_UNDER_CHECKED_RULES"
+            }
+          ],
+          "route": []
+        },
+        {
+          "phase": "after",
+          "rows": [
+            {
+              "event_id": "transit",
+              "rule_id": "CITY-LIMIT",
+              "version_id": "LIMIT-24",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "PERMISSION_CONDITIONS_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "TICKET",
+              "version_id": "TICKET-NEW",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "INS-O",
+              "version_id": "INS-O-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "EXIT_TO_CITY",
+              "status": "CONDITIONS_NOT_MET"
+            }
+          ],
+          "route": []
+        }
+      ],
+      "changes": [
+        {
+          "event_id": "transit",
+          "rule_id": "CITY-LIMIT",
+          "kind": "SEMANTIC_CHANGE"
+        },
+        {
+          "event_id": "transit",
+          "rule_id": "TICKET",
+          "kind": "PROVENANCE_ONLY"
+        },
+        {
+          "event_id": "transit",
+          "rule_id": "CITY-B",
+          "kind": "REMOVED_REQUIRES_REVIEW"
+        },
+        {
+          "event_id": "transit",
+          "rule_id": "INS-O",
+          "kind": "ADDED_RESULT"
+        }
+      ]
+    },
+    {
+      "case_id": "M30",
+      "phases": [
+        {
+          "phase": "current",
+          "rows": [
+            {
+              "event_id": null,
+              "rule_id": null,
+              "version_id": null,
+              "determination": "UNKNOWN",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "dep",
+              "rule_id": "DEP",
+              "version_id": "DEP-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "AIR-P",
+              "version_id": "AIR-P-V1",
+              "determination": "SELECTED",
+              "check": "ERROR",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "transit",
+              "rule_id": "ALT-DOC",
+              "version_id": "ALT-DOC-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "ENTRY-REG",
+              "version_id": null,
+              "determination": "VERSION_GAP",
+              "check": "NOT_RUN",
+              "outcome": "UNRESOLVED"
+            },
+            {
+              "event_id": "entry",
+              "rule_id": "PASS-E",
+              "version_id": "PASS-E-V1",
+              "determination": "SELECTED",
+              "check": "SATISFIED",
+              "outcome": "OBLIGATION_MET"
+            },
+            {
+              "event_id": "return",
+              "rule_id": "RET",
+              "version_id": "RET-V1",
+              "determination": "SELECTED",
+              "check": "UNSATISFIED",
+              "outcome": "OBLIGATION_NOT_MET"
+            }
+          ],
+          "opportunities": [
+            {
+              "event_id": "transit",
+              "action": "STAY_AIRSIDE",
+              "status": "UNCONFIRMED"
+            }
+          ],
+          "route": [
+            {
+              "event_id": "dep",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "transit",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "entry",
+              "status": "UNCONFIRMED"
+            },
+            {
+              "event_id": "return",
+              "status": "OBSTACLE"
+            }
+          ]
+        }
+      ],
+      "changes": []
+    }
+  ]
+}

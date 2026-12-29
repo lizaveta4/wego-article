@@ -1,0 +1,1487 @@
+{
+  "scope": "synthetic demonstration",
+  "transit": [
+    {
+      "opportunity": {
+        "scenario_id": "airside",
+        "event_id": "transit-air",
+        "action": "STAY_AIRSIDE",
+        "status": "AVAILABLE_UNDER_CHECKED_RULES",
+        "reason": "CHECKED_CONDITIONS_MET",
+        "related_rules": [
+          "TRANSIT-AIR"
+        ],
+        "source_refs": [
+          "DEMO-PUBLICATION-B-AIR"
+        ]
+      },
+      "results": [
+        {
+          "scenario_id": "airside",
+          "rule_id": "TRANSIT-AIR",
+          "event_id": "transit-air",
+          "event_date": "2027-03-15",
+          "version_id": "AIR-V1",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "TRANSIT-CATALOG",
+          "modality": "PERMISSION",
+          "title": "Пересадка без выхода",
+          "action": "STAY_AIRSIDE",
+          "outcome": "PERMISSION_CONDITIONS_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-B-AIR"
+          ],
+          "candidate_versions": [
+            "AIR-V1"
+          ],
+          "trace": [
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "citizenship",
+              "actual": "DEMO_X",
+              "expected": "DEMO_X",
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "AIR-V1"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "onward_ticket",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "AIR-V1"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Подтверждённый билет на следующий рейс."
+          ],
+          "limitations": [
+            [
+              "Визовый режим",
+              "Без оформления транзитной визы по условной норме"
+            ],
+            [
+              "Территория",
+              "Транзитная зона аэропорта"
+            ]
+          ],
+          "remediation": ""
+        },
+        {
+          "scenario_id": "airside",
+          "rule_id": "LAND-RESTRICTION",
+          "event_id": null,
+          "event_date": null,
+          "version_id": null,
+          "determination": "NOT_APPLICABLE",
+          "check": "NOT_RUN",
+          "reason": "NO_MATCHING_EVENT",
+          "snapshot_id": "TRANSIT-CATALOG",
+          "modality": "PROHIBITION",
+          "title": "Отдельный запрет на въезд",
+          "action": "EXIT_TO_CITY",
+          "outcome": "NOT_APPLICABLE",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        },
+        {
+          "scenario_id": "airside",
+          "rule_id": "TRANSIT-LAND",
+          "event_id": null,
+          "event_date": null,
+          "version_id": null,
+          "determination": "NOT_APPLICABLE",
+          "check": "NOT_RUN",
+          "reason": "NO_MATCHING_EVENT",
+          "snapshot_id": "TRANSIT-CATALOG",
+          "modality": "PERMISSION",
+          "title": "Выход в город",
+          "action": "EXIT_TO_CITY",
+          "outcome": "NOT_APPLICABLE",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      ]
+    },
+    {
+      "opportunity": {
+        "scenario_id": "landside",
+        "event_id": "transit-land",
+        "action": "EXIT_TO_CITY",
+        "status": "AVAILABLE_UNDER_CHECKED_RULES",
+        "reason": "CHECKED_CONDITIONS_MET",
+        "related_rules": [
+          "LAND-RESTRICTION",
+          "TRANSIT-LAND"
+        ],
+        "source_refs": [
+          "DEMO-PUBLICATION-B-LAND",
+          "DEMO-PUBLICATION-B-RESTRICTION"
+        ]
+      },
+      "results": [
+        {
+          "scenario_id": "landside",
+          "rule_id": "LAND-RESTRICTION",
+          "event_id": "transit-land",
+          "event_date": "2027-03-15",
+          "version_id": "BAN-V1",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "TRANSIT-CATALOG",
+          "modality": "PROHIBITION",
+          "title": "Отдельный запрет на въезд",
+          "action": "EXIT_TO_CITY",
+          "outcome": "PROHIBITION_NOT_TRIGGERED",
+          "source_refs": [
+            "DEMO-PUBLICATION-B-RESTRICTION"
+          ],
+          "candidate_versions": [
+            "BAN-V1"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "BAN-V1"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "entry_ban",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "BAN-V1"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "При наличии отдельного запрета на въезд выход в город недоступен."
+          ],
+          "limitations": [],
+          "remediation": ""
+        },
+        {
+          "scenario_id": "landside",
+          "rule_id": "TRANSIT-LAND",
+          "event_id": "transit-land",
+          "event_date": "2027-03-15",
+          "version_id": "LAND-V1",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "TRANSIT-CATALOG",
+          "modality": "PERMISSION",
+          "title": "Выход в город",
+          "action": "EXIT_TO_CITY",
+          "outcome": "PERMISSION_CONDITIONS_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-B-LAND"
+          ],
+          "candidate_versions": [
+            "LAND-V1"
+          ],
+          "trace": [
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "citizenship",
+              "actual": "DEMO_X",
+              "expected": "DEMO_X",
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "LAND-V1"
+            },
+            {
+              "op": "INTEGER_LTE",
+              "status": "TRUE",
+              "key": "stay_hours",
+              "actual": 12,
+              "expected": 72,
+              "relation": "<=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LAND-V1"
+            },
+            {
+              "op": "STRING_IN",
+              "status": "TRUE",
+              "key": "region",
+              "actual": "DEMO_REGION",
+              "expected": [
+                "DEMO_REGION"
+              ],
+              "relation": "IN",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LAND-V1"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "onward_ticket",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LAND-V1"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-07-15",
+              "expected": "2027-06-15",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LAND-V1"
+            },
+            {
+              "op": "AND",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "LAND-V1"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Подтверждённый билет в третью страну.",
+            "Паспорт действует не менее 3 календарных месяцев на дату въезда.",
+            "Пребывание в условном разрешённом регионе."
+          ],
+          "limitations": [
+            [
+              "Визовый режим",
+              "Без оформления визы по условной норме"
+            ],
+            [
+              "Предельное пребывание",
+              "72 часа с момента въезда"
+            ],
+            [
+              "Территория",
+              "DEMO_REGION — условный разрешённый регион"
+            ],
+            [
+              "Цель",
+              "Транзит"
+            ]
+          ],
+          "remediation": ""
+        },
+        {
+          "scenario_id": "landside",
+          "rule_id": "TRANSIT-AIR",
+          "event_id": null,
+          "event_date": null,
+          "version_id": null,
+          "determination": "NOT_APPLICABLE",
+          "check": "NOT_RUN",
+          "reason": "NO_MATCHING_EVENT",
+          "snapshot_id": "TRANSIT-CATALOG",
+          "modality": "PERMISSION",
+          "title": "Пересадка без выхода",
+          "action": "STAY_AIRSIDE",
+          "outcome": "NOT_APPLICABLE",
+          "source_refs": [],
+          "candidate_versions": [],
+          "trace": [],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      ]
+    }
+  ],
+  "visa": [
+    {
+      "scenario": "permit_known_yes",
+      "results": [
+        {
+          "scenario_id": "permit_known_yes",
+          "rule_id": "VISA",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": null,
+          "determination": "NOT_APPLICABLE",
+          "check": "NOT_RUN",
+          "reason": "NO_APPLICABLE_VERSION",
+          "snapshot_id": "VISA-CATALOG",
+          "modality": "OBLIGATION",
+          "title": "Въездная виза",
+          "action": "",
+          "outcome": "NOT_APPLICABLE",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-VISA"
+          ],
+          "candidate_versions": [
+            "VISA-V1"
+          ],
+          "trace": [
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "citizenship",
+              "actual": "DEMO_X",
+              "expected": "DEMO_X",
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "VISA-V1"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "TRUE",
+              "key": "exempt_permit",
+              "actual": true,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "EXCEPTION",
+              "version_id": "VISA-V1"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      ]
+    },
+    {
+      "scenario": "permit_known_no",
+      "results": [
+        {
+          "scenario_id": "permit_known_no",
+          "rule_id": "VISA",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": "VISA-V1",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "VISA-CATALOG",
+          "modality": "OBLIGATION",
+          "title": "Въездная виза",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-VISA"
+          ],
+          "candidate_versions": [
+            "VISA-V1"
+          ],
+          "trace": [
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "citizenship",
+              "actual": "DEMO_X",
+              "expected": "DEMO_X",
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "VISA-V1"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "exempt_permit",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "EXCEPTION",
+              "version_id": "VISA-V1"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "FALSE",
+              "key": "visa",
+              "actual": false,
+              "expected": true,
+              "relation": "=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "VISA-V1"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Для граждан DEMO_X требуется виза, кроме обладателей условного освобождающего документа."
+          ],
+          "limitations": [],
+          "remediation": "Оформить подходящую визу до въезда."
+        }
+      ]
+    },
+    {
+      "scenario": "permit_unknown",
+      "results": [
+        {
+          "scenario_id": "permit_unknown",
+          "rule_id": "VISA",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": null,
+          "determination": "UNKNOWN",
+          "check": "NOT_RUN",
+          "reason": "APPLICABILITY_UNKNOWN",
+          "snapshot_id": "VISA-CATALOG",
+          "modality": "OBLIGATION",
+          "title": "Въездная виза",
+          "action": "",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-VISA"
+          ],
+          "candidate_versions": [
+            "VISA-V1"
+          ],
+          "trace": [
+            {
+              "op": "STRING_EQ",
+              "status": "TRUE",
+              "key": "citizenship",
+              "actual": "DEMO_X",
+              "expected": "DEMO_X",
+              "relation": "=",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "VISA-V1"
+            },
+            {
+              "op": "BOOL_EQ",
+              "status": "UNKNOWN",
+              "key": "exempt_permit",
+              "actual": null,
+              "expected": true,
+              "relation": "=",
+              "reason": "MISSING",
+              "stage": "EXCEPTION",
+              "version_id": "VISA-V1"
+            }
+          ],
+          "missing_facts": [
+            "exempt_permit"
+          ],
+          "conditions": [],
+          "limitations": [],
+          "remediation": ""
+        }
+      ]
+    }
+  ],
+  "reassessment": [
+    {
+      "scenario": "early",
+      "before": [
+        {
+          "scenario_id": "early",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-01-15",
+          "version_id": "PASSPORT-OLD-OPEN",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-1",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-OLD"
+          ],
+          "candidate_versions": [
+            "PASSPORT-OLD-OPEN"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-OLD-OPEN"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-07-15",
+              "expected": "2027-04-15",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-OLD-OPEN"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "3 календарных месяца"
+            ]
+          ],
+          "remediation": ""
+        }
+      ],
+      "after": [
+        {
+          "scenario_id": "early",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-01-15",
+          "version_id": "PASSPORT-OLD-CLOSED",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-2",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-OLD"
+          ],
+          "candidate_versions": [
+            "PASSPORT-OLD-CLOSED"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-OLD-CLOSED"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-07-15",
+              "expected": "2027-04-15",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-OLD-CLOSED"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "3 календарных месяца"
+            ]
+          ],
+          "remediation": ""
+        }
+      ],
+      "changes": [
+        {
+          "key": [
+            "early",
+            "entry",
+            "PASSPORT"
+          ],
+          "kind": "PROVENANCE_ONLY",
+          "before": {
+            "scenario_id": "early",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-01-15",
+            "version_id": "PASSPORT-OLD-OPEN",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-1",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-OLD"
+            ],
+            "candidate_versions": [
+              "PASSPORT-OLD-OPEN"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-OLD-OPEN"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "TRUE",
+                "key": "passport_expiry",
+                "actual": "2027-07-15",
+                "expected": "2027-04-15",
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-OLD-OPEN"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "3 календарных месяца"
+              ]
+            ],
+            "remediation": ""
+          },
+          "after": {
+            "scenario_id": "early",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-01-15",
+            "version_id": "PASSPORT-OLD-CLOSED",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-2",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-OLD"
+            ],
+            "candidate_versions": [
+              "PASSPORT-OLD-CLOSED"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-OLD-CLOSED"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "TRUE",
+                "key": "passport_expiry",
+                "actual": "2027-07-15",
+                "expected": "2027-04-15",
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-OLD-CLOSED"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "3 календарных месяца"
+              ]
+            ],
+            "remediation": ""
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "affected",
+      "before": [
+        {
+          "scenario_id": "affected",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": "PASSPORT-OLD-OPEN",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-1",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-OLD"
+          ],
+          "candidate_versions": [
+            "PASSPORT-OLD-OPEN"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-OLD-OPEN"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-07-15",
+              "expected": "2027-06-15",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-OLD-OPEN"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "3 календарных месяца"
+            ]
+          ],
+          "remediation": ""
+        }
+      ],
+      "after": [
+        {
+          "scenario_id": "affected",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": "PASSPORT-NEW",
+          "determination": "SELECTED",
+          "check": "UNSATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-2",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "OBLIGATION_NOT_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-NEW"
+          ],
+          "candidate_versions": [
+            "PASSPORT-NEW"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-NEW"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "FALSE",
+              "key": "passport_expiry",
+              "actual": "2027-07-15",
+              "expected": "2027-09-15",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-NEW"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Паспорт действует не менее 6 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "6 календарных месяцев"
+            ]
+          ],
+          "remediation": "Обновить паспорт до въезда и повторить проверку."
+        }
+      ],
+      "changes": [
+        {
+          "key": [
+            "affected",
+            "entry",
+            "PASSPORT"
+          ],
+          "kind": "SEMANTIC_CHANGE",
+          "before": {
+            "scenario_id": "affected",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-03-15",
+            "version_id": "PASSPORT-OLD-OPEN",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-1",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-OLD"
+            ],
+            "candidate_versions": [
+              "PASSPORT-OLD-OPEN"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-OLD-OPEN"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "TRUE",
+                "key": "passport_expiry",
+                "actual": "2027-07-15",
+                "expected": "2027-06-15",
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-OLD-OPEN"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "3 календарных месяца"
+              ]
+            ],
+            "remediation": ""
+          },
+          "after": {
+            "scenario_id": "affected",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-03-15",
+            "version_id": "PASSPORT-NEW",
+            "determination": "SELECTED",
+            "check": "UNSATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-2",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "OBLIGATION_NOT_MET",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-NEW"
+            ],
+            "candidate_versions": [
+              "PASSPORT-NEW"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-NEW"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "FALSE",
+                "key": "passport_expiry",
+                "actual": "2027-07-15",
+                "expected": "2027-09-15",
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-NEW"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Паспорт действует не менее 6 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "6 календарных месяцев"
+              ]
+            ],
+            "remediation": "Обновить паспорт до въезда и повторить проверку."
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "still_valid",
+      "before": [
+        {
+          "scenario_id": "still_valid",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": "PASSPORT-OLD-OPEN",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-1",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-OLD"
+          ],
+          "candidate_versions": [
+            "PASSPORT-OLD-OPEN"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-OLD-OPEN"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-11-15",
+              "expected": "2027-06-15",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-OLD-OPEN"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "3 календарных месяца"
+            ]
+          ],
+          "remediation": ""
+        }
+      ],
+      "after": [
+        {
+          "scenario_id": "still_valid",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": "PASSPORT-NEW",
+          "determination": "SELECTED",
+          "check": "SATISFIED",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-2",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "OBLIGATION_MET",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-NEW"
+          ],
+          "candidate_versions": [
+            "PASSPORT-NEW"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-NEW"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "TRUE",
+              "key": "passport_expiry",
+              "actual": "2027-11-15",
+              "expected": "2027-09-15",
+              "relation": ">=",
+              "reason": "",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-NEW"
+            }
+          ],
+          "missing_facts": [],
+          "conditions": [
+            "Паспорт действует не менее 6 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "6 календарных месяцев"
+            ]
+          ],
+          "remediation": ""
+        }
+      ],
+      "changes": [
+        {
+          "key": [
+            "still_valid",
+            "entry",
+            "PASSPORT"
+          ],
+          "kind": "SEMANTIC_CHANGE",
+          "before": {
+            "scenario_id": "still_valid",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-03-15",
+            "version_id": "PASSPORT-OLD-OPEN",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-1",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-OLD"
+            ],
+            "candidate_versions": [
+              "PASSPORT-OLD-OPEN"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-OLD-OPEN"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "TRUE",
+                "key": "passport_expiry",
+                "actual": "2027-11-15",
+                "expected": "2027-06-15",
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-OLD-OPEN"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "3 календарных месяца"
+              ]
+            ],
+            "remediation": ""
+          },
+          "after": {
+            "scenario_id": "still_valid",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-03-15",
+            "version_id": "PASSPORT-NEW",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-2",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-NEW"
+            ],
+            "candidate_versions": [
+              "PASSPORT-NEW"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-NEW"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "TRUE",
+                "key": "passport_expiry",
+                "actual": "2027-11-15",
+                "expected": "2027-09-15",
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-NEW"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Паспорт действует не менее 6 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "6 календарных месяцев"
+              ]
+            ],
+            "remediation": ""
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "missing",
+      "before": [
+        {
+          "scenario_id": "missing",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": "PASSPORT-OLD-OPEN",
+          "determination": "SELECTED",
+          "check": "UNKNOWN",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-1",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-OLD"
+          ],
+          "candidate_versions": [
+            "PASSPORT-OLD-OPEN"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-OLD-OPEN"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "UNKNOWN",
+              "key": "passport_expiry",
+              "actual": null,
+              "expected": "2027-06-15",
+              "relation": ">=",
+              "reason": "MISSING",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-OLD-OPEN"
+            }
+          ],
+          "missing_facts": [
+            "passport_expiry"
+          ],
+          "conditions": [
+            "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "3 календарных месяца"
+            ]
+          ],
+          "remediation": ""
+        }
+      ],
+      "after": [
+        {
+          "scenario_id": "missing",
+          "rule_id": "PASSPORT",
+          "event_id": "entry",
+          "event_date": "2027-03-15",
+          "version_id": "PASSPORT-NEW",
+          "determination": "SELECTED",
+          "check": "UNKNOWN",
+          "reason": "PREDICATE_EVALUATED",
+          "snapshot_id": "CATALOG-2",
+          "modality": "OBLIGATION",
+          "title": "Срок действия паспорта",
+          "action": "",
+          "outcome": "UNRESOLVED",
+          "source_refs": [
+            "DEMO-PUBLICATION-A-NEW"
+          ],
+          "candidate_versions": [
+            "PASSPORT-NEW"
+          ],
+          "trace": [
+            {
+              "op": "TRUE",
+              "status": "TRUE",
+              "key": "",
+              "actual": null,
+              "expected": null,
+              "relation": "",
+              "reason": "",
+              "stage": "APPLICABILITY",
+              "version_id": "PASSPORT-NEW"
+            },
+            {
+              "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+              "status": "UNKNOWN",
+              "key": "passport_expiry",
+              "actual": null,
+              "expected": "2027-09-15",
+              "relation": ">=",
+              "reason": "MISSING",
+              "stage": "PREDICATE",
+              "version_id": "PASSPORT-NEW"
+            }
+          ],
+          "missing_facts": [
+            "passport_expiry"
+          ],
+          "conditions": [
+            "Паспорт действует не менее 6 календарных месяцев на дату въезда."
+          ],
+          "limitations": [
+            [
+              "Минимальный остаточный срок",
+              "6 календарных месяцев"
+            ]
+          ],
+          "remediation": ""
+        }
+      ],
+      "changes": [
+        {
+          "key": [
+            "missing",
+            "entry",
+            "PASSPORT"
+          ],
+          "kind": "SEMANTIC_CHANGE",
+          "before": {
+            "scenario_id": "missing",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-03-15",
+            "version_id": "PASSPORT-OLD-OPEN",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-1",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-OLD"
+            ],
+            "candidate_versions": [
+              "PASSPORT-OLD-OPEN"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-OLD-OPEN"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "UNKNOWN",
+                "key": "passport_expiry",
+                "actual": null,
+                "expected": "2027-06-15",
+                "relation": ">=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-OLD-OPEN"
+              }
+            ],
+            "missing_facts": [
+              "passport_expiry"
+            ],
+            "conditions": [
+              "Паспорт действует не менее 3 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "3 календарных месяца"
+              ]
+            ],
+            "remediation": ""
+          },
+          "after": {
+            "scenario_id": "missing",
+            "rule_id": "PASSPORT",
+            "event_id": "entry",
+            "event_date": "2027-03-15",
+            "version_id": "PASSPORT-NEW",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "CATALOG-2",
+            "modality": "OBLIGATION",
+            "title": "Срок действия паспорта",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "DEMO-PUBLICATION-A-NEW"
+            ],
+            "candidate_versions": [
+              "PASSPORT-NEW"
+            ],
+            "trace": [
+              {
+                "op": "TRUE",
+                "status": "TRUE",
+                "key": "",
+                "actual": null,
+                "expected": null,
+                "relation": "",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "PASSPORT-NEW"
+              },
+              {
+                "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+                "status": "UNKNOWN",
+                "key": "passport_expiry",
+                "actual": null,
+                "expected": "2027-09-15",
+                "relation": ">=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "PASSPORT-NEW"
+              }
+            ],
+            "missing_facts": [
+              "passport_expiry"
+            ],
+            "conditions": [
+              "Паспорт действует не менее 6 календарных месяцев на дату въезда."
+            ],
+            "limitations": [
+              [
+                "Минимальный остаточный срок",
+                "6 календарных месяцев"
+              ]
+            ],
+            "remediation": ""
+          }
+        }
+      ]
+    }
+  ]
+}

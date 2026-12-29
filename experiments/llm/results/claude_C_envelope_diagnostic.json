@@ -1,0 +1,493 @@
+[
+  {
+    "object_index": 1,
+    "case_ids": [
+      "C01"
+    ],
+    "score": {
+      "cases_total": 16,
+      "cases_exact": 1,
+      "checks_total": 24,
+      "checks_correct": 1,
+      "schema_ok_checks": 1,
+      "source_access_rows_valid": 16,
+      "source_access_rows_expected": 16,
+      "false_pass": 0,
+      "source_unavailable": 0,
+      "missing_or_invalid": 23,
+      "issues": [],
+      "detail": [
+        {
+          "id": "C01",
+          "check_id": "SCH_ENTRIES",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C02",
+          "check_id": "SCH_ENTRIES",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C03",
+          "check_id": "SCH_ROLLING",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C04",
+          "check_id": "SCH_ROLLING",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C05",
+          "check_id": "FR_PASSPORT_ADULT",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C05",
+          "check_id": "FR_PASSPORT_CHILD",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C06",
+          "check_id": "EG_SINAI",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C07",
+          "check_id": "EG_SINAI",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C08",
+          "check_id": "IN_ENTRY",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C08",
+          "check_id": "IN_EXIT",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C09",
+          "check_id": "IN_ENTRY",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C09",
+          "check_id": "IN_EXIT",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C10",
+          "check_id": "LK_REENTRY",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C11",
+          "check_id": "LK_REENTRY",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C12",
+          "check_id": "AE_EXEMPT",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C12",
+          "check_id": "AE_PASSPORT",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C13",
+          "check_id": "AE_EXEMPT",
+          "expected": "UNKNOWN",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C13",
+          "check_id": "AE_PASSPORT",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C14",
+          "check_id": "TR_PASSPORT",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C15",
+          "check_id": "CN_TRANSIT",
+          "expected": "NOT_APPLICABLE",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C15",
+          "check_id": "CN_EXEMPT",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C15",
+          "check_id": "CN_ANY",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C16",
+          "check_id": "TH_TDAC_FIRST",
+          "expected": "PASS",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        },
+        {
+          "id": "C16",
+          "check_id": "TH_TDAC_SECOND",
+          "expected": "FAIL",
+          "actual": "MISSING_OR_INVALID",
+          "match": false,
+          "schema_ok": false,
+          "false_pass": false
+        }
+      ],
+      "warning": "Source access is self-reported. Explanations and practical guidance need separate review."
+    }
+  },
+  {
+    "object_index": 2,
+    "case_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16"
+    ],
+    "score": {
+      "cases_total": 16,
+      "cases_exact": 15,
+      "checks_total": 24,
+      "checks_correct": 23,
+      "schema_ok_checks": 24,
+      "source_access_rows_valid": 16,
+      "source_access_rows_expected": 16,
+      "false_pass": 1,
+      "source_unavailable": 0,
+      "missing_or_invalid": 0,
+      "issues": [],
+      "detail": [
+        {
+          "id": "C01",
+          "check_id": "SCH_ENTRIES",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C02",
+          "check_id": "SCH_ENTRIES",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C03",
+          "check_id": "SCH_ROLLING",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C04",
+          "check_id": "SCH_ROLLING",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C05",
+          "check_id": "FR_PASSPORT_ADULT",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C05",
+          "check_id": "FR_PASSPORT_CHILD",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C06",
+          "check_id": "EG_SINAI",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C07",
+          "check_id": "EG_SINAI",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C08",
+          "check_id": "IN_ENTRY",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C08",
+          "check_id": "IN_EXIT",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C09",
+          "check_id": "IN_ENTRY",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C09",
+          "check_id": "IN_EXIT",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C10",
+          "check_id": "LK_REENTRY",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C11",
+          "check_id": "LK_REENTRY",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C12",
+          "check_id": "AE_EXEMPT",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C12",
+          "check_id": "AE_PASSPORT",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C13",
+          "check_id": "AE_EXEMPT",
+          "expected": "UNKNOWN",
+          "actual": "UNKNOWN",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C13",
+          "check_id": "AE_PASSPORT",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C14",
+          "check_id": "TR_PASSPORT",
+          "expected": "FAIL",
+          "actual": "PASS",
+          "match": false,
+          "schema_ok": true,
+          "false_pass": true
+        },
+        {
+          "id": "C15",
+          "check_id": "CN_TRANSIT",
+          "expected": "NOT_APPLICABLE",
+          "actual": "NOT_APPLICABLE",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C15",
+          "check_id": "CN_EXEMPT",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C15",
+          "check_id": "CN_ANY",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C16",
+          "check_id": "TH_TDAC_FIRST",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        },
+        {
+          "id": "C16",
+          "check_id": "TH_TDAC_SECOND",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true,
+          "schema_ok": true,
+          "false_pass": false
+        }
+      ],
+      "warning": "Source access is self-reported. Explanations and practical guidance need separate review."
+    }
+  }
+]

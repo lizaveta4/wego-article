@@ -1,0 +1,262 @@
+[
+  {
+    "id": "CN01",
+    "policy_id": "H01",
+    "date": "2024-12-16",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 144
+    },
+    "expected": "PERMISSION_CONDITIONS_MET"
+  },
+  {
+    "id": "CN02",
+    "policy_id": "H01",
+    "date": "2024-12-16",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 145
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET"
+  },
+  {
+    "id": "CN03",
+    "policy_id": "H01",
+    "date": "2024-12-16",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 168
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET"
+  },
+  {
+    "id": "CN04",
+    "policy_id": "H01",
+    "date": "2024-12-17",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 168
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "CN05",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 168
+    },
+    "expected": "PERMISSION_CONDITIONS_MET"
+  },
+  {
+    "id": "CN06",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 240
+    },
+    "expected": "PERMISSION_CONDITIONS_MET"
+  },
+  {
+    "id": "CN07",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 241
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET"
+  },
+  {
+    "id": "CN08",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": null
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "CN09",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "facts": {
+      "cn_eligible_other_than_duration": null,
+      "transit_hours": 168
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "CN10",
+    "policy_id": "H01",
+    "date": "2024-12-18",
+    "facts": {
+      "cn_eligible_other_than_duration": false,
+      "transit_hours": 168
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "id": "CN11",
+    "policy_id": "H01",
+    "date": "2025-01-01",
+    "facts": {
+      "cn_eligible_other_than_duration": true,
+      "transit_hours": 168
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "UK01",
+    "policy_id": "H02",
+    "date": "2024-11-25",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "PERMISSION_CONDITIONS_MET"
+  },
+  {
+    "id": "UK02",
+    "policy_id": "H02",
+    "date": "2024-11-26",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "UK03",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "booking": {
+      "made_at": "2024-11-25T10:00:00Z",
+      "arrival_at": "2024-11-27T10:00:00Z",
+      "confirmed": true,
+      "unchanged": true
+    }
+  },
+  {
+    "id": "UK04",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "booking": {
+      "made_at": "2024-11-26T15:00:00Z",
+      "arrival_at": "2024-11-27T10:00:00Z",
+      "confirmed": true,
+      "unchanged": true
+    }
+  },
+  {
+    "id": "UK05",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "booking": {
+      "made_at": "2024-11-25T10:00:00Z",
+      "arrival_at": "2024-11-27T10:00:00Z",
+      "confirmed": true,
+      "unchanged": false
+    }
+  },
+  {
+    "id": "UK06",
+    "policy_id": "H02",
+    "date": "2024-12-24",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "PERMISSION_CONDITIONS_MET",
+    "booking": {
+      "made_at": "2024-11-25T10:00:00Z",
+      "arrival_at": "2024-12-24T15:00:00Z",
+      "confirmed": true,
+      "unchanged": true
+    }
+  },
+  {
+    "id": "UK07",
+    "policy_id": "H02",
+    "date": "2024-12-24",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "booking": {
+      "made_at": "2024-11-25T10:00:00Z",
+      "arrival_at": "2024-12-24T15:00:01Z",
+      "confirmed": true,
+      "unchanged": true
+    }
+  },
+  {
+    "id": "UK08",
+    "policy_id": "H02",
+    "date": "2024-12-25",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "PERMISSION_CONDITIONS_NOT_MET",
+    "booking": {
+      "made_at": "2024-11-25T10:00:00Z",
+      "arrival_at": "2024-12-25T09:00:00Z",
+      "confirmed": true,
+      "unchanged": true
+    }
+  },
+  {
+    "id": "UK09",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "UNRESOLVED",
+    "booking": {
+      "made_at": null,
+      "arrival_at": "2024-11-27T09:00:00Z",
+      "confirmed": true,
+      "unchanged": true
+    }
+  },
+  {
+    "id": "UK10",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "facts": {
+      "standard_colombian_visit": false
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "id": "UK11",
+    "policy_id": "H02",
+    "date": "2024-11-27",
+    "facts": {
+      "standard_colombian_visit": null
+    },
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "UK12",
+    "policy_id": "H02",
+    "date": "2024-12-26",
+    "facts": {
+      "standard_colombian_visit": true
+    },
+    "expected": "UNRESOLVED"
+  }
+]

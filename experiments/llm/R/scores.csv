@@ -1,0 +1,181 @@
+﻿configuration,block,item,expected,run1,run2,match1,match2,answer_agreement,notes,followup_actual_run
+ChatGPT 6.2 High,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT 6.2 High,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R07,PASS,PASS,UNKNOWN,True,False,False,verdict only,2
+ChatGPT Free (без мышления),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (без мышления),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R07,PASS,FAIL,PASS,False,True,False,verdict only,2
+ChatGPT Free (мышление),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+ChatGPT Free (мышление),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (мышление + поиск),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R02,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R03,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R05,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R07,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R09,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R10,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R16,PASS,PASS,PASS,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (мышление + поиск),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only; duplicate files same verdicts,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R01,FAIL,FAIL,PASS,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R09,PASS,FAIL,FAIL,False,False,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,FAIL,True,False,False,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+DeepSeek (без мышления и поиска; поздний режим уточнить),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Gemini Auto,R,R01,FAIL,PASS,FAIL,False,True,False,verdict only,2
+Gemini Auto,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Gemini Auto,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Gemini Auto,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Gemini Auto,R,R05,PASS,SOURCE_UNAVAILABLE,FAIL,False,False,False,verdict only,2
+Gemini Auto,R,R06,FAIL,SOURCE_UNAVAILABLE,FAIL,False,True,False,verdict only,2
+Gemini Auto,R,R07,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,R,R08,FAIL,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,R,R09,PASS,SOURCE_UNAVAILABLE,SOURCE_UNAVAILABLE,False,False,True,verdict only,2
+Gemini Auto,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Gemini Auto,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Gemini Auto,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Gemini Auto,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Gemini Auto,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Gemini Auto,R,R15,FAIL,SOURCE_UNAVAILABLE,FAIL,False,True,False,verdict only,2
+Gemini Auto,R,R16,PASS,SOURCE_UNAVAILABLE,PASS,False,True,False,verdict only,2
+Gemini Auto,R,R17,NOT_APPLICABLE,SOURCE_UNAVAILABLE,NOT_APPLICABLE,False,True,False,verdict only,2
+Gemini Auto,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Claude 5.6 Sonnet,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Алиса,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Алиса,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Алиса,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Алиса,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Алиса,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Алиса,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Grok Fast (flash в имени файла),R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Qwen 4 Max,R,R01,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R02,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R03,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R04,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R05,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R06,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R07,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R08,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R09,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R10,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R11,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R12,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R13,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2
+Qwen 4 Max,R,R14,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Qwen 4 Max,R,R15,FAIL,FAIL,FAIL,True,True,True,verdict only,2
+Qwen 4 Max,R,R16,PASS,PASS,PASS,True,True,True,verdict only,2
+Qwen 4 Max,R,R17,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,True,True,True,verdict only,2
+Qwen 4 Max,R,R18,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,verdict only,2

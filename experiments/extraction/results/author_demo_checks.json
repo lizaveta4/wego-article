@@ -1,0 +1,496 @@
+[
+  {
+    "task_id": "E01",
+    "case_id": "A01",
+    "review_mode": "AUTHOR_DEMO",
+    "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+    "results": [
+      {
+        "scenario_id": "A01",
+        "rule_id": "E01",
+        "event_id": "e1",
+        "event_date": "2026-12-24",
+        "version_id": "E01-8d6a887136fe",
+        "determination": "SELECTED",
+        "check": "SATISFIED",
+        "reason": "PREDICATE_EVALUATED",
+        "snapshot_id": "RESEARCH-e49853c28bc0",
+        "modality": "PERMISSION",
+        "title": "Безвизовое пребывание по лимиту одной поездки",
+        "action": "EXEMPTION_SINGLE_STAY",
+        "outcome": "PERMISSION_CONDITIONS_MET",
+        "source_refs": [
+          "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+        ],
+        "candidate_versions": [
+          "E01-8d6a887136fe"
+        ],
+        "trace": [
+          {
+            "op": "STRING_EQ",
+            "status": "TRUE",
+            "key": "passport_country",
+            "actual": "RUS",
+            "expected": "RUS",
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "STRING_EQ",
+            "status": "TRUE",
+            "key": "passport_type",
+            "actual": "ordinary",
+            "expected": "ordinary",
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "STRING_IN",
+            "status": "TRUE",
+            "key": "purpose",
+            "actual": "tourism",
+            "expected": [
+              "tourism",
+              "business"
+            ],
+            "relation": "IN",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "AND",
+            "status": "TRUE",
+            "key": "",
+            "actual": null,
+            "expected": null,
+            "relation": "",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "INTEGER_LTE",
+            "status": "TRUE",
+            "key": "stay_days",
+            "actual": 10,
+            "expected": 60,
+            "relation": "<=",
+            "reason": "",
+            "stage": "PREDICATE",
+            "version_id": "E01-8d6a887136fe"
+          }
+        ],
+        "missing_facts": [],
+        "conditions": [
+          "Только указанная категория паспорта, целей и длительность одной поездки; не весь допуск к въезду."
+        ],
+        "limitations": [],
+        "remediation": ""
+      }
+    ]
+  },
+  {
+    "task_id": "E01",
+    "case_id": "A02",
+    "review_mode": "AUTHOR_DEMO",
+    "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+    "results": [
+      {
+        "scenario_id": "A02",
+        "rule_id": "E01",
+        "event_id": "e1",
+        "event_date": "2026-12-24",
+        "version_id": "E01-8d6a887136fe",
+        "determination": "SELECTED",
+        "check": "UNSATISFIED",
+        "reason": "PREDICATE_EVALUATED",
+        "snapshot_id": "RESEARCH-e49853c28bc0",
+        "modality": "PERMISSION",
+        "title": "Безвизовое пребывание по лимиту одной поездки",
+        "action": "EXEMPTION_SINGLE_STAY",
+        "outcome": "PERMISSION_CONDITIONS_NOT_MET",
+        "source_refs": [
+          "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+        ],
+        "candidate_versions": [
+          "E01-8d6a887136fe"
+        ],
+        "trace": [
+          {
+            "op": "STRING_EQ",
+            "status": "TRUE",
+            "key": "passport_country",
+            "actual": "RUS",
+            "expected": "RUS",
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "STRING_EQ",
+            "status": "TRUE",
+            "key": "passport_type",
+            "actual": "ordinary",
+            "expected": "ordinary",
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "STRING_IN",
+            "status": "TRUE",
+            "key": "purpose",
+            "actual": "business",
+            "expected": [
+              "tourism",
+              "business"
+            ],
+            "relation": "IN",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "AND",
+            "status": "TRUE",
+            "key": "",
+            "actual": null,
+            "expected": null,
+            "relation": "",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E01-8d6a887136fe"
+          },
+          {
+            "op": "INTEGER_LTE",
+            "status": "FALSE",
+            "key": "stay_days",
+            "actual": 61,
+            "expected": 60,
+            "relation": "<=",
+            "reason": "",
+            "stage": "PREDICATE",
+            "version_id": "E01-8d6a887136fe"
+          }
+        ],
+        "missing_facts": [],
+        "conditions": [
+          "Только указанная категория паспорта, целей и длительность одной поездки; не весь допуск к въезду."
+        ],
+        "limitations": [],
+        "remediation": ""
+      }
+    ]
+  },
+  {
+    "task_id": "E02",
+    "case_id": "A03",
+    "review_mode": "AUTHOR_DEMO",
+    "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+    "results": [
+      {
+        "scenario_id": "A03",
+        "rule_id": "E02",
+        "event_id": "e1",
+        "event_date": "2026-12-24",
+        "version_id": "E02-a4472c9a06a8",
+        "determination": "SELECTED",
+        "check": "UNSATISFIED",
+        "reason": "PREDICATE_EVALUATED",
+        "snapshot_id": "RESEARCH-2774333374b1",
+        "modality": "OBLIGATION",
+        "title": "Общее ограничение срока пребывания",
+        "action": "",
+        "outcome": "OBLIGATION_NOT_MET",
+        "source_refs": [
+          "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+        ],
+        "candidate_versions": [
+          "E02-a4472c9a06a8"
+        ],
+        "trace": [
+          {
+            "op": "BOOL_EQ",
+            "status": "TRUE",
+            "key": "visa_or_exemption",
+            "actual": true,
+            "expected": true,
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E02-a4472c9a06a8"
+          },
+          {
+            "op": "INTEGER_LTE",
+            "status": "FALSE",
+            "key": "max_days_in_180",
+            "actual": 91,
+            "expected": 90,
+            "relation": "<=",
+            "reason": "",
+            "stage": "PREDICATE",
+            "version_id": "E02-a4472c9a06a8"
+          }
+        ],
+        "missing_facts": [],
+        "conditions": [
+          "Общий лимит при применимости режимов визы или освобождения; максимум дней вычислен отдельно."
+        ],
+        "limitations": [],
+        "remediation": ""
+      }
+    ]
+  },
+  {
+    "task_id": "E03",
+    "case_id": "A04",
+    "review_mode": "AUTHOR_DEMO",
+    "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+    "results": [
+      {
+        "scenario_id": "A04",
+        "rule_id": "E03",
+        "event_id": "e1",
+        "event_date": "2026-12-24",
+        "version_id": "E03-e1fab3140524",
+        "determination": "SELECTED",
+        "check": "UNSATISFIED",
+        "reason": "PREDICATE_EVALUATED",
+        "snapshot_id": "RESEARCH-f1cf039a5551",
+        "modality": "OBLIGATION",
+        "title": "Остаточный срок действия паспорта посетителя",
+        "action": "",
+        "outcome": "OBLIGATION_NOT_MET",
+        "source_refs": [
+          "https://paris.mfa.gov.sg/consular-services/visa-information/"
+        ],
+        "candidate_versions": [
+          "E03-e1fab3140524"
+        ],
+        "trace": [
+          {
+            "op": "STRING_EQ",
+            "status": "TRUE",
+            "key": "traveller_type",
+            "actual": "visitor",
+            "expected": "visitor",
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E03-e1fab3140524"
+          },
+          {
+            "op": "DATE_GTE_EVENT_PLUS_MONTHS",
+            "status": "FALSE",
+            "key": "passport_expiry",
+            "actual": "2027-05-24",
+            "expected": "2027-06-24",
+            "relation": ">=",
+            "reason": "",
+            "stage": "PREDICATE",
+            "version_id": "E03-e1fab3140524"
+          }
+        ],
+        "missing_facts": [],
+        "conditions": [
+          "Только срок паспорта для посетителя; не визовая готовность."
+        ],
+        "limitations": [],
+        "remediation": ""
+      }
+    ]
+  },
+  {
+    "task_id": "E04",
+    "case_id": "A05",
+    "review_mode": "AUTHOR_DEMO",
+    "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+    "results": [
+      {
+        "scenario_id": "A05",
+        "rule_id": "E04",
+        "event_id": "e1",
+        "event_date": "2025-01-08",
+        "version_id": "E04-4cbb03bfe726",
+        "determination": "SELECTED",
+        "check": "UNSATISFIED",
+        "reason": "PREDICATE_EVALUATED",
+        "snapshot_id": "RESEARCH-e97bc6824cc9",
+        "modality": "OBLIGATION",
+        "title": "ETA для применимой категории неевропейских посетителей",
+        "action": "",
+        "outcome": "OBLIGATION_NOT_MET",
+        "source_refs": [
+          "https://www.gov.uk/government/news/uk-opens-pre-travel-requirement-to-non-europeans; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024-accessible-version"
+        ],
+        "candidate_versions": [
+          "E04-4cbb03bfe726"
+        ],
+        "trace": [
+          {
+            "op": "BOOL_EQ",
+            "status": "TRUE",
+            "key": "eligible_non_european_visitor",
+            "actual": true,
+            "expected": true,
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E04-4cbb03bfe726"
+          },
+          {
+            "op": "BOOL_EQ",
+            "status": "FALSE",
+            "key": "uk_permission_valid",
+            "actual": false,
+            "expected": true,
+            "relation": "=",
+            "reason": "",
+            "stage": "EXCEPTION",
+            "version_id": "E04-4cbb03bfe726"
+          },
+          {
+            "op": "BOOL_EQ",
+            "status": "FALSE",
+            "key": "eta_valid",
+            "actual": false,
+            "expected": true,
+            "relation": "=",
+            "reason": "",
+            "stage": "PREDICATE",
+            "version_id": "E04-4cbb03bfe726"
+          }
+        ],
+        "missing_facts": [],
+        "conditions": [
+          "Категория посетителя установлена отдельно; проверены только указанное введение ETA и известное исключение, не все освобождения."
+        ],
+        "limitations": [],
+        "remediation": ""
+      }
+    ]
+  },
+  {
+    "task_id": "E04",
+    "case_id": "A06",
+    "review_mode": "AUTHOR_DEMO",
+    "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+    "results": [
+      {
+        "scenario_id": "A06",
+        "rule_id": "E04",
+        "event_id": "e1",
+        "event_date": "2025-01-08",
+        "version_id": null,
+        "determination": "NOT_APPLICABLE",
+        "check": "NOT_RUN",
+        "reason": "NO_APPLICABLE_VERSION",
+        "snapshot_id": "RESEARCH-e97bc6824cc9",
+        "modality": "OBLIGATION",
+        "title": "ETA для применимой категории неевропейских посетителей",
+        "action": "",
+        "outcome": "NOT_APPLICABLE",
+        "source_refs": [
+          "https://www.gov.uk/government/news/uk-opens-pre-travel-requirement-to-non-europeans; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024-accessible-version"
+        ],
+        "candidate_versions": [
+          "E04-4cbb03bfe726"
+        ],
+        "trace": [
+          {
+            "op": "BOOL_EQ",
+            "status": "TRUE",
+            "key": "eligible_non_european_visitor",
+            "actual": true,
+            "expected": true,
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E04-4cbb03bfe726"
+          },
+          {
+            "op": "BOOL_EQ",
+            "status": "TRUE",
+            "key": "uk_permission_valid",
+            "actual": true,
+            "expected": true,
+            "relation": "=",
+            "reason": "",
+            "stage": "EXCEPTION",
+            "version_id": "E04-4cbb03bfe726"
+          }
+        ],
+        "missing_facts": [],
+        "conditions": [],
+        "limitations": [],
+        "remediation": ""
+      }
+    ]
+  },
+  {
+    "task_id": "E04",
+    "case_id": "A07",
+    "review_mode": "AUTHOR_DEMO",
+    "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+    "results": [
+      {
+        "scenario_id": "A07",
+        "rule_id": "E04",
+        "event_id": "e1",
+        "event_date": "2025-01-08",
+        "version_id": null,
+        "determination": "UNKNOWN",
+        "check": "NOT_RUN",
+        "reason": "APPLICABILITY_UNKNOWN",
+        "snapshot_id": "RESEARCH-e97bc6824cc9",
+        "modality": "OBLIGATION",
+        "title": "ETA для применимой категории неевропейских посетителей",
+        "action": "",
+        "outcome": "UNRESOLVED",
+        "source_refs": [
+          "https://www.gov.uk/government/news/uk-opens-pre-travel-requirement-to-non-europeans; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024-accessible-version"
+        ],
+        "candidate_versions": [
+          "E04-4cbb03bfe726"
+        ],
+        "trace": [
+          {
+            "op": "BOOL_EQ",
+            "status": "TRUE",
+            "key": "eligible_non_european_visitor",
+            "actual": true,
+            "expected": true,
+            "relation": "=",
+            "reason": "",
+            "stage": "APPLICABILITY",
+            "version_id": "E04-4cbb03bfe726"
+          },
+          {
+            "op": "BOOL_EQ",
+            "status": "UNKNOWN",
+            "key": "uk_permission_valid",
+            "actual": null,
+            "expected": true,
+            "relation": "=",
+            "reason": "MISSING",
+            "stage": "EXCEPTION",
+            "version_id": "E04-4cbb03bfe726"
+          }
+        ],
+        "missing_facts": [
+          "uk_permission_valid"
+        ],
+        "conditions": [],
+        "limitations": [],
+        "remediation": ""
+      }
+    ]
+  }
+]

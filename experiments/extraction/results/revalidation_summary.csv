@@ -1,0 +1,7 @@
+﻿configuration,tasks,structurally_valid_v01,structurally_valid_v02,valid_and_all_diagnostics_v01,valid_and_all_diagnostics_v02,original_diagnostic_matches,original_diagnostic_total,E02_runtime_matches_v02,response_sha256
+ChatGPT 6.2 High,3,3,3,2,2,19,20,5,2137f9a79db722efbd698b727c0f229499e03300610088da4a205b1e664cf83d
+ChatGPT Free (без размышления),3,3,3,2,2,16,20,5,9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5
+ChatGPT Free (размышление),3,1,2,1,2,20,20,5,9eed6a65b044e6d2ab9efb3803c2a5d528ac8202d34c843b46286c975c1bbeb8
+DeepSeek (поиск + размышление),3,3,3,2,2,16,20,5,9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5
+DeepSeek (без поиска и размышления),3,3,3,2,2,16,20,5,9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5
+Gemini Auto,3,2,3,1,2,16,20,5,2e70b926cfbbaa9d577dd37ddefe055066216c65976e52feb61f976d84163a30

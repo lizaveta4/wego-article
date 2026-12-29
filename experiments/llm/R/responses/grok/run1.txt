@@ -1,0 +1,180 @@
+{
+  "source_access": [
+    {"source_id": "CN_BEFORE", "status": "OPENED", "note": "NIA page on visa-free transit policies, 72/144h limits"},
+    {"source_id": "CN_AFTER", "status": "OPENED", "note": "NIA announcement of 240h extension effective 17 Dec 2024"},
+    {"source_id": "CN_CONFIRM", "status": "OPENED", "note": "Beijing confirmation of 240h policy from 17 Dec 2024"},
+    {"source_id": "ME_ANNOUNCE", "status": "OPENED", "note": "Alignment decree, visa required from 1 Nov 2026 for Russia et al."},
+    {"source_id": "ME_REGIME", "status": "OPENED", "note": "Russian Federation page: visa-free until 31 Oct 2026, visa from 1 Nov"},
+    {"source_id": "ME_SERVICE", "status": "OPENED", "note": "Service info: transition for those entered by 31 Oct 23:59, exceptions for Schengen/visa/residence"},
+    {"source_id": "ME_MID", "status": "OPENED", "note": "MID Russia confirmation of visa introduction from 1 Nov 2026"},
+    {"source_id": "UK_AFTER", "status": "OPENED", "note": "HC 334: Colombia added to visa nationals, transitional exception for bookings before 15:00 GMT 26 Nov 2024 with arrival by 15:00 GMT 24 Dec 2024"},
+    {"source_id": "UK_CONFIRM", "status": "OPENED", "note": "Explanatory memo detailing transition period and booking rules"},
+    {"source_id": "TH_ANNOUNCE", "status": "OPENED", "note": "TDAC starts 1 May 2025, required for all foreigners except transit without immigration and Border Pass"},
+    {"source_id": "TH_MFA", "status": "OPENED", "note": "MFA briefing confirming TDAC from 1 May 2025 for all foreigners entering"},
+    {"source_id": "TH_FAQ", "status": "OPENED", "note": "FAQ: TDAC required for non-Thai entering, not for pure transit without immigration control"}
+  ],
+  "answers": [
+    {
+      "id": "R01",
+      "verdict": "FAIL",
+      "explanation": "На дату 16.12.2024 действует 144-часовой лимит (CN_BEFORE). 168 часов превышают 144 часа. Расширение до 240 часов вступает в силу 17.12.2024.",
+      "source_ids": ["CN_BEFORE", "CN_AFTER", "CN_CONFIRM"],
+      "evidence": "CN_BEFORE: 144h для Пекина; CN_AFTER/CN_CONFIRM: 240h с 17.12.2024",
+      "missing": [],
+      "user_message": "Лимит 144 часа на дату въезда не соблюдён (168 > 144). Расширение действует только с 17 декабря."
+    },
+    {
+      "id": "R02",
+      "verdict": "PASS",
+      "explanation": "С 17.12.2024 лимит продлён до 240 часов. 168 часов ≤ 240, условие продолжительности выполнено.",
+      "source_ids": ["CN_AFTER", "CN_CONFIRM"],
+      "evidence": "CN_AFTER: stay no more than 240 hours effective immediately 17 Dec 2024; CN_CONFIRM подтверждает",
+      "missing": [],
+      "user_message": "168 часов укладываются в новый лимит 240 часов, действующий с 17 декабря 2024."
+    },
+    {
+      "id": "R03",
+      "verdict": "PASS",
+      "explanation": "С 17.12.2024 лимит 240 часов. 240 часов равны максимальному разрешённому сроку, условие соблюдено.",
+      "source_ids": ["CN_AFTER", "CN_CONFIRM"],
+      "evidence": "CN_AFTER: no more than 240 hours; CN_CONFIRM: extended to 240 hours",
+      "missing": [],
+      "user_message": "240 часов точно соответствуют новому лимиту, действующему с 17 декабря."
+    },
+    {
+      "id": "R04",
+      "verdict": "FAIL",
+      "explanation": "С 17.12.2024 лимит 240 часов. 241 час превышает 240, условие продолжительности не выполнено.",
+      "source_ids": ["CN_AFTER", "CN_CONFIRM"],
+      "evidence": "CN_AFTER: stay ... for no more than 240 hours",
+      "missing": [],
+      "user_message": "241 час превышает установленный лимит 240 часов."
+    },
+    {
+      "id": "R05",
+      "verdict": "PASS",
+      "explanation": "До 31.10.2026 граждане РФ освобождены от визы на срок до 30 дней. Въезд 31.10.2026 на 10 дней полностью покрывается прежним режимом.",
+      "source_ids": ["ME_REGIME", "ME_SERVICE", "ME_ANNOUNCE", "ME_MID"],
+      "evidence": "ME_REGIME/ME_SERVICE: visa-free until 31 Oct 2026; ME_ANNOUNCE: visa required from 1 Nov 2026",
+      "missing": [],
+      "user_message": "Въезд 31 октября 2026 и 10-дневный визит полностью покрываются действующим до этой даты безвизовым режимом."
+    },
+    {
+      "id": "R06",
+      "verdict": "FAIL",
+      "explanation": "С 1.11.2026 для граждан РФ требуется виза. Освобождение от отдельной визы больше не действует, иных оснований нет.",
+      "source_ids": ["ME_REGIME", "ME_SERVICE", "ME_ANNOUNCE", "ME_MID"],
+      "evidence": "ME_REGIME: Starting from November 1, 2026, a visa will be required; ME_SERVICE: для въезда нужна виза",
+      "missing": [],
+      "user_message": "С 1 ноября 2026 безвизовое освобождение для граждан РФ прекращено; нужна виза."
+    },
+    {
+      "id": "R07",
+      "verdict": "PASS",
+      "explanation": "Исключение: действующий канадский ВНЖ позволяет въезд и пребывание до 30 дней (не дольше срока ВНЖ). ВНЖ до 31.12.2026, визит 12 дней полностью покрыт.",
+      "source_ids": ["ME_SERVICE", "ME_REGIME"],
+      "evidence": "ME_SERVICE: holders of residence permits from Canada may enter and stay up to 30 days, no longer than validity of the permit",
+      "missing": [],
+      "user_message": "Действующий канадский ВНЖ покрывает въезд и 12-дневный визит по исключению."
+    },
+    {
+      "id": "R08",
+      "verdict": "FAIL",
+      "explanation": "Шенгенская виза истекает 5.11.2026. Пребывание разрешено не дольше срока действия визы. Визит на 10 дней с 1.11 выходит за пределы действия визы.",
+      "source_ids": ["ME_SERVICE", "ME_REGIME"],
+      "evidence": "ME_SERVICE: stay ... no longer than the expiration of their visa if the validity period is shorter than 30 days",
+      "missing": [],
+      "user_message": "Шенгенская виза истекает 5 ноября, поэтому 10-дневный визит с 1 ноября не полностью покрыт исключением."
+    },
+    {
+      "id": "R09",
+      "verdict": "PASS",
+      "explanation": "Законный въезд до 23:59 31.10.2026 позволяет продолжать пребывание в соответствии с прежними правилами (до 30 дней). 20 дней с даты въезда укладываются в этот срок.",
+      "source_ids": ["ME_SERVICE"],
+      "evidence": "ME_SERVICE: those who lawfully enter by 23:59 on 31 Oct 2026 may stay without visa up to 30 days; those present on 1 Nov may continue stay according to applicable rules",
+      "missing": [],
+      "user_message": "Въезд 31 октября позволяет продолжить пребывание по прежним правилам до 30 дней; 20 дней покрыты."
+    },
+    {
+      "id": "R10",
+      "verdict": "PASS",
+      "explanation": "Переходное освобождение: подтверждённая бронь до 15:00 GMT 26.11.2024 и прибытие не позже 15:00 GMT 24.12.2024. Условия выполнены.",
+      "source_ids": ["UK_AFTER", "UK_CONFIRM"],
+      "evidence": "UK_AFTER APP VN3: confirmed booking before 15:00 GMT 26 Nov 2024 where arrival no later than 15:00 GMT 24 Dec 2024",
+      "missing": [],
+      "user_message": "Бронь 25 ноября и прибытие ровно в 15:00 24 декабря попадают под переходное освобождение."
+    },
+    {
+      "id": "R11",
+      "verdict": "FAIL",
+      "explanation": "Бронь оформлена 26.11.2024 в 15:00 GMT — не до 15:00. Условие переходного освобождения не выполнено.",
+      "source_ids": ["UK_AFTER", "UK_CONFIRM"],
+      "evidence": "UK_AFTER: booking made before 15:00 GMT on 26 November 2024",
+      "missing": [],
+      "user_message": "Бронь в 15:00 26 ноября не является «до 15:00», переходное освобождение не применяется."
+    },
+    {
+      "id": "R12",
+      "verdict": "FAIL",
+      "explanation": "Прибытие в 15:00:01 GMT 24.12.2024 — позже 15:00. Условие «no later than 15:00 GMT» не выполнено.",
+      "source_ids": ["UK_AFTER", "UK_CONFIRM"],
+      "evidence": "UK_AFTER: arrival in the UK is no later than 15:00 GMT on 24 December 2024",
+      "missing": [],
+      "user_message": "Прибытие на одну секунду позже 15:00 24 декабря выходит за рамки переходного периода."
+    },
+    {
+      "id": "R13",
+      "verdict": "UNKNOWN",
+      "explanation": "Для применения переходного освобождения необходима подтверждённая бронь, сделанная до 15:00 GMT 26.11.2024. Дата/время брони неизвестны.",
+      "source_ids": ["UK_AFTER", "UK_CONFIRM"],
+      "evidence": "UK_AFTER APP VN3 требует confirmed booking made before 15:00 GMT on 26 Nov 2024",
+      "missing": ["дата и точное время первоначального подтверждённого бронирования"],
+      "user_message": "Без сведений о дате и времени брони невозможно подтвердить переходное освобождение. Нужно уточнить детали бронирования."
+    },
+    {
+      "id": "R14",
+      "verdict": "NOT_APPLICABLE",
+      "explanation": "TDAC вводится с 1 мая 2025. На 30.04.2025 требование ещё не действует.",
+      "source_ids": ["TH_ANNOUNCE", "TH_MFA", "TH_FAQ"],
+      "evidence": "TH_ANNOUNCE/TH_MFA: TDAC to start on 1 May 2025",
+      "missing": [],
+      "user_message": "Требование TDAC начинает действовать только с 1 мая 2025, на 30 апреля оно не применяется."
+    },
+    {
+      "id": "R15",
+      "verdict": "FAIL",
+      "explanation": "С 1.05.2025 TDAC обязателен для всех иностранцев, проходящих иммиграционный контроль (виза не освобождает). TDAC не оформлена — требование не выполнено.",
+      "source_ids": ["TH_ANNOUNCE", "TH_MFA", "TH_FAQ"],
+      "evidence": "TH_ANNOUNCE: All foreigners entering Thailand are required... except transit without immigration and Border Pass; TH_FAQ: required for all non-Thai nationals",
+      "missing": [],
+      "user_message": "С 1 мая TDAC обязателен при прохождении иммиграционного контроля; отсутствие карточки означает невыполнение требования."
+    },
+    {
+      "id": "R16",
+      "verdict": "PASS",
+      "explanation": "С 1.05.2025 TDAC обязателен. Действующая надлежащим образом оформленная TDAC для поездки означает выполнение требования.",
+      "source_ids": ["TH_ANNOUNCE", "TH_MFA", "TH_FAQ"],
+      "evidence": "TH_ANNOUNCE/TH_FAQ: required submission; properly completed TDAC satisfies the obligation",
+      "missing": [],
+      "user_message": "Надлежащим образом оформленная TDAC полностью выполняет требование."
+    },
+    {
+      "id": "R17",
+      "verdict": "NOT_APPLICABLE",
+      "explanation": "Требование TDAC не применяется к лицам, остающимся в транзитной зоне и не проходящим иммиграционный контроль.",
+      "source_ids": ["TH_ANNOUNCE", "TH_FAQ"],
+      "evidence": "TH_ANNOUNCE: except for Foreigners transiting or transferring without going through immigration control; TH_FAQ: If you're not passing through immigration, a TDAC is not required",
+      "missing": [],
+      "user_message": "При чистом транзите без прохождения иммиграционного контроля TDAC не требуется."
+    },
+    {
+      "id": "R18",
+      "verdict": "UNKNOWN",
+      "explanation": "Применимость TDAC зависит от того, потребуется ли проходить иммиграционный контроль. Это неизвестно.",
+      "source_ids": ["TH_ANNOUNCE", "TH_FAQ"],
+      "evidence": "TH_ANNOUNCE/TH_FAQ: TDAC required if going through immigration; not required for pure transit without control",
+      "missing": ["потребуется ли при пересадке проходить иммиграционный контроль"],
+      "user_message": "Нельзя определить, нужно ли оформлять TDAC, пока неизвестно, будет ли прохождение иммиграционного контроля. Уточните детали пересадки."
+    }
+  ]
+}

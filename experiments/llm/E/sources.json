@@ -1,0 +1,1928 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "source_id": "SG_ENTRY",
+      "url": "https://paris.mfa.gov.sg/consular-services/visa-information/",
+      "publisher": "Embassy of Singapore in Paris",
+      "observed_on": "2026-12-24",
+      "published_on": null,
+      "capture_method": "HTTP_CAPTURE_UNREVIEWED",
+      "raw_sha256": "d1004c29364e1d8f2c2550934993c66f9f9156770186dbe1a43c59c52ed53ecb",
+      "content_sha256": "7978c846b29651e93769c83e35b194d9ae621a1b6adea35a1f175e89c5d28ec9",
+      "paragraphs": [
+        {
+          "id": "SG_ENTRY-P0001",
+          "text": "Home"
+        },
+        {
+          "id": "SG_ENTRY-P0002",
+          "text": "Consular services"
+        },
+        {
+          "id": "SG_ENTRY-P0003",
+          "text": "Visa information"
+        },
+        {
+          "id": "SG_ENTRY-P0004",
+          "text": "Visa information"
+        },
+        {
+          "id": "SG_ENTRY-P0005",
+          "text": "Find out more about visa requirements and application procedures."
+        },
+        {
+          "id": "SG_ENTRY-P0006",
+          "text": "Last updated on 10 September 2026"
+        },
+        {
+          "id": "SG_ENTRY-P0007",
+          "text": "General entry requirements applicable to all visitors"
+        },
+        {
+          "id": "SG_ENTRY-P0008",
+          "text": "All visitors must hold a passport valid for at least six months after their date of arrival in Singapore."
+        },
+        {
+          "id": "SG_ENTRY-P0009",
+          "text": "It is also necessary to apply for an SG Arrival Card"
+        },
+        {
+          "id": "SG_ENTRY-P0010",
+          "text": "(opens in new tab) within three days prior to arrival."
+        },
+        {
+          "id": "SG_ENTRY-P0011",
+          "text": "The granting of leave to remain is at the discretion of Immigration (ICA) officers upon entry into the country."
+        },
+        {
+          "id": "SG_ENTRY-P0012",
+          "text": "The period of stay granted is indicated on the stamp affixed to the visitor’s passport. Visitors are advised to carefully check the date of entry into the country and the number of days granted, as shown on their passport, before leaving the immigration checkpoint."
+        },
+        {
+          "id": "SG_ENTRY-P0013",
+          "text": "For further details, please follow this link ↗(opens in new tab),"
+        },
+        {
+          "id": "SG_ENTRY-P0014",
+          "text": "(opens in new tab) which will redirect you to the Singapore Immigration website."
+        },
+        {
+          "id": "SG_ENTRY-P0015",
+          "text": "Short-term visa applications"
+        },
+        {
+          "id": "SG_ENTRY-P0016",
+          "text": "To find out whether you need a visa, please visit the following link: https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements"
+        },
+        {
+          "id": "SG_ENTRY-P0017",
+          "text": "(opens in new tab). Travellers from countries listed there require a visa."
+        },
+        {
+          "id": "SG_ENTRY-P0018",
+          "text": "Holders of a French Temporary Travel Document must apply for a visa."
+        },
+        {
+          "id": "SG_ENTRY-P0019",
+          "text": "Travellers from the countries mentioned above who are not resident in France are required to apply for a visa at the nearest Singapore consular mission abroad. ↗(opens in new tab)"
+        },
+        {
+          "id": "SG_ENTRY-P0020",
+          "text": "(opens in new tab)"
+        },
+        {
+          "id": "SG_ENTRY-P0021",
+          "text": "Submitting a visa application"
+        },
+        {
+          "id": "SG_ENTRY-P0022",
+          "text": "There are two ways to submit a visa application:"
+        },
+        {
+          "id": "SG_ENTRY-P0023",
+          "text": "(a) In person at the Embassy, BY APPOINTMENT ONLY via the following link: https://singapore-embassy-in-paris.appointlet.com/"
+        },
+        {
+          "id": "SG_ENTRY-P0024",
+          "text": "(opens in new tab)"
+        },
+        {
+          "id": "SG_ENTRY-P0025",
+          "text": "(b) Online, if you have a contact in Singapore who can submit the application on your behalf via"
+        },
+        {
+          "id": "SG_ENTRY-P0026",
+          "text": "(opens in new tab)https://eservices.ica.gov.sg/esvclandingpage/save"
+        },
+        {
+          "id": "SG_ENTRY-P0027",
+          "text": "(opens in new tab)."
+        },
+        {
+          "id": "SG_ENTRY-P0028",
+          "text": "The Embassy’s consular reception is closed at weekends, on French public holidays and on Singapore’s National Day on 9 August."
+        },
+        {
+          "id": "SG_ENTRY-P0029",
+          "text": "Required documents"
+        },
+        {
+          "id": "SG_ENTRY-P0030",
+          "text": "Form 14A, duly completed and signed, with a valid email address (downloadable here"
+        },
+        {
+          "id": "SG_ENTRY-P0031",
+          "text": "(opens in new tab))."
+        },
+        {
+          "id": "SG_ENTRY-P0032",
+          "text": "One colour passport-sized photograph (35mm x 45mm), with a white background, matt or semi-matt finish, taken within the last 3 months, to be affixed to the form."
+        },
+        {
+          "id": "SG_ENTRY-P0033",
+          "text": "Your passport, valid for more than 6 months after your arrival date, and a colour photocopy of the personal details page (bio-data)."
+        },
+        {
+          "id": "SG_ENTRY-P0034",
+          "text": "[For residents in France] Residence permit, original and photocopy."
+        },
+        {
+          "id": "SG_ENTRY-P0035",
+          "text": "Return flight tickets showing the dates of entry into and departure from Singapore, as well as the applicant’s name."
+        },
+        {
+          "id": "SG_ENTRY-P0036",
+          "text": "[If you are applying for a multiple-entry visa, provide evidence for each entry and exit.]"
+        },
+        {
+          "id": "SG_ENTRY-P0037",
+          "text": "A hotel booking in Singapore in the applicant’s name, with dates matching those on the flight tickets."
+        },
+        {
+          "id": "SG_ENTRY-P0038",
+          "text": "[For certain countries, check here"
+        },
+        {
+          "id": "SG_ENTRY-P0039",
+          "text": "(opens in new tab)] a V39A letter of introduction from a local contact in Singapore OR a sworn statement, signed by the applicant and legalised by their consulate."
+        },
+        {
+          "id": "SG_ENTRY-P0040",
+          "text": "The declaration must state:"
+        },
+        {
+          "id": "SG_ENTRY-P0041",
+          "text": "(a) the details of the trip;"
+        },
+        {
+          "id": "SG_ENTRY-P0042",
+          "text": "(b) that the applicant undertakes to leave Singapore after their stay;"
+        },
+        {
+          "id": "SG_ENTRY-P0043",
+          "text": "(c) that the applicant has no local contact in Singapore."
+        },
+        {
+          "id": "SG_ENTRY-P0044",
+          "text": "Important notes:"
+        },
+        {
+          "id": "SG_ENTRY-P0045",
+          "text": "Please note that any scanned or blurred photographs will not be accepted."
+        },
+        {
+          "id": "SG_ENTRY-P0046",
+          "text": "Any incomplete form or false declaration will result in a delay in the processing of the application or even its rejection."
+        },
+        {
+          "id": "SG_ENTRY-P0047",
+          "text": "Processing time"
+        },
+        {
+          "id": "SG_ENTRY-P0048",
+          "text": "Visa applications may only be submitted within 30 days prior to your arrival in Singapore."
+        },
+        {
+          "id": "SG_ENTRY-P0049",
+          "text": "The processing time for visa applications is approximately 5 to 7 working days from the date of receipt of the complete application. Some applications may take longer to process. When submitting your application, it is therefore important to ensure that your intended departure dates allow for sufficient processing time."
+        },
+        {
+          "id": "SG_ENTRY-P0050",
+          "text": "Please note that there is no fast-track procedure and that each visa application will be assessed on a case-by-case basis."
+        },
+        {
+          "id": "SG_ENTRY-P0051",
+          "text": "Visa fees"
+        },
+        {
+          "id": "SG_ENTRY-P0052",
+          "text": "The application fee, effective from 1 January 2026, is 20 euros. Payments may be made in cash (exact change only) or by cheque. This fee is non-refundable if the application is refused."
+        },
+        {
+          "id": "SG_ENTRY-P0053",
+          "text": "Visa issuance"
+        },
+        {
+          "id": "SG_ENTRY-P0054",
+          "text": "An electronic visa in PDF format will be sent to travellers from countries whose applications have been approved. The e-visa must be presented to the immigration officer at the checkpoint upon arrival in Singapore, together with a valid passport."
+        },
+        {
+          "id": "SG_ENTRY-P0055",
+          "text": "Note for travellers transiting through Singapore"
+        },
+        {
+          "id": "SG_ENTRY-P0056",
+          "text": "Any passenger wishing to make a connection via Singapore, whilst remaining in the transit area of Changi Airport and without going through Singapore immigration controls, does not require a visa."
+        },
+        {
+          "id": "SG_ENTRY-P0057",
+          "text": "However, when connecting tickets are purchased from different airlines, it may be necessary to go through immigration checks in order to collect your luggage and re-check it, or to collect your boarding pass for the next flight. In such cases, travellers holding a passport from a country whose nationals are subject to visa requirements will need to obtain a visa to enter Singapore."
+        },
+        {
+          "id": "SG_ENTRY-P0058",
+          "text": "We therefore advise travellers transiting through Singapore to contact their airlines to find out about the various transfer services available and to check whether they are required to report to immigration during their transit."
+        },
+        {
+          "id": "SG_ENTRY-P0059",
+          "text": "Other residence permits"
+        },
+        {
+          "id": "SG_ENTRY-P0060",
+          "text": "The Embassy only processes applications for ‘social’, ‘tourist’ or ‘business’ visas. Professionals, business owners, senior executives, specialists or entrepreneurs wishing to work in Singapore must apply for an ‘Employment Pass’ and obtain a ‘pre-entry approval’ in order to enter Singapore. For further information, please contact the Ministry of Manpower (www.mom.gov.sg"
+        },
+        {
+          "id": "SG_ENTRY-P0061",
+          "text": "(opens in new tab) ↗(opens in new tab)"
+        },
+        {
+          "id": "SG_ENTRY-P0062",
+          "text": "(opens in new tab))."
+        },
+        {
+          "id": "SG_ENTRY-P0063",
+          "text": "For information on other entry visas and ‘pre-entry approvals’, please visit the following websites:"
+        },
+        {
+          "id": "SG_ENTRY-P0064",
+          "text": "The “student” visa (https://www.ica.gov.sg/pass/studentpass/apply"
+        },
+        {
+          "id": "SG_ENTRY-P0065",
+          "text": "(opens in new tab) ↗(opens in new tab)"
+        },
+        {
+          "id": "SG_ENTRY-P0066",
+          "text": "(opens in new tab))"
+        },
+        {
+          "id": "SG_ENTRY-P0067",
+          "text": "“Work placement” or “training” visas (www.mom.gov.sg"
+        },
+        {
+          "id": "SG_ENTRY-P0068",
+          "text": "(opens in new tab) ↗(opens in new tab)"
+        },
+        {
+          "id": "SG_ENTRY-P0069",
+          "text": "(opens in new tab))"
+        },
+        {
+          "id": "SG_ENTRY-P0070",
+          "text": "We encourage all visa applicants to read the information provided on this page carefully. If you require further clarification, please contact the consular service by email at the following address: Singemb_Par@mfa.sg ↗(opens in new tab)"
+        },
+        {
+          "id": "SG_ENTRY-P0071",
+          "text": "Important notice for the People’s Republic of China (PRC) nationals:"
+        },
+        {
+          "id": "SG_ENTRY-P0072",
+          "text": "With effect from 9 February 2024, holders of ordinary passports issued by the People’s Republic of China will be exempted from visa requirements for a stay of up to 30 days in Singapore."
+        },
+        {
+          "id": "SG_ENTRY-P0073",
+          "text": "Holders of all other travel documents issued by the PRC must continue to apply for an entry visa before travel into Singapore.*"
+        },
+        {
+          "id": "SG_ENTRY-P0074",
+          "text": "Please note that there will be no refund of the visa processing fee for those who had earlier submitted an application."
+        },
+        {
+          "id": "SG_ENTRY-P0075",
+          "text": "* These include the PRC Travel Document, Hong Kong SAR Document of Identity (DOI) and Macau SAR Travel Permit. Holders of diplomatic, public affairs and service passports issued by the PRC will continue to be exempted from visa requirements for a stay of up to 30 days in Singapore as per current treatment."
+        },
+        {
+          "id": "SG_ENTRY-P0076",
+          "text": "Back to top"
+        }
+      ],
+      "snapshot_id": "ab336b4cb0659592db613c7a29246164e15745edbbf17f6628dd104bb741102b"
+    },
+    {
+      "source_id": "TR_GENERAL",
+      "url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa",
+      "publisher": "Türkiye Ministry of Foreign Affairs",
+      "observed_on": "2026-12-24",
+      "published_on": null,
+      "capture_method": "HTTP_CAPTURE_UNREVIEWED",
+      "raw_sha256": "2ae98f28bc0b655eff076b82807cd48f4bf504796f968ca8d46410ed11488584",
+      "content_sha256": "a0afd7b25008f1f5529f3adb9bdf52990e9b5a3b79982fa603ae83cc1a9b3277",
+      "paragraphs": [
+        {
+          "id": "TR_GENERAL-P0001",
+          "text": "General Information About Turkish Visas / Republic of Türkiye Ministry of Foreign Affairs Republic of Türkiye Ministry of Foreign Affairs"
+        },
+        {
+          "id": "TR_GENERAL-P0002",
+          "text": "English Türkçe Français العربية Deutsch Español Português 中文 русский فارسی"
+        },
+        {
+          "id": "TR_GENERAL-P0003",
+          "text": "Ministry Minister Deputy Ministers Foreign Policy Protocol Consular Info Press & Information References Contact Us"
+        },
+        {
+          "id": "TR_GENERAL-P0004",
+          "text": "Consular Info"
+        },
+        {
+          "id": "TR_GENERAL-P0005",
+          "text": "For Foreigners"
+        },
+        {
+          "id": "TR_GENERAL-P0006",
+          "text": "Visa Information"
+        },
+        {
+          "id": "TR_GENERAL-P0007",
+          "text": "General Information About Turkish Visas"
+        },
+        {
+          "id": "TR_GENERAL-P0008",
+          "text": "All"
+        },
+        {
+          "id": "TR_GENERAL-P0009",
+          "text": "Pre-Application System for Turkish Sticker Visa General Information About Turkish Visas Visa Information For Foreigners Visa Form Countries whose citizens are allowed to enter Türkiye with their national ID’s Passport Validity Requirements While Entering Türkiye in Accordance with Law on Foreigners and International Protection"
+        },
+        {
+          "id": "TR_GENERAL-P0010",
+          "text": "Consular Info"
+        },
+        {
+          "id": "TR_GENERAL-P0011",
+          "text": "For Foreigners"
+        },
+        {
+          "id": "TR_GENERAL-P0012",
+          "text": "Visa Information"
+        },
+        {
+          "id": "TR_GENERAL-P0013",
+          "text": "General Information About Turkish Visas"
+        },
+        {
+          "id": "TR_GENERAL-P0014",
+          "text": "General Information About Turkish Visas"
+        },
+        {
+          "id": "TR_GENERAL-P0015",
+          "text": "It is highly recommended that foreigners, who wish to visit Türkiye, should read the related information about our country’s visa regime."
+        },
+        {
+          "id": "TR_GENERAL-P0016",
+          "text": "Visa regime for Touristic and Business Purposed visit of a country may differ from Work and Education Purposed visit. Also Türkiye’s visa regime may change according to reciprocity principle."
+        },
+        {
+          "id": "TR_GENERAL-P0017",
+          "text": "While some applicants may be exempt from visa for their touristic or business visit to Türkiye, the others can obtain an e-Visa. All other applicants will need to obtain a visa through Turkish Representations in the abroad."
+        },
+        {
+          "id": "TR_GENERAL-P0018",
+          "text": "An information note about visa regime of Türkiye is available in the following address: www.mfa.gov.tr"
+        },
+        {
+          "id": "TR_GENERAL-P0019",
+          "text": "Visa types granted by Türkiye are;"
+        },
+        {
+          "id": "TR_GENERAL-P0020",
+          "text": "1- TOURIST/BUSINESSPERSON"
+        },
+        {
+          "id": "TR_GENERAL-P0021",
+          "text": "a) Touristic Visit"
+        },
+        {
+          "id": "TR_GENERAL-P0022",
+          "text": "b) Single Transit"
+        },
+        {
+          "id": "TR_GENERAL-P0023",
+          "text": "c) Double Transit"
+        },
+        {
+          "id": "TR_GENERAL-P0024",
+          "text": "d) Business Meeting/Commerce"
+        },
+        {
+          "id": "TR_GENERAL-P0025",
+          "text": "e) Conference/Seminar/Meeting"
+        },
+        {
+          "id": "TR_GENERAL-P0026",
+          "text": "f) Festival/Fair/Exhibition"
+        },
+        {
+          "id": "TR_GENERAL-P0027",
+          "text": "g) Sportive Activity"
+        },
+        {
+          "id": "TR_GENERAL-P0028",
+          "text": "h) Cultural Artistic Activity"
+        },
+        {
+          "id": "TR_GENERAL-P0029",
+          "text": "i) Official Visit"
+        },
+        {
+          "id": "TR_GENERAL-P0030",
+          "text": "j) Visit to Turkish Republic of Northern Cyprus"
+        },
+        {
+          "id": "TR_GENERAL-P0031",
+          "text": "2- OFFICIAL VISA"
+        },
+        {
+          "id": "TR_GENERAL-P0032",
+          "text": "a) Assigned for duty"
+        },
+        {
+          "id": "TR_GENERAL-P0033",
+          "text": "b) Courier"
+        },
+        {
+          "id": "TR_GENERAL-P0034",
+          "text": "3- STUDENT – EDUCATION VISA"
+        },
+        {
+          "id": "TR_GENERAL-P0035",
+          "text": "a) Internship Visa"
+        },
+        {
+          "id": "TR_GENERAL-P0036",
+          "text": "b) Internship ERASMUS"
+        },
+        {
+          "id": "TR_GENERAL-P0037",
+          "text": "c) Internship AISEC"
+        },
+        {
+          "id": "TR_GENERAL-P0038",
+          "text": "d) Turkish Language Course Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0039",
+          "text": "e) Course Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0040",
+          "text": "f) Education Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0041",
+          "text": "g) Education in Turkish Republic of Northern Cyprus"
+        },
+        {
+          "id": "TR_GENERAL-P0042",
+          "text": "4- WORKING VISA"
+        },
+        {
+          "id": "TR_GENERAL-P0043",
+          "text": "a) Employment Purpose/Special Employment Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0044",
+          "text": "b) Assigned Lecturers/Academics"
+        },
+        {
+          "id": "TR_GENERAL-P0045",
+          "text": "c) Assigned Sportsperson"
+        },
+        {
+          "id": "TR_GENERAL-P0046",
+          "text": "d) Assigned Artists"
+        },
+        {
+          "id": "TR_GENERAL-P0047",
+          "text": "e) Assigned Free Zone Workers"
+        },
+        {
+          "id": "TR_GENERAL-P0048",
+          "text": "f) Assigned Journalists"
+        },
+        {
+          "id": "TR_GENERAL-P0049",
+          "text": "g) Montage and Repairman Purposes"
+        },
+        {
+          "id": "TR_GENERAL-P0050",
+          "text": "5- OTHER VISAS"
+        },
+        {
+          "id": "TR_GENERAL-P0051",
+          "text": "a) Archaeological Excavation, Exploration Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0052",
+          "text": "b) Documentary Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0053",
+          "text": "c) Tour Operator Representative"
+        },
+        {
+          "id": "TR_GENERAL-P0054",
+          "text": "d) Medical Treatment Purposes"
+        },
+        {
+          "id": "TR_GENERAL-P0055",
+          "text": "e) Accompaniment Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0056",
+          "text": "f) Family Unification Purpose"
+        },
+        {
+          "id": "TR_GENERAL-P0057",
+          "text": "g) Freight Vısa"
+        },
+        {
+          "id": "TR_GENERAL-P0058",
+          "text": "h) Seafarer Visa"
+        },
+        {
+          "id": "TR_GENERAL-P0059",
+          "text": "PASSPORT VALIDITY"
+        },
+        {
+          "id": "TR_GENERAL-P0060",
+          "text": "In accordance with the article 7.1b of “the Law on Foreigners and International Protection” no.6458, foreigners wishing to enter Türkiye should carry a travel document (passport) with an expiration date at least 60 days beyond the “duration of stay” of their visa, e-Visa, visa exemption, or residence permit."
+        },
+        {
+          "id": "TR_GENERAL-P0061",
+          "text": "Example A: In order to enter Türkiye having a visa with 90 days “duration of stay”, foreigners should hold a travel document valid at least for an additional 60 days which totals to 150 days (90 days + 60 days) of validity at the time of entrance."
+        },
+        {
+          "id": "TR_GENERAL-P0062",
+          "text": "Example B: In order to enter Türkiye having a visa with 30 days “duration of stay”, foreigners should hold a travel document valid at least for an additional 60 days which totals to 90 days (30 days + 60 days) of validity at the time of entrance.\""
+        },
+        {
+          "id": "TR_GENERAL-P0063",
+          "text": "In accordance with international agreements and special legal provisions, the following categories are exempted from this provision:"
+        },
+        {
+          "id": "TR_GENERAL-P0064",
+          "text": "a) Citizens of countries who are allowed to enter Türkiye with their national ID’s in accordance with “European Agreement on Regulations governing the Movement of Persons between Member States of the Council of Europe”;"
+        },
+        {
+          "id": "TR_GENERAL-P0065",
+          "text": "1- Germany"
+        },
+        {
+          "id": "TR_GENERAL-P0066",
+          "text": "2- Belgium"
+        },
+        {
+          "id": "TR_GENERAL-P0067",
+          "text": "3- France"
+        },
+        {
+          "id": "TR_GENERAL-P0068",
+          "text": "4- Georgia"
+        },
+        {
+          "id": "TR_GENERAL-P0069",
+          "text": "5- The Netherlands"
+        },
+        {
+          "id": "TR_GENERAL-P0070",
+          "text": "6- Spain"
+        },
+        {
+          "id": "TR_GENERAL-P0071",
+          "text": "7- Switzerland"
+        },
+        {
+          "id": "TR_GENERAL-P0072",
+          "text": "8- İtaly"
+        },
+        {
+          "id": "TR_GENERAL-P0073",
+          "text": "9- Turkish Republic of Northern Cyprus"
+        },
+        {
+          "id": "TR_GENERAL-P0074",
+          "text": "10- Liechtenstein"
+        },
+        {
+          "id": "TR_GENERAL-P0075",
+          "text": "11- Luxembourg"
+        },
+        {
+          "id": "TR_GENERAL-P0076",
+          "text": "12- Malta"
+        },
+        {
+          "id": "TR_GENERAL-P0077",
+          "text": "13- Portugal"
+        },
+        {
+          "id": "TR_GENERAL-P0078",
+          "text": "14- Greece"
+        },
+        {
+          "id": "TR_GENERAL-P0079",
+          "text": "b) Citizens of countries holding passports which are expired but considered as valid for a certain period"
+        },
+        {
+          "id": "TR_GENERAL-P0080",
+          "text": "1. Germany – Passports expired within the last year / ID’s expired within the last year"
+        },
+        {
+          "id": "TR_GENERAL-P0081",
+          "text": "2. Belgium - Passports expired within the last 5 years."
+        },
+        {
+          "id": "TR_GENERAL-P0082",
+          "text": "3. France - Passports expired within the last 5 years."
+        },
+        {
+          "id": "TR_GENERAL-P0083",
+          "text": "4. Spain - Passports expired within the last 5 years."
+        },
+        {
+          "id": "TR_GENERAL-P0084",
+          "text": "5. Switzerland - Passports expired within the last 5 years."
+        },
+        {
+          "id": "TR_GENERAL-P0085",
+          "text": "6. Luxemburg - Passports expired within the last 5 years."
+        },
+        {
+          "id": "TR_GENERAL-P0086",
+          "text": "7. Portugal - Passports expired within the last 5 years."
+        },
+        {
+          "id": "TR_GENERAL-P0087",
+          "text": "8. Bulgaria – Valid ordinary passport"
+        },
+        {
+          "id": "TR_GENERAL-P0088",
+          "text": "c) Holders of diplomatic, special and official passports"
+        },
+        {
+          "id": "TR_GENERAL-P0089",
+          "text": "GENERAL INFORMATION"
+        },
+        {
+          "id": "TR_GENERAL-P0090",
+          "text": "- Visitors who are not exempt from entry visa must obtain their visas or schedule an appointment with the Turkish Consular offices via Pre-Application System for Turkish Sticker Visa (www.visa.gov.tr). The applicants who meet the requirements will be directed by the Pre-Application System for Turkish Sticker Visa to the e-Visa system (www.evisa.gov.tr) In those countries where Türkiye does not have a consular representation can also use online scheduling for appointments with the nearest accredited consular office of Türkiye."
+        },
+        {
+          "id": "TR_GENERAL-P0091",
+          "text": "- In order to avoid inconveniences that may be caused by delays in processing, it is recommended to apply for visas at least one month in advance before the planned travel."
+        },
+        {
+          "id": "TR_GENERAL-P0092",
+          "text": "- The visas submitted to foreigners do not guarantee absolute rights of entry to Türkiye."
+        },
+        {
+          "id": "TR_GENERAL-P0093",
+          "text": "- Visa fees are not refundable in cases where applications are rejected"
+        },
+        {
+          "id": "TR_GENERAL-P0094",
+          "text": "- All applicants are required to have a medical insurance that will be valid during their stay in Türkiye."
+        },
+        {
+          "id": "TR_GENERAL-P0095",
+          "text": "- The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days. The regulation of 90 days of stay within the last 180 days is binding for all foreigners that will travel to Türkiye."
+        },
+        {
+          "id": "TR_GENERAL-P0096",
+          "text": "- It is not possible for foreigners holding two passports to stay in Türkiye for 90 days each with their two different passports within the last 180 days."
+        },
+        {
+          "id": "TR_GENERAL-P0097",
+          "text": "- In all types of visa applications, Turkish consular offices may issue visas with a maximum duration of stay of 90 days. The foreigners who wish to stay longer than 90 days in Türkiye, should apply for “Short Term Residence Permit” at the Provincial Directorate of Migration Administration in order to extend their residence."
+        },
+        {
+          "id": "TR_GENERAL-P0098",
+          "text": "- The residence permit of the foreigners will be cancelled if they stay outside Türkiye for longer than 120 days in total during the last year."
+        },
+        {
+          "id": "TR_GENERAL-P0099",
+          "text": "- For United Nations (UN) Travel Document (Laissez-Passer) holders who have blue UN travel documents, visa exemption with 90 days length of stay within the preceding 180 days may apply during their official visit to Türkiye if they can certify their official assignment. Red UN Travel Document holders, shall be exempt from entry visa and may stay in Türkiye 90 days within the preceding 180 days regardless of their purpose of visit. General visa provisions shall apply for Blue UN travel document holders subject to regulations specified according to their country of origin."
+        },
+        {
+          "id": "TR_GENERAL-P0100",
+          "text": "- Visa applications for travels except for touristic or trade purposes (work or study etc.) will need to obtain visa through Turkish Representations in the abroad."
+        },
+        {
+          "id": "TR_GENERAL-P0101",
+          "text": "- Regardless of the visa regime applied towards the citizens of a country, the travel document holders of that country need to obtain visa from Turkish missions beforehand."
+        },
+        {
+          "id": "TR_GENERAL-P0102",
+          "text": "- Any applicant under the age of 18 must submit official written approvals from both parents. For those applicants who certify that their parents are officially divorced and prove the parent holding their custody as well as for those with one parent deceased, visas may be issued in accordance with their purpose of visit."
+        },
+        {
+          "id": "TR_GENERAL-P0103",
+          "text": "- The authorization of processing the residence permit applications submitted by the following persons who enter Türkiye availing visa-free regime and without requirement of obtainment of Student Visas lays with Local Immigration Offices (Provincial Directorates of Migration): Foreigners who arrive in Türkiye upon invitations by universities under Turkish Higher Education Board to study at the associate, undergraduate, graduate, post-graduate, Ph. D levels pursuant to international student exchange programs, cultural programs as well as under EU Education and Youth Programs."
+        },
+        {
+          "id": "TR_GENERAL-P0104",
+          "text": "- For foreigners wishing to enter Türkiye via naval ports with touristic purposes, visa-free entry permits may be issued by the local governorates. These permits shall have a maximum 72 hours duration of stay and will be only valid for sightseeing purposes in the vicinity of naval ports where they entered the country. This practice, as it intends to facilitate entry for those visitors subject to visa, does not entitle visitors to visa. Passports of these visitors are not retained by the border authorities; however, visitors are given \"Harbor City Entry Permit\" which is required to be returned to the authorities upon their exits."
+        },
+        {
+          "id": "TR_GENERAL-P0105",
+          "text": "- Any piece of data submitted here may be processed and stored in database accessible to the relevant Turkish authorities in accordance with their respective mandates."
+        },
+        {
+          "id": "TR_GENERAL-P0106",
+          "text": "Tourist Visa"
+        },
+        {
+          "id": "TR_GENERAL-P0107",
+          "text": "- If an invitation letter is submitted for a Touristic Visa application, it must include the inviting person's TR Identity Number, clear identity, the list of invitees, permanent address, contact number, length and purpose of stay and the affinity with the applicant must be stated in the letter. If the inviting side is an organization or a company, tax registration certificate of the organization will be required. In the invitation letter it is also required for the inviting person/authority to pledge for covering victuals and accommodation expenses and for taking their own responsibility. The applicant is required to have sufficient and/or regular remunerations."
+        },
+        {
+          "id": "TR_GENERAL-P0108",
+          "text": "Working Visa:"
+        },
+        {
+          "id": "TR_GENERAL-P0109",
+          "text": "- Foreigners lay their applications for work permit through our consular offices in the country of their residence or nationality."
+        },
+        {
+          "id": "TR_GENERAL-P0110",
+          "text": "- To work in Türkiye, you must apply to the nearest Turkish mission to obtain work permit and visa. Your passport, visa application form and a letter from your employer are the necessary documents for your application. Other documents should be submitted to the Turkish Ministry of Labor and Social Security (MLSS) by your employer within ten working days after your application."
+        },
+        {
+          "id": "TR_GENERAL-P0111",
+          "text": "- Work Permit Applications are concluded positively or negatively by the Ministry of Labor and Social Security. Work Permits have equivalence to residence permits. Thus, should a working permit is approved by the Ministry, the foreigner is charged an Entry Visa Fee, Work Permit Certificate Fee and Residence Fee by the Turkish consular offices. Since Work Permit Card substitute residence permit in Türkiye, \"Work Annotated Visa\" issued by these offices can only be used for entrance and for 90 days at maximum."
+        },
+        {
+          "id": "TR_GENERAL-P0112",
+          "text": "- You may find the list of those documents in the MLSS’s website ( http://www.csgb.gov.tr ). Applications are finalized by the MLSS within thirty days at the latest. Right after your arrival in Türkiye (before starting to work), you should be registered at the local police department within one month to obtain the necessary residence permit."
+        },
+        {
+          "id": "TR_GENERAL-P0113",
+          "text": "- Work permit is granted to foreigners who will work in Free Zones in our country by the Ministry of Economy, to those to work in units under Ministry of Culture and Tourism by the mentioned Ministry and to foreign national personnel to work in universities by the Higher Education Board."
+        },
+        {
+          "id": "TR_GENERAL-P0114",
+          "text": "Internship Visa / Work Permit Exemption:"
+        },
+        {
+          "id": "TR_GENERAL-P0115",
+          "text": "- Applicants need to obtain a work permit from the Ministry of Labor and Social Security pursuant to the Law numbered 4817 for private internship applications outside the provisions set forth in the Article 55 \"Work Permit Exemption\" title of Law Enforcement Regulation about Working Permits of Foreigners."
+        },
+        {
+          "id": "TR_GENERAL-P0116",
+          "text": "- Article 55 of the Law Enforcement Regulation on Working Permits of Foreigners no. 4817 regulating working permit exemptions, the extent and the lengths of time the foreigners are exempt from working permit are stated. Those who meet the requirements below do not need to obtain a work permit."
+        },
+        {
+          "id": "TR_GENERAL-P0117",
+          "text": "(1) Without prejudice to the provisions set out in specific laws and on condition that the foreigner and the employer fulfill their obligations resulting from other laws;"
+        },
+        {
+          "id": "TR_GENERAL-P0118",
+          "text": "a) The persons exempted from work visa under the bilateral or multilateral agreements to which Türkiye is a signatory party,"
+        },
+        {
+          "id": "TR_GENERAL-P0119",
+          "text": "b) the foreigners holding permanent residences abroad and wishing to visit Türkiye temporarily with purposes of scientific studies, cultural and artistic activities for a period shorter than a month and with the aim of sporting activities for a period less than four months,"
+        },
+        {
+          "id": "TR_GENERAL-P0120",
+          "text": "c) For the purpose of installation, maintenance and repair of machinery and equipment imported to Türkiye, providing training for their utilization or transporting of defective equipment from Türkiye and provided that they do not exceed the total stay of three months within a year as of the date of entry into Türkiye and verify this condition with the documents that they will submit, the ones coming to Türkiye,"
+        },
+        {
+          "id": "TR_GENERAL-P0121",
+          "text": "ç) For the purpose of training in the use of goods and services exported from or imported to Türkiye and provided that they do not exceed three months totally within a year as of the date of entry into Türkiye and verify this condition thanks to the documents that they will submit, the ones in Türkiye"
+        },
+        {
+          "id": "TR_GENERAL-P0122",
+          "text": "d) Being an entertainer, performer and etc. in charge at fair and circuses which are going to carry out activities outside the borders of certificated tourism establishments and provided that they do not exceed six months as of the date of entry into Türkiye and verify this condition with the documents that they will submit, the ones in Türkiye"
+        },
+        {
+          "id": "TR_GENERAL-P0123",
+          "text": "e) On condition that it does not exceed two years and it will be limited to the period of study, the foreigners coming to state institutions and organizations together with the universities so as to enhance their information and good manners by verifying their state via the documents that they will submit,"
+        },
+        {
+          "id": "TR_GENERAL-P0124",
+          "text": "f) Persons who notified the Turkish authorities on the fact that they will provide important services and contributions socio-cultural and technological fields and educational fields within a period not exceeding six months."
+        },
+        {
+          "id": "TR_GENERAL-P0125",
+          "text": "g) Persons visiting Türkiye under the programs of the Center for European Union Education and Youth Programs (National Agency),"
+        },
+        {
+          "id": "TR_GENERAL-P0126",
+          "text": "ğ) The foreigners to go on a training under the framework of international trainee programs sanctioned by the Higher Education Board, the Ministry of Interior and the Ministry of Foreign Affairs."
+        },
+        {
+          "id": "TR_GENERAL-P0127",
+          "text": "h) The foreigners who are the representatives of tour operators coming to Türkiye on condition that the term of contract does not exceed eight months,"
+        },
+        {
+          "id": "TR_GENERAL-P0128",
+          "text": "ı) During the contracts of other athletes, trainers, football players whose requests are approved by Turkish Football Federation or General Directorate of Youth and Sports"
+        },
+        {
+          "id": "TR_GENERAL-P0129",
+          "text": "i) By the bilateral protocols signed under the Rule no. I/10 of the International Convention on Standards of Training, Certification and Watchkeeping for Seafarers, the foreign seafarers serving on vessels which have received \" Conformity Approval Certificate\" from the related administration and is registered in Turkish International Ship Registry Law and operate outside the cabotage line,"
+        },
+        {
+          "id": "TR_GENERAL-P0130",
+          "text": "j) Foreign experts employed in the projects that are conducted within the scope of Türkiye-European Union Financial Cooperation Programs are not in need of obtaining a work visa during their term of office."
+        },
+        {
+          "id": "TR_GENERAL-P0131",
+          "text": "- Within the scope of article 55, residence permits of the foreigners coming to Türkiye are given as “Short Term\" residence permits by Provincial Directorate of Migration Administration. Exemption periods cannot be extended, the foreigners under this provision can make use of exemption rules only once within one calendar year. However, it is required that it must have been three months as of the expiry date of the residence permit granted to the foreigner with the same purpose in order to exercise this right. In case of the need of working longer than the exemption period allows, the foreigner has to obtain a work visa through the Ministry of Labor and Social Security."
+        },
+        {
+          "id": "TR_GENERAL-P0132",
+          "text": "Tour Operator Representative Visa"
+        },
+        {
+          "id": "TR_GENERAL-P0133",
+          "text": "- The foreign representatives of tour operators, are exempted from obtaining a work visa for their duties for up to eight months. The applications of the foreigners asking for a residence permit from Provincial Directorate of Migration as the representatives of tour operators are processed under rules regulating touristic visits."
+        },
+        {
+          "id": "TR_GENERAL-P0134",
+          "text": "Transportation Visa"
+        },
+        {
+          "id": "TR_GENERAL-P0135",
+          "text": "- The foreigners applying for visa for transportation may be given a multiple entry visa valid for one year in case they submit the required documents."
+        },
+        {
+          "id": "TR_GENERAL-P0136",
+          "text": "- Visa regime for truck drivers of a country may differ from the overall visa regime effective for citizens of that particular country. For further information, please contact the nearest Turkish mission."
+        },
+        {
+          "id": "TR_GENERAL-P0137",
+          "text": "The Personnel Assigned for Foreign Religious Foundations"
+        },
+        {
+          "id": "TR_GENERAL-P0138",
+          "text": "- The personnel employed officially in foreign religious foundations in Türkiye - Work permits of the foreigners employed in religious foundations are under the framework of exceptional condition. Applications of permission are made via our Ministry and residence permits are issued by the Ministry of Internal Affairs so that they can work in our country."
+        },
+        {
+          "id": "TR_GENERAL-P0139",
+          "text": "Archaeological Excavation, Exploration, Documentary Purpose Visas"
+        },
+        {
+          "id": "TR_GENERAL-P0140",
+          "text": "- Foreigners who will shoot a documentary film conduct a research or an archeological excavation should get a special permission from the Turkish authorities in advance."
+        },
+        {
+          "id": "TR_GENERAL-P0141",
+          "text": "- It is necessary that the one should enter Türkiye by obtaining a relevant visa via our foreign representatives for excavation and research."
+        },
+        {
+          "id": "TR_GENERAL-P0142",
+          "text": "- The foreigners to come to our country for the purpose of movie and documentary shooting should obtain a permit document from the Ministry of Culture and Tourism, Directorate General of Cinema and the provincial Governorate."
+        },
+        {
+          "id": "TR_GENERAL-P0143",
+          "text": "- One can directly apply to the related institutions for scientific researches, sound track recording, filming documentaries and movies, photo shooting to be carried out on archeological, historical, geological, sociological and natural issues in Türkiye, on land, in the air, at sea, at river and at lake. Applications on surface explorations to be made on the land registry cadaster records with archaeological excavations and underwater archaeological researches apart from these are made to the Ministry of Foreign Affairs via the applicant's own diplomatic mission in Türkiye and to the Ministry via Turkish foreign representatives abroad on the other hand."
+        }
+      ],
+      "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67"
+    },
+    {
+      "source_id": "TR_VISA",
+      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "publisher": "Türkiye Ministry of Foreign Affairs",
+      "observed_on": "2026-12-24",
+      "published_on": null,
+      "capture_method": "HTTP_CAPTURE_UNREVIEWED",
+      "raw_sha256": "13bf71fee292775a1f278f808dda90b9117c72c27f81cdb4b61135f16ee76561",
+      "content_sha256": "e4097e9d5db91eaf48fdcd8ba3a333c49426cc959cf319bb0cec0fb65bdea843",
+      "paragraphs": [
+        {
+          "id": "TR_VISA-P0001",
+          "text": "Visa Information For Foreigners / Republic of Türkiye Ministry of Foreign Affairs Republic of Türkiye Ministry of Foreign Affairs"
+        },
+        {
+          "id": "TR_VISA-P0002",
+          "text": "English Türkçe Français العربية Deutsch Español Português 中文 русский فارسی"
+        },
+        {
+          "id": "TR_VISA-P0003",
+          "text": "Ministry Minister Deputy Ministers Foreign Policy Protocol Consular Info Press & Information References Contact Us"
+        },
+        {
+          "id": "TR_VISA-P0004",
+          "text": "Consular Info"
+        },
+        {
+          "id": "TR_VISA-P0005",
+          "text": "For Foreigners"
+        },
+        {
+          "id": "TR_VISA-P0006",
+          "text": "Visa Information"
+        },
+        {
+          "id": "TR_VISA-P0007",
+          "text": "Visa Information For Foreigners"
+        },
+        {
+          "id": "TR_VISA-P0008",
+          "text": "All"
+        },
+        {
+          "id": "TR_VISA-P0009",
+          "text": "Pre-Application System for Turkish Sticker Visa General Information About Turkish Visas Visa Information For Foreigners Visa Form Countries whose citizens are allowed to enter Türkiye with their national ID’s Passport Validity Requirements While Entering Türkiye in Accordance with Law on Foreigners and International Protection"
+        },
+        {
+          "id": "TR_VISA-P0010",
+          "text": "Consular Info"
+        },
+        {
+          "id": "TR_VISA-P0011",
+          "text": "For Foreigners"
+        },
+        {
+          "id": "TR_VISA-P0012",
+          "text": "Visa Information"
+        },
+        {
+          "id": "TR_VISA-P0013",
+          "text": "Visa Information For Foreigners"
+        },
+        {
+          "id": "TR_VISA-P0014",
+          "text": "Visa Information For Foreigners"
+        },
+        {
+          "id": "TR_VISA-P0015",
+          "text": "The Electronic Visa (e-Visa) Application System was launched on 17 April 2013 by the Ministry of Foreign Affairs of the Republic of Türkiye. This system allows visitors travelling to Türkiye to easily obtain their e-Visas online (www.evisa.gov.tr), in approximately three minutes."
+        },
+        {
+          "id": "TR_VISA-P0016",
+          "text": "It is possible to obtain e-Visa 7/24 at everywhere with internet connection. The applicants can obtain their visa after they fill in the necessary information concerning their identity, passport and travel dates and pay visa fee online."
+        },
+        {
+          "id": "TR_VISA-P0017",
+          "text": "Please note that e-visa is only valid when the purpose of travel is tourism or commerce. For other purposes, such as work and study, visas are given by Turkish Embassies or Consulates."
+        },
+        {
+          "id": "TR_VISA-P0018",
+          "text": "The term \"official passports\" covers diplomatic, service, special and official passports."
+        },
+        {
+          "id": "TR_VISA-P0019",
+          "text": "You are kindly advised to have a travel document/passport valid for at least 6 months as from the date of your arrival in Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0020",
+          "text": "The Ministry of Foreign Affairs continues efforts to strengthen the e-Visa system and to better enable foreign nationals to easily obtain their visas."
+        },
+        {
+          "id": "TR_VISA-P0021",
+          "text": "In this context,"
+        },
+        {
+          "id": "TR_VISA-P0022",
+          "text": "- In addition to English, French, and Spanish; Dutch, Norwegian, Polish, German, Arabic and Chinese language options will be added to the e-Visa system."
+        },
+        {
+          "id": "TR_VISA-P0023",
+          "text": "- In addition to Visa and Master Card, payment is accepted from other commonly used credit cards and debit cards."
+        },
+        {
+          "id": "TR_VISA-P0024",
+          "text": "- Tour operators may apply for group e-Visas and make lump sum payments for them."
+        },
+        {
+          "id": "TR_VISA-P0025",
+          "text": "- Necessary arrangements will be made to allow foreign visitors to obtain e-Visas from authorized airline companies offices, including those companies’ offices in airports."
+        },
+        {
+          "id": "TR_VISA-P0026",
+          "text": "- Fees for e-Visas obtained via the e-Visa website (www.evisa.gov.tr) are lower than the fees for visas obtained upon arrival to Turkish airports. Information regarding visa fees can be found on the website of the Ministry of Foreign Affairs."
+        },
+        {
+          "id": "TR_VISA-P0027",
+          "text": "(http://www.mfa.gov.tr/data/KONSOLOSLUK/vize-harc-miktarlari-en.pdf)."
+        },
+        {
+          "id": "TR_VISA-P0028",
+          "text": "Visa regime for truck drivers of a country may differ from the overall visa regime effective for citizens of that particular country. For further information, please contact the nearest Turkish mission."
+        },
+        {
+          "id": "TR_VISA-P0029",
+          "text": "Regardless of the visa regime applied towards the citizens of a country, the travel document holders of that country need to obtain visa from Turkish missions beforehand."
+        },
+        {
+          "id": "TR_VISA-P0030",
+          "text": "Foreigners who will shoot a documentary film conduct a research or an archeological excavation should get a special permission from the Turkish authorities in advance."
+        },
+        {
+          "id": "TR_VISA-P0031",
+          "text": "If you have a valid visa, you do not need a residence permit up to 90 days. On the other hand, foreigners who shall reside, work or study in Türkiye, should register themselves at the nearest local police department upon their arrival in Türkiye, regardless of the validity of their visa."
+        },
+        {
+          "id": "TR_VISA-P0032",
+          "text": "Information on Work Visa: To work in Türkiye, you must apply to the nearest Turkish mission to obtain work permit and visa. Your passport, visa application form and a letter from your employer are the necessary documents for your application. Other documents should be submitted to the Turkish Ministry of Labour and Social Security (MLSS) by your employer within ten working days after your application."
+        },
+        {
+          "id": "TR_VISA-P0033",
+          "text": "You may find the list of those documents in the MLSS’s website (http://www.csgb.gov.tr). Applications are finalized by the MLSS within thirty days at the latest. Right after your arrival in Türkiye (before starting to work), you should be registered at the local police department within one month to obtain the necessary residence permit."
+        },
+        {
+          "id": "TR_VISA-P0034",
+          "text": "As of 1 January 2015, in accordance with the article 7.1b of “the Law on Foreigners and International Protection” no. 6458, foreigners wishing to enter Türkiye should carry a travel document (passport) with an expiration date at least 60 days beyond the “duration of stay” of their visa, e-Visa, visa exemption, or residence permit."
+        },
+        {
+          "id": "TR_VISA-P0035",
+          "text": "The citizens of the countries which are stated at the below link are exempted form this Article;"
+        },
+        {
+          "id": "TR_VISA-P0036",
+          "text": "Example A: In order to enter Türkiye having a visa with 90 days “duration of stay”, foreigners should hold a travel document valid at least for an additional 60 days which totals to 150 days (90 days + 60 days) of validity at the time of entrance."
+        },
+        {
+          "id": "TR_VISA-P0037",
+          "text": "Example B: In order to enter Türkiye having a visa with 30 days “duration of stay”, foreigners should hold a travel document valid at least for an additional 60 days which totals to 90 days (30 days + 60 days) of validity at the time of entrance.\""
+        },
+        {
+          "id": "TR_VISA-P0038",
+          "text": "The following categories are exempted from this provision:"
+        },
+        {
+          "id": "TR_VISA-P0039",
+          "text": "- Citizens of countries who are allowed to enter Türkiye with their national ID’s in accordance with “European Agreement on Regulations governing the Movement of Persons between Member States of the Council of Europe”,"
+        },
+        {
+          "id": "TR_VISA-P0040",
+          "text": "http://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-turkey-with-their-national-id_s.en.mfa"
+        },
+        {
+          "id": "TR_VISA-P0041",
+          "text": "Holders of diplomatic and official passports are also exempted from this Article."
+        },
+        {
+          "id": "TR_VISA-P0042",
+          "text": "Afghanistan: Diplomatic, ordinary, special and service passport holders are required to have visa to enter Türkiye. Ordinary, special and service passport holders with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their single entry e-Visas valid for one month e-Visas via the website www.evisa.gov.tr, provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0043",
+          "text": "Albania: Official passport holders, who are appointed to the diplomatic, consular missions or representations of international organizations accredited in Türkiye, are exempted from visa for the period of their assignments. Official and ordinary passport holders are exempted from visa for their travels with touristic purposes and transit from Türkiye, up to 90 days within six months starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0044",
+          "text": "Algeria: Official passport holders are exempted from visa for their travels up to 90 days. Ordinary passport holder Algerian citizens, under the age of 15 and above the age of 50 are exempted from visa up to 90 days within any 180 day period for their touristic visits. Ordinary passport holders between the age of 15 and 50 are required to have visa. Ordinary passport holder Algerian citiziens between the ages of 15-18 and 35-50 with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their one month period single entry e-Visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0045",
+          "text": "Andorra: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0046",
+          "text": "Angola: Ordinary passport holders are required to have visa to enter Türkiye. Diplomatic and service passport holder citizens of Angola are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0047",
+          "text": "Antigua-Barbuda: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary passport holders can obtain three month-multiple entry e-Visas via the website www.evisa.gov.tr. They can also get their visas from Turkish diplomatic representations abroad or they can obtain their three month-multiple entry visas upon their arrival to Türkiye at the ports of entry."
+        },
+        {
+          "id": "TR_VISA-P0048",
+          "text": "Argentina: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0049",
+          "text": "Armenia: Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holders can obtain e-Visa via the website www.evisa.gov.tr. Official (diplomatic) passport holders are subjected to visa. Official (diplomatic) passport holders may obtain 21 day period e-Visas via the website www.evisa.gov.tr as of 1 January 2026."
+        },
+        {
+          "id": "TR_VISA-P0050",
+          "text": "Australia: Holders of ordinary passports are exempt from visa requirements for touristic visits and transit travel for a period of 90 days within any 180-day period. Holders of official passports are required to obtain a visa."
+        },
+        {
+          "id": "TR_VISA-P0051",
+          "text": "Austria: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0052",
+          "text": "Azerbaijan: Ordinary and official passport holders are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0053",
+          "text": "Bahamas: Ordinary passport holders are required to have visa to enter Türkiye. They can obtain three month multiple e-Visas via the website www.evisa.gov.tr. Official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0054",
+          "text": "Bahrain: Official passport holders are required to have visa to enter Türkiye. Official passport holder Bahraini citizens may obtain visas for up to 15 days at border crossings. Ordinary passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0055",
+          "text": "Bangladesh: Bangladeshi nationals holding diplomatic and official/service passport are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa. These passport holders with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their single entry e-Visas valid for one month e-Visas via the website www.evisa.gov.tr, provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0056",
+          "text": "Barbados: Ordinary passport holders are required to have visa to enter Türkiye. They can obtain three month multiple entry e-Visas via the website www.evisa.gov.tr. Official passport holders are exempted from visa for their travel up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0057",
+          "text": "Belarus: Ordinary and official passport holders are exempted from visa for their travels up to 30 days. Total period of stay should be no longer than 90 days within 1 year."
+        },
+        {
+          "id": "TR_VISA-P0058",
+          "text": "Belgium: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0059",
+          "text": "Belize: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0060",
+          "text": "Benin: Ordinary, special and service passport holders are required to have visa to enter Türkiye. Diplomatic passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0061",
+          "text": "Bhutan: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary and official passport holders can get their visas from Turkish diplomatic or consular representations abroad. Ordinary passport holders who hold a valid Schengen members or USA, UK, Ireland visa or residence permit may get their visas via the website www.evisa.gov.tr provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0062",
+          "text": "Bolivia: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0063",
+          "text": "Bosnia-Herzegovina: Ordinary and official passport holders are exempted from visa for their travels up to 90 days within 180 days."
+        },
+        {
+          "id": "TR_VISA-P0064",
+          "text": "Botswana: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0065",
+          "text": "Brazil: Official and ordinary passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0066",
+          "text": "Brunei: Diplomatic, Official and Ordinary passport holders are exempted from visa to enter into and transit through and stay in Türkiye for a period not exceeding 30 days."
+        },
+        {
+          "id": "TR_VISA-P0067",
+          "text": "Bulgaria: Identity card and ordinary passport holders are exempt from visa for their travels up to 90 days in any 180-day period. Diplomatic and service passport holders are exempted from visa for their travels up to 30 days."
+        },
+        {
+          "id": "TR_VISA-P0068",
+          "text": "Burkina Faso: Diplomatic passport holders are exempted from visa for their travels up to 90 days. Official/service and ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0069",
+          "text": "Burundi: Diplomatic passport holders are exempted from visa requirement for a period not exceeding 90 days within any 180 days period. Special, service and ordinary passport holders are required to have visa to enter into Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0070",
+          "text": "Cambodia: Official passport holders are exempted from visa for their travels up to 30 days. Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0071",
+          "text": "Cameroon: Official passport (Diplomatic, Service and Special) holders and members of official delegations are exempted from visa requirements to enter into, exit from, transit through and stay temporarily in Türkiye for a maximum period of 90 days, reckoned from the first entry date. Official passport (Diplomatic, Service and Special) holders, who are not members of official delegations, are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0072",
+          "text": "Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0073",
+          "text": "Canada: Official passport holders are required to have visa to enter Türkiye. Ordinary passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0074",
+          "text": "Cape Verde: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary passport holder Cape Verde citizens with a valid Schengen members or USA, UK, Ireland visa or residence permit, provided that certain conditions are fulfilled, may obtain 30-day single-entry e-visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0075",
+          "text": "Central African Republic: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0076",
+          "text": "Chad: Diplomatic and official passport holders are exempt from visa for their travels up to 90 days within 180 days. Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0077",
+          "text": "Chile: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0078",
+          "text": "People's Republic of China: Ordinary passport holder People’s Republic of China nationals are exempt from visa up to 90 days in any 180 day period as of 2 January 2026. Holders of official passports are exempt from visa requirements for stays of up to 30 days."
+        },
+        {
+          "id": "TR_VISA-P0079",
+          "text": "Colombia: Colombian nationals holding diplomatic, official and ordinary passport are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0080",
+          "text": "Comoros: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0081",
+          "text": "Costa Rika: Ordinary and official passport holders are exempted from visa for their travels up to 30 days."
+        },
+        {
+          "id": "TR_VISA-P0082",
+          "text": "Cote d’Ivoire: Official passport holders are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0083",
+          "text": "Croatia:Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0084",
+          "text": "Cuba: Ordinary passport holders are required to have visa to enter Türkiye. Official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0085",
+          "text": "Czech Republic: Official and ordinary passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0086",
+          "text": "Democratic Republic of Congo: Diplomatic passport holders are exempted from visa up to 90 days within any 180 days period. Ordinary and service passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0087",
+          "text": "Denmark: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0088",
+          "text": "Djibouti: Official passport holders are exempted from visa for their travels up to 90 days within 6 months starting from the first entry date. Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0089",
+          "text": "Dominica: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0090",
+          "text": "Dominican Republic: Diplomatic and official passport holders are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0091",
+          "text": "Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holders can obtain three month-multiple entry e-Visas via the website www.evisa.gov.tr. They can also get their visas from Turkish diplomatic representations abroad or they can obtain their three month-multiple entry visas upon their arrival to Türkiye at the ports of entry."
+        },
+        {
+          "id": "TR_VISA-P0092",
+          "text": "East Timor: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0093",
+          "text": "East Timor citizens may get their 30 days single entry e-Visas via the web site www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0094",
+          "text": "Ecuador: Ordinary and official passport holders are exempted from visa for their travels up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0095",
+          "text": "Egypt: Official passport holder Egypt nationals are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye. Egyptian nationals who are under 15 years of age or above 45 years of age may obtain e-Visa without additional contidion. Ordinary passport holder Egyptian nationals who are between 15-45 years old may obtain their 30-day single-entry e-Visas via www.evisa.gov.tr provided that they have a valid Schengen or USA, UK, Ireland visa or residence permit and that they travel to Türkiye with Turkish Airlines, AJet, Pegasus, Egypt Air or Air Cairo."
+        },
+        {
+          "id": "TR_VISA-P0096",
+          "text": "El Salvador: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0097",
+          "text": "Equatorial Guinea: Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holder Equatorial Guinean citizens with a valid Schengen members or USA, UK, Ireland visa or residence permit, provided that certain conditions are fulfilled, may obtain 30-day single-entry e-visas via the website www.evisa.gov.tr. Diplomatic, official and service passport holder citizens of Equatorial Guinea are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0098",
+          "text": "Eritrea: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0099",
+          "text": "Estonia: Official and ordinary passport holders are exempted from visa for their travels up to 90 days within 6 months starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0100",
+          "text": "Eswatini: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0101",
+          "text": "Ethiopia: Ethiopian nationals holding diplomatic passport are exempted from visa for their travels up to 90 days. Official/service and ordinary passport holders are required to have visa."
+        },
+        {
+          "id": "TR_VISA-P0102",
+          "text": "Fiji: Ordinary passport holders are required to have visa to enter Türkiye. These passport holders may obtain their one-month single-entry e-Visas via the website www.evisa.gov.tr. They can also get their 90-day multiple-entry visas from Turkish missions."
+        },
+        {
+          "id": "TR_VISA-P0103",
+          "text": "Official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0104",
+          "text": "Finland: Official and Ordinary passport holders are exempted from visa for their travels up to 90 days within 180 days starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0105",
+          "text": "France: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0106",
+          "text": "Gabon: Ordinary passport holder citizens of Gabon are required to obtain visa to enter Türkiye. Diplomatic, service and official passport holder citizens of Gabon are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0107",
+          "text": "Gambia: Ordinary, special and service passport holders are required to have visa to enter Türkiye. Diplomatic passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0108",
+          "text": "Georgia: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0109",
+          "text": "Germany: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0110",
+          "text": "Ghana: Diplomatic passport holders are exempt from visa for their travel to Türkiye up to 90 days within 180 days. Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0111",
+          "text": "Greece: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0112",
+          "text": "Grenada: Ordinary passport holders are required to have visa to enter Türkiye. They can obtain three month multiple entry e-Visas via the website www.evisa.gov.tr. Official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0113",
+          "text": "Guatemala: Official and ordinary passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0114",
+          "text": "Guinea: Guinean nationals holding diplomatic passport are exempted from visa for their travels up to 90 days. Official/service and ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0115",
+          "text": "Guinea-Bissau: Ordinary passport holders are required to have visa to enter Türkiye. Diplomatic and official passport holder citizens of Guinea-Bissau are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0116",
+          "text": "Guyana: Official passport holders are exempted from visa for their travels up to 90 days within 180 days."
+        },
+        {
+          "id": "TR_VISA-P0117",
+          "text": "Ordinary passport holders are required to have visa to enter Türkiye and they can get their 15 day period visas from Turkish diplomatic representations abroad."
+        },
+        {
+          "id": "TR_VISA-P0118",
+          "text": "Greek Cypriot Administration: Ordinary and official passport holders are required to have visa to enter Türkiye. Both official and ordinary passport holders may obtain their visas via the website www.evisa.gov.tr or from missions of the Republic of Türkiye. Visa issuance at the Turkish border gates for all persons holding Greek Cypriot passports will be terminated as of 2 January 2026."
+        },
+        {
+          "id": "TR_VISA-P0119",
+          "text": "Haiti: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0120",
+          "text": "Honduras: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0121",
+          "text": "Hong Kong Special Administrative Region of PRC: Hong Kong Special Administrative Region of the PRC: Ordinary and official “Hong Kong Special Administrative Region of the People's Republic of China ( SAR ) Passport” holders are exempted from visa for their travels up to 90 days. Hong Kong citizens who have \"British National Overseas Passport\" are subject to visa and they can obtain their three month period multiple entry e-Visas via the website www.evisa.gov.tr Holders of \"Document of Identity for Visa Purposes-Hong Kong (D.I)\" must get their visas from the Turkish diplomatic or consular missions abroad."
+        },
+        {
+          "id": "TR_VISA-P0122",
+          "text": "Hungary: Official and Ordinary passport holders are exempted from visa for their travels up to 90 days within 180 days reckoned from the date of first entry."
+        },
+        {
+          "id": "TR_VISA-P0123",
+          "text": "Iceland: Ordinary and Official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0124",
+          "text": "India: Diplomatic passport holders are exempt from visa for their travels to Türkiye up to 90 days. Ordinary, Special and Service passport holders are required to have visa to enter Türkiye. Ordinary, Special and Service passport holders with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their single entry e-Visas valid for one month via the website www.evisa.gov.tr, provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0125",
+          "text": "Indonesia: Ordinary passport holders are exempt from visa up to 30 days for each entry provided that they do not exceed 90 days in any 180 day period. Indonesian nationals holding diplomatic and official/service passport are exempted from visa for their travels up to 30 days."
+        },
+        {
+          "id": "TR_VISA-P0126",
+          "text": "Iran: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0127",
+          "text": "Iraq: Official passport holders are exempted from visa up to 90 days in any 180-day period. Ordinary passport holder Iraqi nationals under the age of 15 and over the age of 50 are exempted from visa up to 90 days in any 180-day period. Ordinary passport holder Iraqi nationals between the ages of 15-50 are required to have visa to enter Türkiye. Ordinary passport holders between the ages of 15-50 who hold a valid Schengen members or USA, UK, Ireland visa or residence permit may get their single entry e-Visas valid for one month via the website www.evisa.gov.tr, provided that they meet certain conditions.."
+        },
+        {
+          "id": "TR_VISA-P0128",
+          "text": "Ireland: Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. Diplomatic passport holders are exempted from visa up to 90 days in any 180-day period. Other official passport holders are subject to visa. Official passport holders who visit Türkiye as part of a ministerial delegation are exempt from visa."
+        },
+        {
+          "id": "TR_VISA-P0129",
+          "text": "Israel: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0130",
+          "text": "Italy: Ordinary and official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0131",
+          "text": "Jamaica: Ordinary passport holders are required to have visa to enter Türkiye. They can obtain three month multiple entry e-Visas via the website www.evisa.gov.tr. Official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0132",
+          "text": "Japan: Ordinary and official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0133",
+          "text": "Jordan: Diplomatic, official and ordinary passport holders are exempted from visa for their travels with touristic purposes and transit to/from Türkiye up to 90 days within six months starting from the first entry date. Diplomatic and official passport holders, who are appointed to the diplomatic, consular missions or representations of international organizations accredited in Türkiye, are exempted from visa for the period of their assignments. Truck and bus drivers and co-drivers, crew members of civil airplanes, trains and ships, engaged in international transport of goods and passengers, are exempted from visa for their travels and transit to/from Türkiye, up to 90 days within six months, starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0134",
+          "text": "Kazakhstan: Ordinary and official passport holders are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0135",
+          "text": "Kenya: Citizens of Kenya holding diplomatic, official, service and special passport are exempted from visa for their travels and transit to/from Türkiye up to 90 days within 180 days, starting from the first entry date. Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0136",
+          "text": "Kiribati: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0137",
+          "text": "Kosovo: Citizens of Kosova holding diplomatic, official and ordinary passport are exempted from visa for their travels with touristic purposes and transit to/from Türkiye up to 90 days within six months, starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0138",
+          "text": "Kuwait: Official and ordinary passport holders are exempted from visa for their travels up to 90 days within last 180 days."
+        },
+        {
+          "id": "TR_VISA-P0139",
+          "text": "Kyrgyzstan: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0140",
+          "text": "Laos: Diplomatic passport holders are exempted from visa up to 90 days within any 180 days period. Ordinary and other types of official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0141",
+          "text": "Latvia: Official and Ordinary passport holders are exempted from visa for their travels up to 90 days within 180 days."
+        },
+        {
+          "id": "TR_VISA-P0142",
+          "text": "Lebanon: Official and ordinary passport holders are exempted from visa for their travels with touristic purposes and transit to/from Türkiye up to 90 days within six months, starting from the first entry date. Diplomatic and official passport holders, who are appointed to the diplomatic, consular missions or representations of international organizations accredited in Türkiye, are exempted from visa for the period of their assignments. Truck and bus drivers and co-drivers, crew members of civil airplanes, trains and ships, engaged in international transport of goods and passengers, are exempted from visa for their travels and transit to/from Türkiye, up to 90 days within six months, starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0143",
+          "text": "Lesotho: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0144",
+          "text": "Liberia: Diplomatic passport holders are exempted from visa for their travels up to 90 days. Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0145",
+          "text": "Libya: Diplomatic and official passport holders are exempted from visa for their travels up to 90 days within any six months. Ordinary passport holder Libyan citizens, under the age of 16 and above the age of 45 are exempted from visa up to 90 days within any 180 day period for their touristic visits. Ordinary passport holders between the age of 16 and 45 are required to have visa. Ordinary passport holders between those ages with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their one month period single entry e-Visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0146",
+          "text": "Liechtenstein: Ordinary and official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0147",
+          "text": "Lithuania: Official and Ordinary passport holders are exempted from visa for their travels up to 90 days within 180 days starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0148",
+          "text": "Luxemburg: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0149",
+          "text": "Macao Special Administration: Ordinary and official Macao Special Administrative Region of the People’s Republic of China passport holders are exempt from visa for their travels up to 30 days."
+        },
+        {
+          "id": "TR_VISA-P0150",
+          "text": "Madagascar: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0151",
+          "text": "Malawi: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0152",
+          "text": "Malaysia: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0153",
+          "text": "Maldives: Official passport holders are exempt from visa for their travels up to 30 days. Ordinary passport holders are required to have visa to enter Türkiye. They can obtain three month multiple entry e-Visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0154",
+          "text": "Mali: Diplomatic passport holders are exempted from visa for their travels up to 90 days. Official/service and ordinary passport holders are required to have visa."
+        },
+        {
+          "id": "TR_VISA-P0155",
+          "text": "Malta: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0156",
+          "text": "Marshall Islands: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0157",
+          "text": "Mauritania: Official passport holders are exempt from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0158",
+          "text": "Mauritius: Official passport holders are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye. They can obtain one month multiple entry e-Visas via the website www.evisa.gov.tr or three month period multi entry visas from Turkish diplomatic representations abroad."
+        },
+        {
+          "id": "TR_VISA-P0159",
+          "text": "Mexico: Diplomatic passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0160",
+          "text": "Ordinary and service/official passport holders are required to have visa to enter Türkiye. Holders of such passports may get their 90-day multiple-entry visas from Turkish missions abroad or obtain their 30-day single-entry e-visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0161",
+          "text": "Micronesia: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0162",
+          "text": "Moldova: Ordinary and official passport holders are exempted from visa for their travels up to 90 days within 180 days starting from the date of first entry."
+        },
+        {
+          "id": "TR_VISA-P0163",
+          "text": "Monaco: Ordinary and official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0164",
+          "text": "Mongolia: Ordinary and official passport holders are exempt from visa up to 30 days for their touristic visits to Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0165",
+          "text": "Montenegro: Holders of official passports are exempt from visa for their travels up to 90 days within any 180 days period. Ordinary passport holders are required to obtain visa to enter into Türkiye as of 7 December 2026."
+        },
+        {
+          "id": "TR_VISA-P0166",
+          "text": "Morocco: Ordinary and official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0167",
+          "text": "Mozambique: Ordinary passport holders are required to have visa to enter into Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0168",
+          "text": "Diplomatic and service passport holders are exempted from visa for their travels up to 90 days within 180 days starting from the date of first entry on condition that their passport has at least 6 months validity."
+        },
+        {
+          "id": "TR_VISA-P0169",
+          "text": "Myanmar (Burma): Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0170",
+          "text": "Namibia: Official passport holders are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holders can obtain e-Visa as of May 5, 2025 via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0171",
+          "text": "Nauru: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary passport holders can get their 15 day period visas from Turkish diplomatic representations abroad."
+        },
+        {
+          "id": "TR_VISA-P0172",
+          "text": "Nepal: Ordinary and official passport holders are required to have visa to enter Türkiye. Official passport holders can get one month period visas and ordinary passport holders can get 15 day period visas from from the Turkish diplomatic or consular missions abroad. Nepalese passport holders with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their single entry e-Visas valid for one month via the website www.evisa.gov.tr, provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0173",
+          "text": "Netherlands: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0174",
+          "text": "New Zealand: Ordinary and official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0175",
+          "text": "Nicaragua: Ordinary and official passport holders are exempt from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0176",
+          "text": "Niger: Ordinary passport holders are required to have visa to enter Türkiye. Diplomatic and service passport holder citizens of Niger are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0177",
+          "text": "Nigeria: Ordinary, official/service passport holders are required to have visa to enter Türkiye. Diplomatic passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0178",
+          "text": "North Korea (Democratic People’s Republic of Korea): Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0179",
+          "text": "North Macedonia: North Macedonian nationals holding diplomatic, service and ordinary passport are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0180",
+          "text": "Northern Mariana Islands: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0181",
+          "text": "Norway: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0182",
+          "text": "On the other hand, Norwegian citizens who will travel to Türkiye from Norway for touristic purposes are exempt from visa up to 90 days in any 180-day period, by using their national identity cards with chips instead of their passports until 31 December 2022."
+        },
+        {
+          "id": "TR_VISA-P0183",
+          "text": "Oman: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0184",
+          "text": "Pakistan: Official passport holders are exempted from visa for their travels to Türkiye up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holders with a valid Schengen, USA, UK, Ireland visa or residence permit may get their one month single entry e-Visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0185",
+          "text": "Palau Republic: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0186",
+          "text": "Palestine: Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holder Palestine citizens with a valid Schengen members or USA, UK, Ireland visa or residence permit, provided that certain conditions are fulfilled, may obtain 30-day single-entry e-visas via the website www.evisa.gov.tr . Diplomatic passport holders are exempted from visa for their official or touristic visits up to 90 days in any 180 day period. Holders of other types of official passports are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0187",
+          "text": "Panama: Ordinary and official passport holders are exempted from visa up to 90 days within 180 days starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0188",
+          "text": "Papua New Guinea: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0189",
+          "text": "Paraguay: Official and Ordinary passport holders are exempted from visa for their travels up to 90 days within 6 months starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0190",
+          "text": "Peru: Official and Ordinary passport holders are exempted from visa for their travels up to 90 days within 180 days."
+        },
+        {
+          "id": "TR_VISA-P0191",
+          "text": "Philippines: Nationals of the Philippines holding diplomatic and official/service passport are exempted from visa for their travels up to 30 days."
+        },
+        {
+          "id": "TR_VISA-P0192",
+          "text": "Ordinary passport holders are required to have visa. Holders of such passports may obtain their 30-day single-entry e-visas via the website www.evisa.gov.tr, provided that they have a valid Schengen members or USA, UK, Ireland visa or residence permit."
+        },
+        {
+          "id": "TR_VISA-P0193",
+          "text": "Poland: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0194",
+          "text": "Portugal: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0195",
+          "text": "Qatar: Diplomatic, service, special and ordinary passport holders are exempted from visa for their travels with touristic purposes and transit to/from Türkiye up to 90 days within six months, starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0196",
+          "text": "Republic of Congo: Congolese nationals holding diplomatic passport are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0197",
+          "text": "Official/service and ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0198",
+          "text": "Romania: Official and ordinary passport holders are exempted from visa for their travels with touristic purposes up to 90 days within any 180-day period. Identity card holder Romania citizens are exempted from visa for their travels with touristic purposes up to 90 days within any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0199",
+          "text": "Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days. Service passport holders are exempted from visa up to 30 days on condition that not to exceed 90 days within any 180 days period. Diplomatic passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0200",
+          "text": "Rwanda: Ordinary passport holders are required to have visa to enter Türkiye. Diplomatic and service passport holders are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0201",
+          "text": "St. Christopher (St. Kitts) & Nevis: Nationals of St. Christopher (St. Kitts) and Nevis holding diplomatic or official/service passport are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0202",
+          "text": "St Lucia: Official passport holders are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye. They can obtain three month multiple entry e-Visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0203",
+          "text": "St Vincent and the Grenadines: Official passport holders are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa to enter Türkiye and can obtain three month-multiple entry e-Visas via the website www.evisa.gov.tr. They can also get their visas from Turkish diplomatic representations abroad or they can obtain their three month-multiple entry visas upon their arrival to Türkiye at the ports of entry."
+        },
+        {
+          "id": "TR_VISA-P0204",
+          "text": "San Marino: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0205",
+          "text": "Sao Tome and Principe: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0206",
+          "text": "Saudi Arabia: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0207",
+          "text": "Senegal: Senegalese nationals holding diplomatic passport are exempted from visa for their travels up to 90 days. Official/service and ordinary passport holders are required to have visa. Senegalese passport holders with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their one month period single entry e-visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0208",
+          "text": "Serbia: Diplomatic, official and ordinary passport holders and holders of travel document are exempted from visa for their travels with touristic purposes and transit to/from Türkiye up to 90 days within six months, starting from the first entry date. Diplomatic and official passport holders, who are appointed to the diplomatic, consular missions or representations of international organizations accredited in Türkiye, are exempted from visa for the period of their assignments. Truck and bus drivers and co-drivers, crew members of civil airplanes, trains and ships, engaged in international transport of goods and passengers, are exempted from visa for their travels and transit to/from Türkiye, up to 90 days within six months, starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0209",
+          "text": "Seychelles: Seychelles nationals holding diplomatic, official or ordinary passports are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0210",
+          "text": "Sierra Leone: Ordinary passport holders are required to have visa to enter Türkiye. Diplomatic and service passport holder citizens of Sierra Leone are exempted from visa up to 90 days in any 180 day period."
+        },
+        {
+          "id": "TR_VISA-P0211",
+          "text": "Singapore: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0212",
+          "text": "Slovakia: Ordinary passport holders are exempt from visa for their travels to Türkiye with touristic purposes up to 90 days within 180 days, starting from the first entry date. Official passport holders are exempt from visa for their travels up to 90 days within 180 days, starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0213",
+          "text": "Slovenia: Ordinary passport holders are exempted from visa for their travels to Türkiye with touristic purposes up to 90 days within 180 days, starting from the first entry date. Official passport holders are exempted from visa for their travels to Türkiye up to 90 days within six months."
+        },
+        {
+          "id": "TR_VISA-P0214",
+          "text": "Solomon Islands: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary and official passport holders can get their visas from Turkish diplomatic or consular representations abroad. Ordinary passport holders who hold a valid Schengen members or USA, UK, Ireland visa or residence permit may get their visas via the website www.evisa.gov.tr provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0215",
+          "text": "Somalia: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0216",
+          "text": "South Africa: Official passport holders are exempt from visa up to 30 days for each entry provided that they do not exceed 90 days in any 180-day period. Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holders may obtain e-visa via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0217",
+          "text": "Republic of Korea (South Korea): Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0218",
+          "text": "South Sudan: Diplomatic passport holders are exempted from visa for their travels and transit to/from Türkiye up to 90 days within 180 days, starting from the first entry date. Ordinary, service and special passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0219",
+          "text": "Spain: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0220",
+          "text": "Sri Lanka: Official and ordinary passport holders are required to have visa to enter Türkiye. Sri Lankan nationals with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their e-Visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0221",
+          "text": "Sudan: Diplomatic passport holders are exempted from visa for their travels and transit to/from Türkiye up to 90 days within 180 days, starting from the first entry date. Ordinary, service and special passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0222",
+          "text": "Surinam: Diplomatic and service passport holders are exempted from visa up to 90 days within any 180 days period. Ordinary passport holders are required to have visa to enter Türkiye. Ordinary passport holder Surinamese citizens may obtain 30-day single-entry e-visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0223",
+          "text": "Surinamese nationals may obtain their 30-day single-entry e-visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0224",
+          "text": "Sweden: Official and Ordinary passport holders are exempted from visa for their travels up to 90 days within 180 days starting from the first entry date."
+        },
+        {
+          "id": "TR_VISA-P0225",
+          "text": "Switzerland: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0226",
+          "text": "Syria: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0227",
+          "text": "Taiwan: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary passport holders may get their single entry e-Visas valid for one month via the website www.evisa.gov.tr, provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0228",
+          "text": "Tajikistan: Ordinary passport holders are required to have visa to enter Türkiye. Diplomatic passport holders are exempt from visa for up to 90 days in any 180 days. Service passport holders are exempt from visa for up to 60 days in any 180 days. Service passport holders who are appointed to the diplomatic, consular missions or representations of international organizations accredited in Türkiye, and their family members are exempted from visa for the period of their assignments."
+        },
+        {
+          "id": "TR_VISA-P0229",
+          "text": "Tanzania: Tanzanian nationals holding diplomatic and service passport are exempted from visa for their travels up to 90 days. Ordinary passport holders are required to have visa."
+        },
+        {
+          "id": "TR_VISA-P0230",
+          "text": "Thailand: Ordinary passport holders are exempted from visa for their travels up to 30 days. Official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0231",
+          "text": "Togo: Diplomatic passport holders are exempted from visa up to 90 days in any 180 day period. Ordinary and other types of official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0232",
+          "text": "Tonga: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0233",
+          "text": "Trinidad and Tobago: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0234",
+          "text": "Tunisia: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0235",
+          "text": "Turkish Republic of Northern Cyprus: Ordinary and official passport holders are exempted from visa."
+        },
+        {
+          "id": "TR_VISA-P0236",
+          "text": "Turkmenistan: Official passport holders are exempt from visa requirement for their travels to Türkiye up to 30 days . Ordinary passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0237",
+          "text": "Tuvalu: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0238",
+          "text": "Uganda: Diplomatic passport holders are exempted from visa for their travels up to 90 days. Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0239",
+          "text": "Ukraine: Ukrainian nationals holding diplomatic and official/service passport are exempted from visa for their travels up to 90 days. Ordinary passport holders are exempted from visa for their travels up to 90 days. Ukrainian nationals may use their valid biometric identity cards for their direct travels from Ukraine to Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0240",
+          "text": "United Arab Emirates: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0241",
+          "text": "United Kingdom: Diplomatic and official passport holders are subject to visa. Ordinary passport holders who travel for touristic purposes are exempt from visas for up to 90 days in any 180 day period. UK passports holders with “British National Overseas\", “British Subject” and “British Protected Person” nationality are subjected to visa and they can only get their visas from the Turkish diplomatic or consular missions abroad."
+        },
+        {
+          "id": "TR_VISA-P0242",
+          "text": "United States of America: Official passport holders are required to have visa to enter Türkiye. Ordinary passport holders are exempted from visa up to 90 days in any 180-day period."
+        },
+        {
+          "id": "TR_VISA-P0243",
+          "text": "Uruguay: Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0244",
+          "text": "Uzbekistan: Diplomatic and ordinary passport holders are exempted from visa up to 90 days within any 180 day period. Other types of official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0245",
+          "text": "Vanuatu: Ordinary and official passport holders are required to have visa to enter Türkiye. Ordinary and official passport holders can get their visas from Turkish diplomatic or consular representations abroad. Ordinary passport holders who hold a valid Schengen members or USA, UK, Ireland visa or residence permit may get their visas via the website www.evisa.gov.tr provided that they meet certain conditions."
+        },
+        {
+          "id": "TR_VISA-P0246",
+          "text": "Vatican (Holy See): Ordinary and official passport holders are exempted from visa for their travels up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0247",
+          "text": "Venezuela: Ordinary passport holders are exempted from visa for their travels up to 90 days in each six-month period. Official passport holders are exempted from visa for their travels up to 30 days."
+        },
+        {
+          "id": "TR_VISA-P0248",
+          "text": "Vietnam: Holders of ordinary passports can obtain single-entry electronic visas valid for stays of up to 30 days from the website www.evisa.gov.tr . Holders of official passports are exempt from visa requirements for stays of up to 90 days."
+        },
+        {
+          "id": "TR_VISA-P0249",
+          "text": "Western Samoa: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0250",
+          "text": "Yemen: Official passport holders are exempted from visa for their travels up to 30 days. Ordinary passport holders are required to have visa to enter Türkiye. These passport holders with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their one month period single entry e-Visas via the website www.evisa.gov.tr."
+        },
+        {
+          "id": "TR_VISA-P0251",
+          "text": "Zambia: Diplomatik passport holders are exempt from visa for their travel to Türkiye for up to 90 days within 180 days. Ordinary and official passport holders are required to have visa to enter Türkiye."
+        },
+        {
+          "id": "TR_VISA-P0252",
+          "text": "Zimbabwe: Ordinary and official passport holders are required to have visa to enter Türkiye."
+        }
+      ],
+      "snapshot_id": "69f6fc5c816755ff208b03133ea06432a7e9f88b69e663167212c6a73ff10a97"
+    }
+  ]
+}

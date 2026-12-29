@@ -1,0 +1,85 @@
+```json
+{
+  "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+  "items": [
+    {
+      "task_id": "E01",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Турция: безвизовое одно пребывание до 60 дней по обычному паспорту РФ (туризм, бизнес)",
+        "modality": "PERMISSION",
+        "applicability": {"op": "AND", "key": "", "value": null, "children": [
+          {"op": "STRING_EQ", "key": "passport_country", "value": "RUS", "children": []},
+          {"op": "STRING_EQ", "key": "passport_type", "value": "ordinary", "children": []}
+        ]},
+        "predicate": {"op": "AND", "key": "", "value": null, "children": [
+          {"op": "STRING_IN", "key": "purpose", "value": ["tourism", "business"], "children": []},
+          {"op": "INTEGER_LTE", "key": "stay_days", "value": 60, "children": []}
+        ]},
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Только освобождение от визы для одного пребывания. Не проверяет суммарный срок за 180 дней, срок действия паспорта, страховку и другие условия въезда. Источник отдельно оговаривает, что режим для водителей грузовиков может отличаться; в словаре фактов нет признака для этой категории, поэтому такие случаи правилом не оцениваются."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_VISA",
+          "snapshot_id": "69f6fc5c816755ff208b03133ea06432a7e9f88b69e663167212c6a73ff10a97",
+          "paragraph_id": "TR_VISA-P0199",
+          "quote": "Russian Federation: Ordinary passport holders are exempted from visa for their touristic and business travels up to 60 days.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E02",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Турция: не более 90 дней в каждые 180 дней по визе или безвизовому режиму",
+        "modality": "OBLIGATION",
+        "applicability": {"op": "BOOL_EQ", "key": "visa_or_exemption", "value": true, "children": []},
+        "predicate": {"op": "INTEGER_LTE", "key": "max_days_in_180", "value": 90, "children": []},
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Только общий суммарный лимит из TR_GENERAL. Значение max_days_in_180 рассчитывается отдельно. Правило не отменяет более короткий лимит одного пребывания, не охватывает пребывание по виду на жительство и не сопоставляет особые формулировки для отдельных стран из других источников."
+      },
+      "evidence": [
+        {
+          "source_id": "TR_GENERAL",
+          "snapshot_id": "286d9612b119bf5ed65da36b03966535cc4ebffc97273c94edd9050a9fa32c67",
+          "paragraph_id": "TR_GENERAL-P0095",
+          "quote": "The length of stay provided by visa or visa exemption cannot exceed 90 days within each 180 days.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "task_id": "E03",
+      "status": "DRAFT",
+      "rule": {
+        "title": "Сингапур: паспорт посетителя действует не менее 6 месяцев после даты прибытия",
+        "modality": "OBLIGATION",
+        "applicability": {"op": "STRING_EQ", "key": "traveller_type", "value": "visitor", "children": []},
+        "predicate": {"op": "DATE_GTE_EVENT_PLUS_MONTHS", "key": "passport_expiry", "value": 6, "children": []},
+        "exception": null,
+        "effective_from": null,
+        "effective_to": null,
+        "scope_note": "Только общее требование к сроку паспорта при въезде по странице посольства Сингапура в Париже. В перечне документов на визу на той же странице (SG_ENTRY-P0033) сказано «more than 6 months», то есть формулировка строже. Она относится к подаче заявления на визу и в это правило не включена; при подтверждении кандидата это расхождение стоит проверить."
+      },
+      "evidence": [
+        {
+          "source_id": "SG_ENTRY",
+          "snapshot_id": "ab336b4cb0659592db613c7a29246164e15745edbbf17f6628dd104bb741102b",
+          "paragraph_id": "SG_ENTRY-P0008",
+          "quote": "All visitors must hold a passport valid for at least six months after their date of arrival in Singapore.",
+          "supports": ["applicability", "predicate"]
+        }
+      ],
+      "issues": []
+    }
+  ]
+}
+```

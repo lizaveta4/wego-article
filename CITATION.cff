@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite this software."
+title: "WeGo — исследовательский прототип проверки нормативных требований к международным поездкам"
+type: software
+authors:
+  - family-names: "Новобранова"
+    given-names: "Елизавета"
+    affiliation: "РТУ МИРЭА"
+  - family-names: "Попова"
+    given-names: "Екатерина"
+    affiliation: "РТУ МИРЭА"

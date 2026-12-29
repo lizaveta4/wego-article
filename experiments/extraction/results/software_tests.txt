@@ -1,0 +1,37 @@
+test_all_author_items_structurally_valid (test_pipeline.Tests.test_all_author_items_structurally_valid) ... ok
+test_bool_is_not_integer (test_pipeline.Tests.test_bool_is_not_integer) ... ok
+test_cannot_approve_before_explicit_start (test_pipeline.Tests.test_cannot_approve_before_explicit_start) ... ok
+test_case_outputs (test_pipeline.Tests.test_case_outputs) ... ok
+test_draft_cannot_be_compiled_without_receipt (test_pipeline.Tests.test_draft_cannot_be_compiled_without_receipt) ... ok
+test_e02_alternative_prohibition_valid (test_pipeline.Tests.test_e02_alternative_prohibition_valid) ... ok
+test_e02_boundary_and_missing_equivalence (test_pipeline.Tests.test_e02_boundary_and_missing_equivalence) ... ok
+test_e02_permission_rejected (test_pipeline.Tests.test_e02_permission_rejected) ... ok
+test_e02_prohibition_cannot_inherit_obligation_receipt (test_pipeline.Tests.test_e02_prohibition_cannot_inherit_obligation_receipt) ... ok
+test_exact_quote_does_not_prove_semantics (test_pipeline.Tests.test_exact_quote_does_not_prove_semantics) ... ok
+test_fake_quote_rejected (test_pipeline.Tests.test_fake_quote_rejected) ... ok
+test_html_capture_strips_script (test_pipeline.Tests.test_html_capture_strips_script) ... ok
+test_identical_snapshot (test_pipeline.Tests.test_identical_snapshot) ... ok
+test_missing_role_rejected (test_pipeline.Tests.test_missing_role_rejected) ... ok
+test_no_full_action_coverage_from_excerpts (test_pipeline.Tests.test_no_full_action_coverage_from_excerpts) ... ok
+test_pilot_reproducible (test_pipeline.Tests.test_pilot_reproducible) ... ok
+test_receipt_changed_contract_hash_requires_new_review (test_pipeline.Tests.test_receipt_changed_contract_hash_requires_new_review) ... ok
+test_receipt_from_old_contract_requires_new_review (test_pipeline.Tests.test_receipt_from_old_contract_requires_new_review) ... ok
+test_removed_source_requires_review (test_pipeline.Tests.test_removed_source_requires_review) ... ok
+test_source_bundle_change_blocks_previous_receipt (test_pipeline.Tests.test_source_bundle_change_blocks_previous_receipt) ... ok
+test_subset_prompt_and_validation (test_pipeline.Tests.test_subset_prompt_and_validation) ... ok
+test_tampered_receipt (test_pipeline.Tests.test_tampered_receipt) ... ok
+test_text_change_detected (test_pipeline.Tests.test_text_change_detected) ... ok
+test_unknown_effective_date_cannot_be_projected_to_future (test_pipeline.Tests.test_unknown_effective_date_cannot_be_projected_to_future) ... ok
+test_unknown_fact_rejected (test_pipeline.Tests.test_unknown_fact_rejected) ... ok
+test_unknown_operation_rejected (test_pipeline.Tests.test_unknown_operation_rejected) ... ok
+test_unrelated_source_rejected (test_pipeline.Tests.test_unrelated_source_rejected) ... ok
+test_unresolved_cannot_be_approved (test_pipeline.Tests.test_unresolved_cannot_be_approved) ... ok
+test_unscoped_prohibition_still_rejected (test_pipeline.Tests.test_unscoped_prohibition_still_rejected) ... ok
+test_wrong_candidate_hash (test_pipeline.Tests.test_wrong_candidate_hash) ... ok
+test_wrong_paragraph_rejected (test_pipeline.Tests.test_wrong_paragraph_rejected) ... ok
+test_wrong_snapshot_rejected (test_pipeline.Tests.test_wrong_snapshot_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.115s
+
+OK

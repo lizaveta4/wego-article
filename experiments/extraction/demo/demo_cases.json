@@ -1,0 +1,135 @@
+[
+  {
+    "task_id": "E01",
+    "id": "A01",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "tourism"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 10
+      }
+    }
+  },
+  {
+    "task_id": "E01",
+    "id": "A02",
+    "date": "2026-12-24",
+    "facts": {
+      "passport_country": {
+        "state": "KNOWN",
+        "value": "RUS"
+      },
+      "passport_type": {
+        "state": "KNOWN",
+        "value": "ordinary"
+      },
+      "purpose": {
+        "state": "KNOWN",
+        "value": "business"
+      },
+      "stay_days": {
+        "state": "KNOWN",
+        "value": 61
+      }
+    }
+  },
+  {
+    "task_id": "E02",
+    "id": "A03",
+    "date": "2026-12-24",
+    "facts": {
+      "visa_or_exemption": {
+        "state": "KNOWN",
+        "value": true
+      },
+      "max_days_in_180": {
+        "state": "KNOWN",
+        "value": 91
+      }
+    }
+  },
+  {
+    "task_id": "E03",
+    "id": "A04",
+    "date": "2026-12-24",
+    "facts": {
+      "traveller_type": {
+        "state": "KNOWN",
+        "value": "visitor"
+      },
+      "passport_expiry": {
+        "state": "KNOWN",
+        "value": "2027-05-24"
+      }
+    }
+  },
+  {
+    "task_id": "E04",
+    "id": "A05",
+    "date": "2025-01-08",
+    "facts": {
+      "eligible_non_european_visitor": {
+        "state": "KNOWN",
+        "value": true
+      },
+      "eta_valid": {
+        "state": "KNOWN",
+        "value": false
+      },
+      "uk_permission_valid": {
+        "state": "KNOWN",
+        "value": false
+      }
+    }
+  },
+  {
+    "task_id": "E04",
+    "id": "A06",
+    "date": "2025-01-08",
+    "facts": {
+      "eligible_non_european_visitor": {
+        "state": "KNOWN",
+        "value": true
+      },
+      "eta_valid": {
+        "state": "KNOWN",
+        "value": false
+      },
+      "uk_permission_valid": {
+        "state": "KNOWN",
+        "value": true
+      }
+    }
+  },
+  {
+    "task_id": "E04",
+    "id": "A07",
+    "date": "2025-01-08",
+    "facts": {
+      "eligible_non_european_visitor": {
+        "state": "KNOWN",
+        "value": true
+      },
+      "eta_valid": {
+        "state": "KNOWN",
+        "value": false
+      },
+      "uk_permission_valid": {
+        "state": "MISSING",
+        "value": null
+      }
+    }
+  }
+]

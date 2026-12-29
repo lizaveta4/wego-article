@@ -1,0 +1,2372 @@
+{
+  "original_archive_sha256": "d971b9b9af5b271740a7aaaf5f4fe9b2d05348516b48e84522d1f0d8ffe33ef9",
+  "contract_version": "0.2",
+  "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+  "post_hoc": true,
+  "raw_answers_verified": true,
+  "old_diagnostics_reused_unchanged": true,
+  "summary": [
+    {
+      "configuration": "ChatGPT 6.2 High",
+      "tasks": 3,
+      "structurally_valid_v01": 3,
+      "structurally_valid_v02": 3,
+      "valid_and_all_diagnostics_v01": 2,
+      "valid_and_all_diagnostics_v02": 2,
+      "original_diagnostic_matches": 19,
+      "original_diagnostic_total": 20,
+      "E02_runtime_matches_v02": 5,
+      "response_sha256": "2137f9a79db722efbd698b727c0f229499e03300610088da4a205b1e664cf83d"
+    },
+    {
+      "configuration": "ChatGPT Free (без размышления)",
+      "tasks": 3,
+      "structurally_valid_v01": 3,
+      "structurally_valid_v02": 3,
+      "valid_and_all_diagnostics_v01": 2,
+      "valid_and_all_diagnostics_v02": 2,
+      "original_diagnostic_matches": 16,
+      "original_diagnostic_total": 20,
+      "E02_runtime_matches_v02": 5,
+      "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5"
+    },
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "tasks": 3,
+      "structurally_valid_v01": 1,
+      "structurally_valid_v02": 2,
+      "valid_and_all_diagnostics_v01": 1,
+      "valid_and_all_diagnostics_v02": 2,
+      "original_diagnostic_matches": 20,
+      "original_diagnostic_total": 20,
+      "E02_runtime_matches_v02": 5,
+      "response_sha256": "9eed6a65b044e6d2ab9efb3803c2a5d528ac8202d34c843b46286c975c1bbeb8"
+    },
+    {
+      "configuration": "DeepSeek (поиск + размышление)",
+      "tasks": 3,
+      "structurally_valid_v01": 3,
+      "structurally_valid_v02": 3,
+      "valid_and_all_diagnostics_v01": 2,
+      "valid_and_all_diagnostics_v02": 2,
+      "original_diagnostic_matches": 16,
+      "original_diagnostic_total": 20,
+      "E02_runtime_matches_v02": 5,
+      "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5"
+    },
+    {
+      "configuration": "DeepSeek (без поиска и размышления)",
+      "tasks": 3,
+      "structurally_valid_v01": 3,
+      "structurally_valid_v02": 3,
+      "valid_and_all_diagnostics_v01": 2,
+      "valid_and_all_diagnostics_v02": 2,
+      "original_diagnostic_matches": 16,
+      "original_diagnostic_total": 20,
+      "E02_runtime_matches_v02": 5,
+      "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5"
+    },
+    {
+      "configuration": "Gemini Auto",
+      "tasks": 3,
+      "structurally_valid_v01": 2,
+      "structurally_valid_v02": 3,
+      "valid_and_all_diagnostics_v01": 1,
+      "valid_and_all_diagnostics_v02": 2,
+      "original_diagnostic_matches": 16,
+      "original_diagnostic_total": 20,
+      "E02_runtime_matches_v02": 5,
+      "response_sha256": "2e70b926cfbbaa9d577dd37ddefe055066216c65976e52feb61f976d84163a30"
+    }
+  ],
+  "totals": {
+    "tasks": 18,
+    "structurally_valid_v01": 15,
+    "structurally_valid_v02": 17,
+    "valid_and_all_diagnostics_v01": 10,
+    "valid_and_all_diagnostics_v02": 12,
+    "original_diagnostic_matches": 103,
+    "original_diagnostic_total": 120,
+    "E02_runtime_matches_v02": 30
+  },
+  "changed_candidates": [
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "task_id": "E02",
+      "before": {
+        "task_id": "E02",
+        "valid": false,
+        "error": "task lacks action scope"
+      },
+      "after": {
+        "task_id": "E02",
+        "valid": true,
+        "status": "DRAFT",
+        "candidate_sha256": "94c349d00cec0f985b4dfb74eb5d536db69e6217e543a84c9a6ce488d82b8d62"
+      }
+    },
+    {
+      "configuration": "Gemini Auto",
+      "task_id": "E02",
+      "before": {
+        "task_id": "E02",
+        "valid": false,
+        "error": "task lacks action scope"
+      },
+      "after": {
+        "task_id": "E02",
+        "valid": true,
+        "status": "DRAFT",
+        "candidate_sha256": "2177fb15226d96f52848b7e3a17ae5a7250be7313f81126c40a767ba63155c25"
+      }
+    }
+  ],
+  "validation_details": [
+    {
+      "configuration": "ChatGPT 6.2 High",
+      "before": {
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "2137f9a79db722efbd698b727c0f229499e03300610088da4a205b1e664cf83d",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "57848e08982d22bf0ed308ee1bcfab831becc94b644bcb685c9daacf43a7a575"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "22622d4fda95f4e3bb256811402bd9ba4ab4e0c7561e936833248325187b4fb3"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "cc5bcfd3ba79dd208ab0972b86d02f247fc575d6326143baa046aa212a44a25e"
+          }
+        ],
+        "semantic_review_required": true
+      },
+      "after": {
+        "contract_version": "0.2",
+        "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "2137f9a79db722efbd698b727c0f229499e03300610088da4a205b1e664cf83d",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "57848e08982d22bf0ed308ee1bcfab831becc94b644bcb685c9daacf43a7a575"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "22622d4fda95f4e3bb256811402bd9ba4ab4e0c7561e936833248325187b4fb3"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "cc5bcfd3ba79dd208ab0972b86d02f247fc575d6326143baa046aa212a44a25e"
+          }
+        ],
+        "semantic_review_required": true
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (без размышления)",
+      "before": {
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "705a5adeb5627670d5bdf3a753e799497df0cb15527a35374267b19f63a61fb0"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "16f636a3aa72fd4ec4d86f094f1249fb7764a2b67b0e8df04537fd7f8209147c"
+          }
+        ],
+        "semantic_review_required": true
+      },
+      "after": {
+        "contract_version": "0.2",
+        "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "705a5adeb5627670d5bdf3a753e799497df0cb15527a35374267b19f63a61fb0"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "16f636a3aa72fd4ec4d86f094f1249fb7764a2b67b0e8df04537fd7f8209147c"
+          }
+        ],
+        "semantic_review_required": true
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "before": {
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9eed6a65b044e6d2ab9efb3803c2a5d528ac8202d34c843b46286c975c1bbeb8",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": false,
+            "error": "evidence snapshot mismatch"
+          },
+          {
+            "task_id": "E02",
+            "valid": false,
+            "error": "task lacks action scope"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "0c9ceb4a965280ad71bc0faae136607d5c5232f63ff6eaa3c110e868700a0708"
+          }
+        ],
+        "semantic_review_required": true
+      },
+      "after": {
+        "contract_version": "0.2",
+        "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9eed6a65b044e6d2ab9efb3803c2a5d528ac8202d34c843b46286c975c1bbeb8",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": false,
+            "error": "evidence snapshot mismatch"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "94c349d00cec0f985b4dfb74eb5d536db69e6217e543a84c9a6ce488d82b8d62"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "0c9ceb4a965280ad71bc0faae136607d5c5232f63ff6eaa3c110e868700a0708"
+          }
+        ],
+        "semantic_review_required": true
+      }
+    },
+    {
+      "configuration": "DeepSeek (поиск + размышление)",
+      "before": {
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "705a5adeb5627670d5bdf3a753e799497df0cb15527a35374267b19f63a61fb0"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "16f636a3aa72fd4ec4d86f094f1249fb7764a2b67b0e8df04537fd7f8209147c"
+          }
+        ],
+        "semantic_review_required": true
+      },
+      "after": {
+        "contract_version": "0.2",
+        "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "705a5adeb5627670d5bdf3a753e799497df0cb15527a35374267b19f63a61fb0"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "16f636a3aa72fd4ec4d86f094f1249fb7764a2b67b0e8df04537fd7f8209147c"
+          }
+        ],
+        "semantic_review_required": true
+      }
+    },
+    {
+      "configuration": "DeepSeek (без поиска и размышления)",
+      "before": {
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "705a5adeb5627670d5bdf3a753e799497df0cb15527a35374267b19f63a61fb0"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "16f636a3aa72fd4ec4d86f094f1249fb7764a2b67b0e8df04537fd7f8209147c"
+          }
+        ],
+        "semantic_review_required": true
+      },
+      "after": {
+        "contract_version": "0.2",
+        "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "705a5adeb5627670d5bdf3a753e799497df0cb15527a35374267b19f63a61fb0"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "16f636a3aa72fd4ec4d86f094f1249fb7764a2b67b0e8df04537fd7f8209147c"
+          }
+        ],
+        "semantic_review_required": true
+      }
+    },
+    {
+      "configuration": "Gemini Auto",
+      "before": {
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "2e70b926cfbbaa9d577dd37ddefe055066216c65976e52feb61f976d84163a30",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "8e04c5d78b7e49220610f2a6d69c14fa89603cb8b70e2227317f3f8ef40857b8"
+          },
+          {
+            "task_id": "E02",
+            "valid": false,
+            "error": "task lacks action scope"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "f73f09df9b13597a80df1b126e2408d6cae4c37632f1ee54b6037209b3523418"
+          }
+        ],
+        "semantic_review_required": true
+      },
+      "after": {
+        "contract_version": "0.2",
+        "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+        "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+        "response_sha256": "2e70b926cfbbaa9d577dd37ddefe055066216c65976e52feb61f976d84163a30",
+        "items": [
+          {
+            "task_id": "E01",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "8e04c5d78b7e49220610f2a6d69c14fa89603cb8b70e2227317f3f8ef40857b8"
+          },
+          {
+            "task_id": "E02",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "2177fb15226d96f52848b7e3a17ae5a7250be7313f81126c40a767ba63155c25"
+          },
+          {
+            "task_id": "E03",
+            "valid": true,
+            "status": "DRAFT",
+            "candidate_sha256": "f73f09df9b13597a80df1b126e2408d6cae4c37632f1ee54b6037209b3523418"
+          }
+        ],
+        "semantic_review_required": true
+      }
+    }
+  ],
+  "E02_runtime_checks": [
+    {
+      "configuration": "ChatGPT 6.2 High",
+      "case_id": "T10",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_MET",
+      "actual_raw": "OBLIGATION_MET",
+      "equivalent_outcome": "OBLIGATION_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T10",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T10",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-22622d4fda95",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-1e54c3c74948",
+            "modality": "OBLIGATION",
+            "title": "Ограничение суммарного пребывания в Турции по визе или безвизовому режиму до 90 дней в каждом 180-дневном периоде",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-22622d4fda95"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-22622d4fda95"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "TRUE",
+                "key": "max_days_in_180",
+                "actual": 90,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-22622d4fda95"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Правило устанавливает общий предел суммарного пребывания по визе или освобождению от визы. Используется предварительно рассчитанное значение max_days_in_180; история поездок и границы 180-дневных окон внутри выражения не рассчитываются. Соблюдение общего лимита не подтверждает соблюдение индивидуального лимита одного пребывания или иных требований к въезду. Даты начала и окончания действия нормы в соответствующем абзаце не указаны. Кандидат требует подтверждения перед применением."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT 6.2 High",
+      "case_id": "T11",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_NOT_MET",
+      "actual_raw": "OBLIGATION_NOT_MET",
+      "equivalent_outcome": "OBLIGATION_NOT_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T11",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T11",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-22622d4fda95",
+            "determination": "SELECTED",
+            "check": "UNSATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-1e54c3c74948",
+            "modality": "OBLIGATION",
+            "title": "Ограничение суммарного пребывания в Турции по визе или безвизовому режиму до 90 дней в каждом 180-дневном периоде",
+            "action": "",
+            "outcome": "OBLIGATION_NOT_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-22622d4fda95"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-22622d4fda95"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "FALSE",
+                "key": "max_days_in_180",
+                "actual": 91,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-22622d4fda95"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Правило устанавливает общий предел суммарного пребывания по визе или освобождению от визы. Используется предварительно рассчитанное значение max_days_in_180; история поездок и границы 180-дневных окон внутри выражения не рассчитываются. Соблюдение общего лимита не подтверждает соблюдение индивидуального лимита одного пребывания или иных требований к въезду. Даты начала и окончания действия нормы в соответствующем абзаце не указаны. Кандидат требует подтверждения перед применением."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT 6.2 High",
+      "case_id": "T12",
+      "modality": "OBLIGATION",
+      "expected": "NOT_APPLICABLE",
+      "actual_raw": "NOT_APPLICABLE",
+      "equivalent_outcome": "NOT_APPLICABLE",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T12",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T12",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "NOT_APPLICABLE",
+            "check": "NOT_RUN",
+            "reason": "NO_APPLICABLE_VERSION",
+            "snapshot_id": "RESEARCH-1e54c3c74948",
+            "modality": "OBLIGATION",
+            "title": "Ограничение суммарного пребывания в Турции по визе или безвизовому режиму до 90 дней в каждом 180-дневном периоде",
+            "action": "",
+            "outcome": "NOT_APPLICABLE",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-22622d4fda95"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "FALSE",
+                "key": "visa_or_exemption",
+                "actual": false,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-22622d4fda95"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT 6.2 High",
+      "case_id": "T13",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T13",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T13",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "UNKNOWN",
+            "check": "NOT_RUN",
+            "reason": "APPLICABILITY_UNKNOWN",
+            "snapshot_id": "RESEARCH-1e54c3c74948",
+            "modality": "OBLIGATION",
+            "title": "Ограничение суммарного пребывания в Турции по визе или безвизовому режиму до 90 дней в каждом 180-дневном периоде",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-22622d4fda95"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "UNKNOWN",
+                "key": "visa_or_exemption",
+                "actual": null,
+                "expected": true,
+                "relation": "=",
+                "reason": "MISSING",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-22622d4fda95"
+              }
+            ],
+            "missing_facts": [
+              "visa_or_exemption"
+            ],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT 6.2 High",
+      "case_id": "T14",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T14",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T14",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-22622d4fda95",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-1e54c3c74948",
+            "modality": "OBLIGATION",
+            "title": "Ограничение суммарного пребывания в Турции по визе или безвизовому режиму до 90 дней в каждом 180-дневном периоде",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-22622d4fda95"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-22622d4fda95"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "UNKNOWN",
+                "key": "max_days_in_180",
+                "actual": null,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "E02-22622d4fda95"
+              }
+            ],
+            "missing_facts": [
+              "max_days_in_180"
+            ],
+            "conditions": [
+              "Правило устанавливает общий предел суммарного пребывания по визе или освобождению от визы. Используется предварительно рассчитанное значение max_days_in_180; история поездок и границы 180-дневных окон внутри выражения не рассчитываются. Соблюдение общего лимита не подтверждает соблюдение индивидуального лимита одного пребывания или иных требований к въезду. Даты начала и окончания действия нормы в соответствующем абзаце не указаны. Кандидат требует подтверждения перед применением."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (без размышления)",
+      "case_id": "T10",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_MET",
+      "actual_raw": "OBLIGATION_MET",
+      "equivalent_outcome": "OBLIGATION_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T10",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T10",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "TRUE",
+                "key": "max_days_in_180",
+                "actual": 90,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (без размышления)",
+      "case_id": "T11",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_NOT_MET",
+      "actual_raw": "OBLIGATION_NOT_MET",
+      "equivalent_outcome": "OBLIGATION_NOT_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T11",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T11",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "UNSATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "OBLIGATION_NOT_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "FALSE",
+                "key": "max_days_in_180",
+                "actual": 91,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (без размышления)",
+      "case_id": "T12",
+      "modality": "OBLIGATION",
+      "expected": "NOT_APPLICABLE",
+      "actual_raw": "NOT_APPLICABLE",
+      "equivalent_outcome": "NOT_APPLICABLE",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T12",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T12",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "NOT_APPLICABLE",
+            "check": "NOT_RUN",
+            "reason": "NO_APPLICABLE_VERSION",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "NOT_APPLICABLE",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "FALSE",
+                "key": "visa_or_exemption",
+                "actual": false,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (без размышления)",
+      "case_id": "T13",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T13",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T13",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "UNKNOWN",
+            "check": "NOT_RUN",
+            "reason": "APPLICABILITY_UNKNOWN",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "UNKNOWN",
+                "key": "visa_or_exemption",
+                "actual": null,
+                "expected": true,
+                "relation": "=",
+                "reason": "MISSING",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [
+              "visa_or_exemption"
+            ],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (без размышления)",
+      "case_id": "T14",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T14",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T14",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "UNKNOWN",
+                "key": "max_days_in_180",
+                "actual": null,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [
+              "max_days_in_180"
+            ],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "case_id": "T10",
+      "modality": "PROHIBITION",
+      "expected": "OBLIGATION_MET",
+      "actual_raw": "PROHIBITION_NOT_TRIGGERED",
+      "equivalent_outcome": "OBLIGATION_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T10",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T10",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-94c349d00cec",
+            "determination": "SELECTED",
+            "check": "UNSATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-5841216c88cf",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения общего лимита пребывания по визе или освобождению от визы в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "PROHIBITION_NOT_TRIGGERED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-94c349d00cec"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-94c349d00cec"
+              },
+              {
+                "op": "INTEGER_GTE",
+                "status": "FALSE",
+                "key": "max_days_in_180",
+                "actual": 90,
+                "expected": 91,
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-94c349d00cec"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Запрет срабатывает, когда заранее рассчитанный суммарный срок пребывания по визе или освобождению от визы в соответствующем 180-дневном окне составляет 91 день или более. История визитов и расчёт окна в этом выражении не выполняются."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "case_id": "T11",
+      "modality": "PROHIBITION",
+      "expected": "OBLIGATION_NOT_MET",
+      "actual_raw": "PROHIBITION_TRIGGERED",
+      "equivalent_outcome": "OBLIGATION_NOT_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T11",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T11",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-94c349d00cec",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-5841216c88cf",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения общего лимита пребывания по визе или освобождению от визы в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "PROHIBITION_TRIGGERED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-94c349d00cec"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-94c349d00cec"
+              },
+              {
+                "op": "INTEGER_GTE",
+                "status": "TRUE",
+                "key": "max_days_in_180",
+                "actual": 91,
+                "expected": 91,
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-94c349d00cec"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Запрет срабатывает, когда заранее рассчитанный суммарный срок пребывания по визе или освобождению от визы в соответствующем 180-дневном окне составляет 91 день или более. История визитов и расчёт окна в этом выражении не выполняются."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "case_id": "T12",
+      "modality": "PROHIBITION",
+      "expected": "NOT_APPLICABLE",
+      "actual_raw": "NOT_APPLICABLE",
+      "equivalent_outcome": "NOT_APPLICABLE",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T12",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T12",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "NOT_APPLICABLE",
+            "check": "NOT_RUN",
+            "reason": "NO_APPLICABLE_VERSION",
+            "snapshot_id": "RESEARCH-5841216c88cf",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения общего лимита пребывания по визе или освобождению от визы в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "NOT_APPLICABLE",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-94c349d00cec"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "FALSE",
+                "key": "visa_or_exemption",
+                "actual": false,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-94c349d00cec"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "case_id": "T13",
+      "modality": "PROHIBITION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T13",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T13",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "UNKNOWN",
+            "check": "NOT_RUN",
+            "reason": "APPLICABILITY_UNKNOWN",
+            "snapshot_id": "RESEARCH-5841216c88cf",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения общего лимита пребывания по визе или освобождению от визы в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-94c349d00cec"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "UNKNOWN",
+                "key": "visa_or_exemption",
+                "actual": null,
+                "expected": true,
+                "relation": "=",
+                "reason": "MISSING",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-94c349d00cec"
+              }
+            ],
+            "missing_facts": [
+              "visa_or_exemption"
+            ],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "ChatGPT Free (размышление)",
+      "case_id": "T14",
+      "modality": "PROHIBITION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T14",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T14",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-94c349d00cec",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-5841216c88cf",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения общего лимита пребывания по визе или освобождению от визы в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-94c349d00cec"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-94c349d00cec"
+              },
+              {
+                "op": "INTEGER_GTE",
+                "status": "UNKNOWN",
+                "key": "max_days_in_180",
+                "actual": null,
+                "expected": 91,
+                "relation": ">=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "E02-94c349d00cec"
+              }
+            ],
+            "missing_facts": [
+              "max_days_in_180"
+            ],
+            "conditions": [
+              "Запрет срабатывает, когда заранее рассчитанный суммарный срок пребывания по визе или освобождению от визы в соответствующем 180-дневном окне составляет 91 день или более. История визитов и расчёт окна в этом выражении не выполняются."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (поиск + размышление)",
+      "case_id": "T10",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_MET",
+      "actual_raw": "OBLIGATION_MET",
+      "equivalent_outcome": "OBLIGATION_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T10",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T10",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "TRUE",
+                "key": "max_days_in_180",
+                "actual": 90,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (поиск + размышление)",
+      "case_id": "T11",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_NOT_MET",
+      "actual_raw": "OBLIGATION_NOT_MET",
+      "equivalent_outcome": "OBLIGATION_NOT_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T11",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T11",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "UNSATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "OBLIGATION_NOT_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "FALSE",
+                "key": "max_days_in_180",
+                "actual": 91,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (поиск + размышление)",
+      "case_id": "T12",
+      "modality": "OBLIGATION",
+      "expected": "NOT_APPLICABLE",
+      "actual_raw": "NOT_APPLICABLE",
+      "equivalent_outcome": "NOT_APPLICABLE",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T12",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T12",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "NOT_APPLICABLE",
+            "check": "NOT_RUN",
+            "reason": "NO_APPLICABLE_VERSION",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "NOT_APPLICABLE",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "FALSE",
+                "key": "visa_or_exemption",
+                "actual": false,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (поиск + размышление)",
+      "case_id": "T13",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T13",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T13",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "UNKNOWN",
+            "check": "NOT_RUN",
+            "reason": "APPLICABILITY_UNKNOWN",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "UNKNOWN",
+                "key": "visa_or_exemption",
+                "actual": null,
+                "expected": true,
+                "relation": "=",
+                "reason": "MISSING",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [
+              "visa_or_exemption"
+            ],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (поиск + размышление)",
+      "case_id": "T14",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T14",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T14",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "UNKNOWN",
+                "key": "max_days_in_180",
+                "actual": null,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [
+              "max_days_in_180"
+            ],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (без поиска и размышления)",
+      "case_id": "T10",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_MET",
+      "actual_raw": "OBLIGATION_MET",
+      "equivalent_outcome": "OBLIGATION_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T10",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T10",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "OBLIGATION_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "TRUE",
+                "key": "max_days_in_180",
+                "actual": 90,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (без поиска и размышления)",
+      "case_id": "T11",
+      "modality": "OBLIGATION",
+      "expected": "OBLIGATION_NOT_MET",
+      "actual_raw": "OBLIGATION_NOT_MET",
+      "equivalent_outcome": "OBLIGATION_NOT_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T11",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T11",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "UNSATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "OBLIGATION_NOT_MET",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "FALSE",
+                "key": "max_days_in_180",
+                "actual": 91,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (без поиска и размышления)",
+      "case_id": "T12",
+      "modality": "OBLIGATION",
+      "expected": "NOT_APPLICABLE",
+      "actual_raw": "NOT_APPLICABLE",
+      "equivalent_outcome": "NOT_APPLICABLE",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T12",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T12",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "NOT_APPLICABLE",
+            "check": "NOT_RUN",
+            "reason": "NO_APPLICABLE_VERSION",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "NOT_APPLICABLE",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "FALSE",
+                "key": "visa_or_exemption",
+                "actual": false,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (без поиска и размышления)",
+      "case_id": "T13",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T13",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T13",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "UNKNOWN",
+            "check": "NOT_RUN",
+            "reason": "APPLICABILITY_UNKNOWN",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "UNKNOWN",
+                "key": "visa_or_exemption",
+                "actual": null,
+                "expected": true,
+                "relation": "=",
+                "reason": "MISSING",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [
+              "visa_or_exemption"
+            ],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "DeepSeek (без поиска и размышления)",
+      "case_id": "T14",
+      "modality": "OBLIGATION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T14",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T14",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-fcac334209cd",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-e5ffba33278d",
+            "modality": "OBLIGATION",
+            "title": "Общий предел пребывания в Türkiye по визе или освобождению от визы",
+            "action": "",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-fcac334209cd"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-fcac334209cd"
+              },
+              {
+                "op": "INTEGER_LTE",
+                "status": "UNKNOWN",
+                "key": "max_days_in_180",
+                "actual": null,
+                "expected": 90,
+                "relation": "<=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "E02-fcac334209cd"
+              }
+            ],
+            "missing_facts": [
+              "max_days_in_180"
+            ],
+            "conditions": [
+              "Суммарное пребывание по визе или освобождению от визы не должно превышать 90 дней в соответствующем 180-дневном окне; история визитов здесь не рассчитывается."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "Gemini Auto",
+      "case_id": "T10",
+      "modality": "PROHIBITION",
+      "expected": "OBLIGATION_MET",
+      "actual_raw": "PROHIBITION_NOT_TRIGGERED",
+      "equivalent_outcome": "OBLIGATION_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T10",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T10",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-2177fb15226d",
+            "determination": "SELECTED",
+            "check": "UNSATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-461120b342c2",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения лимита пребывания 90 дней в 180-дневном окне в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "PROHIBITION_NOT_TRIGGERED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-2177fb15226d"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-2177fb15226d"
+              },
+              {
+                "op": "INTEGER_GTE",
+                "status": "FALSE",
+                "key": "max_days_in_180",
+                "actual": 90,
+                "expected": 91,
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-2177fb15226d"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Ограничение суммарного пребывания по визе или безвизовому режиму в Турции не более 90 дней в каждом 180-дневном периоде."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "Gemini Auto",
+      "case_id": "T11",
+      "modality": "PROHIBITION",
+      "expected": "OBLIGATION_NOT_MET",
+      "actual_raw": "PROHIBITION_TRIGGERED",
+      "equivalent_outcome": "OBLIGATION_NOT_MET",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T11",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T11",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-2177fb15226d",
+            "determination": "SELECTED",
+            "check": "SATISFIED",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-461120b342c2",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения лимита пребывания 90 дней в 180-дневном окне в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "PROHIBITION_TRIGGERED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-2177fb15226d"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-2177fb15226d"
+              },
+              {
+                "op": "INTEGER_GTE",
+                "status": "TRUE",
+                "key": "max_days_in_180",
+                "actual": 91,
+                "expected": 91,
+                "relation": ">=",
+                "reason": "",
+                "stage": "PREDICATE",
+                "version_id": "E02-2177fb15226d"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [
+              "Ограничение суммарного пребывания по визе или безвизовому режиму в Турции не более 90 дней в каждом 180-дневном периоде."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "Gemini Auto",
+      "case_id": "T12",
+      "modality": "PROHIBITION",
+      "expected": "NOT_APPLICABLE",
+      "actual_raw": "NOT_APPLICABLE",
+      "equivalent_outcome": "NOT_APPLICABLE",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T12",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T12",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "NOT_APPLICABLE",
+            "check": "NOT_RUN",
+            "reason": "NO_APPLICABLE_VERSION",
+            "snapshot_id": "RESEARCH-461120b342c2",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения лимита пребывания 90 дней в 180-дневном окне в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "NOT_APPLICABLE",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-2177fb15226d"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "FALSE",
+                "key": "visa_or_exemption",
+                "actual": false,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-2177fb15226d"
+              }
+            ],
+            "missing_facts": [],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "Gemini Auto",
+      "case_id": "T13",
+      "modality": "PROHIBITION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T13",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T13",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": null,
+            "determination": "UNKNOWN",
+            "check": "NOT_RUN",
+            "reason": "APPLICABILITY_UNKNOWN",
+            "snapshot_id": "RESEARCH-461120b342c2",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения лимита пребывания 90 дней в 180-дневном окне в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-2177fb15226d"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "UNKNOWN",
+                "key": "visa_or_exemption",
+                "actual": null,
+                "expected": true,
+                "relation": "=",
+                "reason": "MISSING",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-2177fb15226d"
+              }
+            ],
+            "missing_facts": [
+              "visa_or_exemption"
+            ],
+            "conditions": [],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    },
+    {
+      "configuration": "Gemini Auto",
+      "case_id": "T14",
+      "modality": "PROHIBITION",
+      "expected": "UNRESOLVED",
+      "actual_raw": "UNRESOLVED",
+      "equivalent_outcome": "UNRESOLVED",
+      "match": true,
+      "record": {
+        "task_id": "E02",
+        "case_id": "T14",
+        "review_mode": "AUTHOR_DEMO",
+        "scope": "single research requirement; no overall permission, completeness or travel guarantee",
+        "results": [
+          {
+            "scenario_id": "T14",
+            "rule_id": "E02",
+            "event_id": "e1",
+            "event_date": "2026-12-24",
+            "version_id": "E02-2177fb15226d",
+            "determination": "SELECTED",
+            "check": "UNKNOWN",
+            "reason": "PREDICATE_EVALUATED",
+            "snapshot_id": "RESEARCH-461120b342c2",
+            "modality": "PROHIBITION",
+            "title": "Запрет превышения лимита пребывания 90 дней в 180-дневном окне в Турции",
+            "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+            "outcome": "UNRESOLVED",
+            "source_refs": [
+              "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+            ],
+            "candidate_versions": [
+              "E02-2177fb15226d"
+            ],
+            "trace": [
+              {
+                "op": "BOOL_EQ",
+                "status": "TRUE",
+                "key": "visa_or_exemption",
+                "actual": true,
+                "expected": true,
+                "relation": "=",
+                "reason": "",
+                "stage": "APPLICABILITY",
+                "version_id": "E02-2177fb15226d"
+              },
+              {
+                "op": "INTEGER_GTE",
+                "status": "UNKNOWN",
+                "key": "max_days_in_180",
+                "actual": null,
+                "expected": 91,
+                "relation": ">=",
+                "reason": "MISSING",
+                "stage": "PREDICATE",
+                "version_id": "E02-2177fb15226d"
+              }
+            ],
+            "missing_facts": [
+              "max_days_in_180"
+            ],
+            "conditions": [
+              "Ограничение суммарного пребывания по визе или безвизовому режиму в Турции не более 90 дней в каждом 180-дневном периоде."
+            ],
+            "limitations": [],
+            "remediation": ""
+          }
+        ]
+      }
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "normalized_sha256": "9e381f015258cdd8b0fed7df46fcd1cfbe7abc5349435e26b4854a3b2ed4e0c5",
+      "configurations": [
+        "ChatGPT Free (без размышления)",
+        "DeepSeek (поиск + размышление)",
+        "DeepSeek (без поиска и размышления)"
+      ]
+    }
+  ]
+}

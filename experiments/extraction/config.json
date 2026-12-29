@@ -1,0 +1,113 @@
+{
+  "contract_version": "0.2",
+  "sources": [
+    {
+      "id": "TR_VISA",
+      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "publisher": "Türkiye Ministry of Foreign Affairs"
+    },
+    {
+      "id": "TR_GENERAL",
+      "url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa",
+      "publisher": "Türkiye Ministry of Foreign Affairs"
+    },
+    {
+      "id": "SG_ENTRY",
+      "url": "https://paris.mfa.gov.sg/consular-services/visa-information/",
+      "publisher": "Embassy of Singapore in Paris"
+    },
+    {
+      "id": "UK_NEWS",
+      "url": "https://www.gov.uk/government/news/uk-opens-pre-travel-requirement-to-non-europeans",
+      "publisher": "UK Home Office",
+      "published": "2024-11-27"
+    },
+    {
+      "id": "UK_AMEND",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024-accessible-version",
+      "publisher": "UK Home Office",
+      "published": "2024-09-10"
+    },
+    {
+      "id": "CN_FAQ",
+      "url": "https://english.beijing.gov.cn/contactus/faqs/list/202502/t20250226_4019778.html",
+      "publisher": "Beijing municipal government"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "E01",
+      "country": "TR",
+      "event": "ENTRY",
+      "topic": "Возможность краткосрочной поездки без визы для владельца обычного паспорта РФ (сфера одного пребывания). Не объединять со всеми требованиями к въезду.",
+      "sources": [
+        "TR_VISA"
+      ],
+      "action": "EXEMPTION_SINGLE_STAY"
+    },
+    {
+      "id": "E02",
+      "country": "TR",
+      "event": "ENTRY",
+      "topic": "Общий лимит пребывания по визе или безвизовому режиму; не рассчитывать историю визитов в выражении.",
+      "sources": [
+        "TR_GENERAL"
+      ],
+      "action": "STAY_UNDER_VISA_OR_EXEMPTION_180_DAY_LIMIT",
+      "allowed_modalities": [
+        "OBLIGATION",
+        "PROHIBITION"
+      ]
+    },
+    {
+      "id": "E03",
+      "country": "SG",
+      "event": "ENTRY",
+      "topic": "Требование к остаточному сроку действия паспорта обычного иностранного посетителя.",
+      "sources": [
+        "SG_ENTRY"
+      ],
+      "action": ""
+    },
+    {
+      "id": "E04",
+      "country": "GB",
+      "event": "TRAVEL_TO_UK",
+      "topic": "Требование ETA для применимой категории неевропейских посетителей, включая известное исключение и указанную дату начала. Не определять список национальностей, если он отсутствует в тексте.",
+      "sources": [
+        "UK_NEWS",
+        "UK_AMEND"
+      ],
+      "action": ""
+    },
+    {
+      "id": "E05",
+      "country": "CN",
+      "event": "TRANSIT_LANDSIDE",
+      "topic": "Можно ли установить из имеющегося текста полные условия обращения за разрешением на безвизовый выход в город по транзитному режиму? Если сведений недостаточно, NEEDS_REVIEW.",
+      "sources": [
+        "CN_FAQ"
+      ],
+      "action": "EXIT_AIRPORT_VISA_FREE"
+    }
+  ],
+  "facts": {
+    "citizenship": "STRING: ISO alpha-3, например RUS; не подменять паспорт гражданством",
+    "passport_type": "STRING: ordinary, diplomatic, service",
+    "purpose": "STRING: tourism, business, work, study, other",
+    "stay_days": "INTEGER: длительность одного планируемого пребывания, дни",
+    "max_days_in_180": "INTEGER: максимальный суммарный срок пребывания в соответствующем 180-дневном окне, подготовленный отдельно",
+    "traveller_type": "STRING: visitor, resident",
+    "passport_expiry": "DATE: окончание действия паспорта",
+    "eligible_non_european_visitor": "BOOLEAN: заранее установлено, что посетитель входит в соответствующую категорию; механизм не определяет это по гражданству",
+    "uk_permission_valid": "BOOLEAN: имеется действующее основание для въезда/пребывания, освобождающее от ETA",
+    "eta_valid": "BOOLEAN: соответствующее действующее ETA имеется",
+    "visa_present": "BOOLEAN: требуемая виза имеется",
+    "third_country_route": "BOOLEAN: подтверждён маршрут в третью страну/регион",
+    "confirmed_onward_ticket": "BOOLEAN: дальнейший билет подтверждён",
+    "temporary_entry_permit_granted": "BOOLEAN: временное разрешение выдано",
+    "hours_from_next_midnight": "INTEGER: часы, рассчитанные от полуночи следующих после въезда суток",
+    "passport_country": "STRING: ISO alpha-3 страны, выдавшей проверяемый паспорт",
+    "visa_or_exemption": "BOOLEAN: пребывание относится к режиму визы или освобождения от визы"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "ChatGPT 6.2 High": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E02",
+    "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+    "candidate_sha256": "22622d4fda95f4e3bb256811402bd9ba4ab4e0c7561e936833248325187b4fb3",
+    "reviewer": "ChatGPT author-assisted regression demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Narrow E02 source/predicate checked against frozen full-page rubric; technical replay only, not human or legal approval.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "1e54c3c74948cbac0ca281c0bcdb78bbdfedfbc904ccc9973408682398edd560"
+  },
+  "ChatGPT Free (без размышления)": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E02",
+    "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+    "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6",
+    "reviewer": "ChatGPT author-assisted regression demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Narrow E02 source/predicate checked against frozen full-page rubric; technical replay only, not human or legal approval.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "e5ffba33278d051418b4fc69a06a481d9e19f921ec31eb04102f8a5265e076bf"
+  },
+  "ChatGPT Free (размышление)": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E02",
+    "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+    "candidate_sha256": "94c349d00cec0f985b4dfb74eb5d536db69e6217e543a84c9a6ce488d82b8d62",
+    "reviewer": "ChatGPT author-assisted regression demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Narrow E02 source/predicate checked against frozen full-page rubric; technical replay only, not human or legal approval.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "5841216c88cf60def06d156eb77cbf54d7f9e4d20d622028e917b3554ed64069"
+  },
+  "DeepSeek (поиск + размышление)": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E02",
+    "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+    "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6",
+    "reviewer": "ChatGPT author-assisted regression demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Narrow E02 source/predicate checked against frozen full-page rubric; technical replay only, not human or legal approval.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "e5ffba33278d051418b4fc69a06a481d9e19f921ec31eb04102f8a5265e076bf"
+  },
+  "DeepSeek (без поиска и размышления)": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E02",
+    "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+    "candidate_sha256": "fcac334209cd923cebf2bf7612987b45cf5e6834f002f1db937724af5548a3b6",
+    "reviewer": "ChatGPT author-assisted regression demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Narrow E02 source/predicate checked against frozen full-page rubric; technical replay only, not human or legal approval.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "e5ffba33278d051418b4fc69a06a481d9e19f921ec31eb04102f8a5265e076bf"
+  },
+  "Gemini Auto": {
+    "contract_version": "0.2",
+    "contract_sha256": "f0b26a46e4358ff4633d6e96fd129a82f6d1f67adf3780667a73b8d9e20eb6d7",
+    "task_id": "E02",
+    "bundle_sha256": "650f6ed1bcd8534fc4814a618f78891302986bae0ee3cb10eed1d94257e588fc",
+    "candidate_sha256": "2177fb15226d96f52848b7e3a17ae5a7250be7313f81126c40a767ba63155c25",
+    "reviewer": "ChatGPT author-assisted regression demonstration",
+    "review_mode": "AUTHOR_DEMO",
+    "reviewed_interval": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "reason": "Narrow E02 source/predicate checked against frozen full-page rubric; technical replay only, not human or legal approval.",
+    "status": "RESEARCH_APPROVED",
+    "receipt_sha256": "461120b342c2dcbc39e633f7aab2957aeb7ef2ee44727339e08b7987ab7201bc"
+  }
+}
