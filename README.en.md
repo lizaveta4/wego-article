@@ -2,7 +2,7 @@
 
 Research materials for an algorithm that assesses international travel requirements.
 
-**Authors:** Elizaveta Novobranova and Ekaterina Popova (RTU MIREA).
+**Authors:** Anton Aleshkin, Elizaveta Novobranova and Ekaterina Popova (RTU MIREA).
 
 ## How it works
 
