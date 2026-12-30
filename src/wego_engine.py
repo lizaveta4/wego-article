@@ -10,13 +10,32 @@ from baseline.engine import Fact, Expr, Event, Tri, ModelError, TRUE, FALSE, EQ,
 T, F, U = Tri.TRUE, Tri.FALSE, Tri.UNKNOWN
 
 
-def OR(*parts): return Expr("OR", children=tuple(parts))
-def NOT(part): return Expr("NOT", children=(part,))
-def BOOL(key, value=True): return Expr("BOOL_EQ", key, value)
-def LTE(key, value): return Expr("INTEGER_LTE", key, value)
-def IN(key, values): return Expr("STRING_IN", key, tuple(values))
-def MONTHS(key, months): return Expr("DATE_GTE_EVENT_PLUS_MONTHS", key, months)
-def DATE_BEFORE_OR_ON_EVENT(key): return Expr("DATE_LTE_EVENT", key)
+def OR(*parts):
+    return Expr("OR", children=tuple(parts))
+
+
+def NOT(part):
+    return Expr("NOT", children=(part,))
+
+
+def BOOL(key, value=True):
+    return Expr("BOOL_EQ", key, value)
+
+
+def LTE(key, value):
+    return Expr("INTEGER_LTE", key, value)
+
+
+def IN(key, values):
+    return Expr("STRING_IN", key, tuple(values))
+
+
+def MONTHS(key, months):
+    return Expr("DATE_GTE_EVENT_PLUS_MONTHS", key, months)
+
+
+def DATE_BEFORE_OR_ON_EVENT(key):
+    return Expr("DATE_LTE_EVENT", key)
 
 
 @dataclass(frozen=True)
@@ -205,9 +224,9 @@ def tag(items, stage, version_id):
                  for e in items)
 
 
-def make_result(s, c, r=None, e=None, v=None, det="UNKNOWN", check="NOT_RUN",
+def make_result(scenario, catalog, rule=None, event=None, version=None, det="UNKNOWN", check="NOT_RUN",
                 reason="", candidates=(), trace=(), missing=(), sources=()):
-    modality = r.modality if r else ""
+    modality = rule.modality if rule else ""
     if det != "SELECTED":
         outcome = "NOT_APPLICABLE" if det == "NOT_APPLICABLE" else "UNRESOLVED"
     elif check in ("UNKNOWN", "ERROR"):
@@ -215,89 +234,90 @@ def make_result(s, c, r=None, e=None, v=None, det="UNKNOWN", check="NOT_RUN",
     elif modality == "PERMISSION":
         outcome = "PERMISSION_CONDITIONS_MET" if check == "SATISFIED" else "PERMISSION_CONDITIONS_NOT_MET"
     elif modality == "PROHIBITION":
-        # Predicate means prohibited circumstances are present; not compliance with the prohibition.
+        # A true predicate triggers the prohibition.
         outcome = "PROHIBITION_TRIGGERED" if check == "SATISFIED" else "PROHIBITION_NOT_TRIGGERED"
     else:
         outcome = "OBLIGATION_MET" if check == "SATISFIED" else "OBLIGATION_NOT_MET"
-    return Result(s.id, r.id if r else None, e.id if e else None, e.when if e else None,
-                  v.id if v else None, det, check, reason, c.id, modality,
-                  r.title if r else "", r.action if r else "", outcome,
-                  (v.source,) if v else tuple(sources), tuple(candidates), tuple(trace),
-                  tuple(sorted(set(missing))), v.conditions if v else (),
-                  v.limitations if v else (),
-                  v.remediation if v and outcome in {"OBLIGATION_NOT_MET",
+    return Result(scenario.id, rule.id if rule else None, event.id if event else None, event.when if event else None,
+                  version.id if version else None, det, check, reason, catalog.id, modality,
+                  rule.title if rule else "", rule.action if rule else "", outcome,
+                  (version.source,) if version else tuple(sources), tuple(candidates), tuple(trace),
+                  tuple(sorted(set(missing))), version.conditions if version else (),
+                  version.limitations if version else (),
+                  version.remediation if version and outcome in {"OBLIGATION_NOT_MET",
                       "PERMISSION_CONDITIONS_NOT_MET", "PROHIBITION_TRIGGERED"} else "")
 
 
-def event_match(r, e):
+def event_match(rule, event):
     vals = [U if a is None else T if a == b else F for a, b in
-            ((e.country, r.country), (e.event_type, r.event_type))]
+            ((event.country, rule.country), (event.event_type, rule.event_type))]
     return F if F in vals else U if U in vals else T
 
 
-def validate(c, s):
-    if len({e.id for e in s.events}) != len(s.events):
+def validate(catalog, scenario):
+    if len({event.id for event in scenario.events}) != len(scenario.events):
         raise ModelError("DUPLICATE_EVENT_ID")
-    if len({r.id for r in c.rules}) != len(c.rules):
+    if len({rule.id for rule in catalog.rules}) != len(catalog.rules):
         raise ModelError("DUPLICATE_RULE_ID")
-    if any(e.when is not None and type(e.when) is not date for e in s.events):
+    if any(event.when is not None and type(event.when) is not date for event in scenario.events):
         raise ModelError("INVALID_EVENT_DATE")
-    if set(s.event_facts) - {e.id for e in s.events}:
+    if set(scenario.event_facts) - {event.id for event in scenario.events}:
         raise ModelError("UNKNOWN_EVENT_FACT_CONTEXT")
-    all_ids = [v.id for r in c.rules for v in r.versions]
+    all_ids = [version.id for rule in catalog.rules for version in rule.versions]
     if len(set(all_ids)) != len(all_ids):
         raise ModelError("DUPLICATE_VERSION_ID")
-    if c.approved - set(all_ids):
+    if catalog.approved - set(all_ids):
         raise ModelError("INVALID_SNAPSHOT_REFERENCE")
-    for r in c.rules:
-        if r.modality not in {"OBLIGATION", "PERMISSION", "PROHIBITION"}:
+    for rule in catalog.rules:
+        if rule.modality not in {"OBLIGATION", "PERMISSION", "PROHIBITION"}:
             raise ModelError("INVALID_MODALITY")
-        if r.modality != "OBLIGATION" and not r.action:
+        if rule.modality != "OBLIGATION" and not rule.action:
             raise ModelError("MISSING_ACTION")
-        for v in r.versions:
-            if v.id not in c.approved:
+        for version in rule.versions:
+            if version.id not in catalog.approved:
                 continue
-            if (type(v.valid_from) is not date or
-                (v.valid_to is not None and type(v.valid_to) is not date)):
+            if (type(version.valid_from) is not date or
+                (version.valid_to is not None and type(version.valid_to) is not date)):
                 raise ModelError("INVALID_VERSION_DATE")
-            if v.valid_to is not None and v.valid_from >= v.valid_to:
+            if version.valid_to is not None and version.valid_from >= version.valid_to:
                 raise ModelError("INVALID_VERSION_INTERVAL")
-            if not v.source:
+            if not version.source:
                 raise ModelError("MISSING_SOURCE")
 
 
-def check_rule(s, c, r, e):
-    def out(v=None, **kw): return make_result(s, c, r, e, v, **kw)
-    approved = tuple(v for v in r.versions if v.id in c.approved)
+def check_rule(scenario, catalog, rule, event):
+    def out(version=None, **kw):
+        return make_result(scenario, catalog, rule, event, version, **kw)
+    approved = tuple(version for version in rule.versions if version.id in catalog.approved)
     if not approved:
         return out(det="CATALOG_UNAVAILABLE", reason="NO_APPROVED_VERSIONS")
-    if e.when is None:
+    if event.when is None:
         return out(reason="EVENT_DATE_UNKNOWN", missing=("event.date",))
-    versions = tuple(v for v in approved if v.valid_from <= e.when and
-                     (v.valid_to is None or e.when < v.valid_to))
+    versions = tuple(version for version in approved if version.valid_from <= event.when and
+                     (version.valid_to is None or event.when < version.valid_to))
     if not versions:
         return out(det="VERSION_GAP", reason="NO_APPROVED_VERSION_ON_DATE")
-    ids = tuple(v.id for v in versions)
-    sources = tuple(sorted({v.source for v in versions}))
-    # Scoped values override explicitly; never borrow data across events.
-    facts = {**s.facts, **s.event_facts.get(e.id, {})}
+    ids = tuple(version.id for version in versions)
+    sources = tuple(sorted({version.source for version in versions}))
+    # Event-specific facts override general facts.
+    facts = {**scenario.facts, **scenario.event_facts.get(event.id, {})}
     candidates = []
     uncertain = []
     trace = ()
     try:
-        for v in versions:
-            base = logic(v.applicability, facts, e.when)
-            trace += tag(base.evidence, "APPLICABILITY", v.id)
+        for version in versions:
+            base = logic(version.applicability, facts, event.when)
+            trace += tag(base.evidence, "APPLICABILITY", version.id)
             value, missing = base.value, base.missing
-            if v.exception is not None:
-                ex = logic(v.exception, facts, e.when)
-                trace += tag(ex.evidence, "EXCEPTION", v.id)
+            if version.exception is not None:
+                ex = logic(version.exception, facts, event.when)
+                trace += tag(ex.evidence, "EXCEPTION", version.id)
                 value = F if value == F or ex.value == T else U if value == U or ex.value == U else T
                 missing = tuple(sorted(set(missing + ex.missing))) if value == U else ()
             if value == T:
-                candidates.append(v)
+                candidates.append(version)
             elif value == U:
-                uncertain.append((v, missing))
+                uncertain.append((version, missing))
     except ModelError as ex:
         return out(det="ERROR", reason=ex.code, candidates=ids, trace=trace, sources=sources)
     common = dict(candidates=ids, trace=trace, sources=sources)
@@ -308,39 +328,39 @@ def check_rule(s, c, r, e):
                    missing=tuple(k for _, m in uncertain for k in m), **common)
     if not candidates:
         return out(det="NOT_APPLICABLE", reason="NO_APPLICABLE_VERSION", **common)
-    v = candidates[0]
+    version = candidates[0]
     try:
-        q = logic(v.predicate, facts, e.when)
+        q = logic(version.predicate, facts, event.when)
     except ModelError as ex:
-        return out(v, det="SELECTED", check="ERROR", reason=ex.code, **common)
-    return out(v, det="SELECTED", check={T:"SATISFIED", F:"UNSATISFIED", U:"UNKNOWN"}[q.value],
+        return out(version, det="SELECTED", check="ERROR", reason=ex.code, **common)
+    return out(version, det="SELECTED", check={T:"SATISFIED", F:"UNSATISFIED", U:"UNKNOWN"}[q.value],
                reason="PREDICATE_EVALUATED", candidates=ids,
-               trace=trace + tag(q.evidence, "PREDICATE", v.id), missing=q.missing)
+               trace=trace + tag(q.evidence, "PREDICATE", version.id), missing=q.missing)
 
 
-def assess(s: Scenario, c: Catalog) -> tuple[Result, ...]:
+def assess(scenario: Scenario, catalog: Catalog) -> tuple[Result, ...]:
     try:
-        validate(c, s)
+        validate(catalog, scenario)
     except ModelError as ex:
-        return (make_result(s, c, det="ERROR", reason=ex.code),)
+        return (make_result(scenario, catalog, det="ERROR", reason=ex.code),)
     results = []
-    for r in sorted(c.rules, key=lambda x:x.id):
+    for rule in sorted(catalog.rules, key=lambda x:x.id):
         relevant = []
-        for e in sorted(s.events, key=lambda x:(x.when is None, x.when or date.max, x.id)):
-            matched = event_match(r, e)
+        for event in sorted(scenario.events, key=lambda x:(x.when is None, x.when or date.max, x.id)):
+            matched = event_match(rule, event)
             if matched == F:
                 continue
             if matched == U:
-                missing = tuple(k for k, val in (("event.country", e.country),
-                              ("event.type", e.event_type)) if val is None)
-                relevant.append(make_result(s, c, r, e, reason="EVENT_MATCH_UNKNOWN", missing=missing))
+                missing = tuple(k for k, val in (("event.country", event.country),
+                              ("event.type", event.event_type)) if val is None)
+                relevant.append(make_result(scenario, catalog, rule, event, reason="EVENT_MATCH_UNKNOWN", missing=missing))
             else:
-                relevant.append(check_rule(s, c, r, e))
-        if not relevant and s.complete:
-            relevant.append(make_result(s, c, r, det="NOT_APPLICABLE", reason="NO_MATCHING_EVENT"))
+                relevant.append(check_rule(scenario, catalog, rule, event))
+        if not relevant and scenario.complete:
+            relevant.append(make_result(scenario, catalog, rule, det="NOT_APPLICABLE", reason="NO_MATCHING_EVENT"))
         results.extend(relevant)
-    if not s.complete:
-        results.append(make_result(s, c, reason="ROUTE_INCOMPLETE"))
+    if not scenario.complete:
+        results.append(make_result(scenario, catalog, reason="ROUTE_INCOMPLETE"))
     return tuple(sorted(results, key=lambda x:(x.event_id is None, x.event_id or "", x.rule_id or "")))
 
 
@@ -355,36 +375,36 @@ class Opportunity:
     source_refs: tuple[str, ...]
 
 
-def opportunity(s, c, results, event_id, action):
-    event = next((e for e in s.events if e.id == event_id), None)
+def opportunity(scenario, catalog, results, event_id, action):
+    event = next((e for e in scenario.events if e.id == event_id), None)
     if event is None:
         raise ValueError("Unknown event")
     # Include all obligations at this event; a different action's permission/prohibition
     # is not silently combined. Scope declaration requires those dependencies be modeled.
-    scoped = [r for r in results if r.event_id == event_id and
-              (r.action == action or r.modality == "OBLIGATION")]
-    rules = tuple(sorted({r.rule_id for r in scoped if r.rule_id}))
-    sources = tuple(sorted({x for r in scoped for x in r.source_refs}))
-    yes = any(r.outcome == "PERMISSION_CONDITIONS_MET" for r in scoped)
-    banned = any(r.outcome == "PROHIBITION_TRIGGERED" for r in scoped)
-    unresolved = any(r.outcome == "UNRESOLVED" for r in scoped)
-    covered = (event.country, event.event_type, action) in c.covered_actions
+    scoped = [result for result in results if result.event_id == event_id and
+              (result.action == action or result.modality == "OBLIGATION")]
+    rules = tuple(sorted({result.rule_id for result in scoped if result.rule_id}))
+    sources = tuple(sorted({x for result in scoped for x in result.source_refs}))
+    yes = any(result.outcome == "PERMISSION_CONDITIONS_MET" for result in scoped)
+    banned = any(result.outcome == "PROHIBITION_TRIGGERED" for result in scoped)
+    unresolved = any(result.outcome == "UNRESOLVED" for result in scoped)
+    covered = (event.country, event.event_type, action) in catalog.covered_actions
     if yes and banned:
         status, reason = "CONFLICT", "PERMISSION_AND_PROHIBITION"
     elif banned:
         status, reason = "PROHIBITED_BY_CHECKED_RULE", "PROHIBITION_TRIGGERED"
-    elif (any(r.rule_id is None and r.outcome=="UNRESOLVED" for r in results)
-          or unresolved or not covered or not s.complete or event.when is None):
+    elif (any(result.rule_id is None and result.outcome == "UNRESOLVED" for result in results)
+          or unresolved or not covered or not scenario.complete or event.when is None):
         status, reason = "UNCONFIRMED", "UNRESOLVED_RULE_OR_COVERAGE"
-    elif any(r.outcome == "OBLIGATION_NOT_MET" for r in scoped):
+    elif any(result.outcome == "OBLIGATION_NOT_MET" for result in scoped):
         status, reason = "CONDITIONS_NOT_MET", "OBLIGATION_NOT_MET"
     elif yes:
         status, reason = "AVAILABLE_UNDER_CHECKED_RULES", "CHECKED_CONDITIONS_MET"
-    elif any(r.outcome == "PERMISSION_CONDITIONS_NOT_MET" for r in scoped):
+    elif any(result.outcome == "PERMISSION_CONDITIONS_NOT_MET" for result in scoped):
         status, reason = "CONDITIONS_NOT_MET", "PERMISSION_CONDITIONS_NOT_MET"
     else:
         status, reason = "NO_PERMISSION_ESTABLISHED", "NO_POSITIVE_PERMISSION"
-    return Opportunity(s.id, event_id, action, status, reason, rules, sources)
+    return Opportunity(scenario.id, event_id, action, status, reason, rules, sources)
 
 
 # Snapshot replay compares result semantics; provenance-only revisions stay separate.
@@ -398,7 +418,7 @@ class Change:
 
 def semantic(r):
     # Compare traces without version identity; keep actual threshold and facts.
-    qtrace = tuple((e.op,e.key,e.actual,e.expected,e.relation,e.status,e.reason)
+    qtrace = tuple((e.op, e.key, e.actual, e.expected, e.relation, e.status, e.reason)
                    for e in r.trace if e.stage == "PREDICATE")
     return (r.determination, r.check, r.outcome, r.reason, r.missing_facts,
             r.conditions, r.limitations, r.remediation, qtrace)
@@ -413,21 +433,21 @@ def compare(before, after):
                 raise ValueError("Duplicate comparison key")
             out[key] = r
         return out
-    a,b = index(before),index(after)
-    changes=[]
+    a, b = index(before), index(after)
+    changes = []
     for k in sorted(a.keys() | b.keys(), key=repr):
-        old,new = a.get(k),b.get(k)
+        old, new = a.get(k), b.get(k)
         if old is None:
-            kind="ADDED_RESULT"
+            kind = "ADDED_RESULT"
         elif new is None:
-            kind="REMOVED_REQUIRES_REVIEW"
+            kind = "REMOVED_REQUIRES_REVIEW"
         elif semantic(old) != semantic(new):
-            kind="SEMANTIC_CHANGE"
-        elif (old.version_id,old.source_refs) != (new.version_id,new.source_refs):
-            kind="PROVENANCE_ONLY"
+            kind = "SEMANTIC_CHANGE"
+        elif (old.version_id, old.source_refs) != (new.version_id, new.source_refs):
+            kind = "PROVENANCE_ONLY"
         else:
             continue
-        changes.append(Change(k,kind,old,new))
+        changes.append(Change(k, kind, old, new))
     return tuple(changes)
 
 

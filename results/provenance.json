@@ -1,0 +1,23 @@
+{
+  "manuscript": "Статья_INTELS_(1).docx",
+  "date": "2026-12-27",
+  "sha256": "6bde68aeb2a0a15b4d012c67cf68bed3fbc3b0a6bf330c9502158341a838b490",
+  "tables": {
+    "algorithm.csv": "../experiments/algorithm/results/results.json",
+    "llm.csv": "../experiments/llm/results/paired_metrics.csv",
+    "extraction.csv": "../experiments/llm/results/paired_metrics.csv",
+    "agreement.csv": "../experiments/llm/results/agreement.csv"
+  },
+  "algorithm_reference": "../experiments/llm/reference/experiment.zip",
+  "claude_attempts": "../experiments/llm/results/claude_C_all_attempts.json",
+  "reproducibility": {
+    "scenarios": 30,
+    "runs": 3,
+    "python_hash_seed": [
+      1,
+      2,
+      3
+    ],
+    "comparison": "byte-identical output files"
+  }
+}

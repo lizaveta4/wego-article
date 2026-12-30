@@ -1,30 +1,45 @@
 # WeGo
 
-Research prototype of a hybrid method for automated assessment of international travel requirements.
+Research materials for an algorithm that assesses international travel requirements.
 
-**Authors:** Elizaveta Novobranova and Ekaterina Popova, RTU MIREA.
+**Authors:** Elizaveta Novobranova and Ekaterina Popova (RTU MIREA).
 
-The prototype separates LLM-based rule extraction and review from deterministic evaluation of approved, versioned rules. It selects a rule version at the date of each travel event, assesses conditions and exceptions, handles missing information and explains the result.
+## How it works
 
-## Reproduce the experiments
+Language models extract requirements from official sources. Reviewed rules are added to a versioned catalog. The algorithm selects applicable rules using the itinerary, travel dates and traveler details.
 
-Python 3.12 (tested with Python 3.12.16); no additional dependencies are required for verification.
+![Method architecture](figures/architecture.png)
+
+## Project structure
+
+| Directory | Contents |
+|---|---|
+| [src](src/) | Algorithm implementation |
+| [experiments](experiments/) | Experimental materials |
+| [tests](tests/) | Tests |
+| [results](results/) | Research results |
+| [sources](sources/) | Official sources |
+| [figures](figures/) | Diagrams and charts |
+
+## Run
+
+Python 3.12.
 
 ```bash
+git clone https://github.com/lizaveta4/wego-article.git
+cd wego-article
 python run.py verify
 ```
 
-The command runs offline in a temporary copy and preserves the archived results. It checks the unit tests, synthetic cases, extraction and historical experiments, saved LLM evaluations, source registry and article tables.
+Verification requires no additional libraries or API keys. The command works on a temporary copy and preserves the saved results.
 
-## Materials
+## Experiments
 
-- [Source code](src/) and [tests](tests/)
-- [Algorithm experiments](experiments/algorithm/) and [extended scenarios](experiments/extended/)
-- [Extraction](experiments/extraction/README.md) and [historical replay](experiments/historical/README.md)
-- [LLM benchmark](experiments/llm/README.md): prompts, scenarios, reference answers, original model responses and scores
-- [Official source registry](sources/README.md)
-- [Article tables](results/README.md) and [figures](figures/README.md)
+- Six algorithm variants evaluated on 45 scenarios.
+- Historical changes in travel requirements.
+- Comparison with ten language model configurations.
+- Rule extraction and validation using official sources.
 
-The reference answers were authored by the researchers and did not undergo independent legal review. LLM exchange is file-based; continuous monitoring is not deployed. The archived results do not establish current entry rules or guarantee admission. The archived copies use the current project name in file and folder names; original file contents are unchanged. Replay restores historical paths in a temporary directory.
+Scenarios, reference answers, model responses and scores are in `experiments`. Evaluation uses saved responses without making new LLM requests.
 
-[Russian documentation](README.md) · [Citation metadata](CITATION.cff)
+[Русская версия](README.md)
