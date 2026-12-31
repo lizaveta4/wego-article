@@ -6,11 +6,22 @@ authors:
   - family-names: "Novobranova"
     given-names: "Elizaveta"
     affiliation: "RTU MIREA"
+    orchid: "https://orcid.org/0009-0006-6737-4578"
   - family-names: "Popova"
     given-names: "Ekaterina"
     affiliation: "RTU MIREA"
+    orchid: "https://orcid.org/0009-0006-9114-4510"
   - family-names: "Alyoshkin"
     given-names: "Anton"
     affiliation: "RTU MIREA"
+    orchid: "https://orcid.org/0000-0003-2190-700X"
 repository-code: "https://github.com/lizaveta4/wego-article"
 license: "CC-BY-4.0"
+doi: 10.5281/zenodo.25827099
+version: v1.0.1
+abstract: >-
+  WeGo: research materials for automated regulatory verification for international travels.
+  Contains tests and source code supporting materials. 
+date-released: "2026-12-31"
+
+
