@@ -4,7 +4,7 @@
 
 Research materials for the paper *Hybrid method of automated regulatory verification for international travels*.
 
-**Authors:** Elizaveta Novobranova, Ekaterina Popova and Anton Alyoshkin (RTU MIREA).
+**Authors:** Elizaveta Novobranova, Ekaterina Popova and Anton Aleshkin (RTU MIREA).
 
 ## How it works
 
