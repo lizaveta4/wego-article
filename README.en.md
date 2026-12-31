@@ -45,3 +45,14 @@ Verification requires no additional libraries or API keys. The command works on 
 - Rule extraction and validation using official sources.
 
 Scenarios, reference answers, model responses and scores are in `experiments`. Evaluation uses saved responses without making new LLM requests.
+
+## License
+
+The materials in this repository (data, documentation, and related resources) are licensed
+under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+You are free to share and adapt the materials, including for commercial purposes,
+provided that appropriate attribution is given:
+
+> Copyright © 2026 Elizaveta Novobranova, Ekaterina Popova and Anton Aleshkin.
+> Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
