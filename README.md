@@ -19,7 +19,7 @@
 | Папка | Содержание |
 |---|---|
 | [src](src/) | Реализация алгоритма |
-| [experiments](experiments/) | Материалы экспериментов |
+| [experiments](experiments/README.md#русский) | Материалы экспериментов |
 | [tests](tests/) | Тесты |
 | [results](results/) | Результаты исследования |
 | [sources](sources/) | Официальные источники |

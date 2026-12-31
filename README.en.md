@@ -19,7 +19,7 @@ Language models extract requirements from official sources. Reviewed rules are a
 | Directory | Contents |
 |---|---|
 | [src](src/) | Algorithm implementation |
-| [experiments](experiments/) | Experimental materials ([LLM comparison](experiments/llm/README.en.md), [historical changes](experiments/historical/README.en.md), [rule extraction](experiments/extraction/README.en.md)) |
+| [experiments](experiments/README.md#english) | Experiment descriptions, scenarios and results |
 | [tests](tests/) | Tests |
 | [results](results/README.en.md) | Research results and article tables |
 | [sources](sources/README.en.md) | Official sources |
