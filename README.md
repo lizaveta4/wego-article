@@ -1,6 +1,7 @@
 # WeGo
 
 [English version](README.en.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827099.svg)](https://doi.org/10.5281/zenodo.25827099)
 
 Материалы статьи «Гибридный метод автоматизированной проверки нормативных требований к международным поездкам».
 
@@ -56,3 +57,5 @@ python run.py verify
 
 > Copyright © 2026 Елизавета Новобранова, Екатерина Попова, Антон Алёшкин.
 > Материалы доступы по лицензии CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+При использовании материалов, пожалуйста, цитируйте их по DOI: [10.5281/zenodo.25827099](https://doi.org/10.5281/zenodo.25827099).
