@@ -1,6 +1,7 @@
 # WeGo
 
 [Русская версия](README.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827099.svg)](https://doi.org/10.5281/zenodo.25827099)
 
 Research materials for the paper *Hybrid method of automated regulatory verification for international travels*.
 
@@ -56,3 +57,5 @@ provided that appropriate attribution is given:
 
 > Copyright © 2026 Elizaveta Novobranova, Ekaterina Popova and Anton Aleshkin.
 > Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+If you use them, please cite: [DOI 10.5281/zenodo.25827099](https://doi.org/10.5281/zenodo.25827099).
