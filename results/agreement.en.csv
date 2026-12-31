@@ -1,0 +1,11 @@
+﻿Configuration,M /30,R /18,C /24,E /20
+ChatGPT 6.2 High,30,18,24,19
+"ChatGPT Free, without thinking",0,17,24,19
+"ChatGPT Free, thinking",28,17,22,20
+"DeepSeek, thinking + search",0,18,24,20
+"DeepSeek, without thinking or search",12,16,17,18
+Gemini Auto,15,12,8,20
+Claude 5.6 Sonnet,30,18,24*,20
+Alice AI,0,18,22,17
+Grok Fast,28,18,24,20
+"Qwen 4 Max, thinking",28,18,23,14

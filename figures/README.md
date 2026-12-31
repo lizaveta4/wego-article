@@ -1,6 +1,12 @@
 # Схемы
 
-- [architecture.png](architecture.png) – архитектура предлагаемого метода.
-- [algorithm.png](algorithm.png) – блок-схема алгоритма проверки требований.
+[English](README.en.md)
 
-Контрольные суммы исходных изображений: `sha256.txt`.
+| Рисунок | Русская версия | Английская версия | Редактируемый файл (EN) |
+|---|---|---|---|
+| 1. Архитектура метода | [PNG](architecture.png) | [PNG](architecture.en.png) · [SVG](architecture.en.svg) | [Draw.io](architecture.en.drawio) |
+| 2. Алгоритм проверки требований | [PNG](algorithm.png) | [PNG](algorithm.en.png) | [Draw.io](algorithm.en.drawio) |
+
+Английские схемы взяты из материалов английской версии статьи. Исходные русские изображения сохранены.
+
+[Контрольные суммы](sha256.txt)

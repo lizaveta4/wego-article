@@ -1,0 +1,5 @@
+﻿Condition,DETERMINATION result
+"|T|=1,|U|=0",SELECTED
+|T|≥2,VERSION_OVERLAP
+"|T|≤1,|U|≥1",UNKNOWN
+"|T|=0,|U|=0",NOT_APPLICABLE

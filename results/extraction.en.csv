@@ -1,0 +1,11 @@
+﻿Configuration,Valid structure /3,Valid structure and all diagnostic checks /3
+ChatGPT 6.2 High,3 → 3,2 → 3
+"ChatGPT Free, without thinking",3 → 1,2 → 1
+"ChatGPT Free, thinking",1 → 2,1 → 2
+"DeepSeek, thinking + search",3 → 2,2 → 1
+"DeepSeek, without thinking or search",3 → 2,2 → 1
+Gemini Auto,2 → 2,1 → 1
+Claude 5.6 Sonnet,3 → 3,2 → 2
+Alice AI,2 → 3,1 → 0
+Grok Fast,3 → 3,1 → 1
+"Qwen 4 Max, thinking",3 → 3,1 → 2

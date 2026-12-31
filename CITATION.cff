@@ -1,11 +1,15 @@
 cff-version: 1.2.0
-message: "If you use these research materials, please cite this software."
-title: "WeGo — исследовательский прототип проверки нормативных требований к международным поездкам"
+message: "If you use these research materials, please cite this repository."
+title: "WeGo: research materials for automated regulatory verification for international travels"
 type: software
 authors:
-  - family-names: "Новобранова"
-    given-names: "Елизавета"
-    affiliation: "РТУ МИРЭА"
-  - family-names: "Попова"
-    given-names: "Екатерина"
-    affiliation: "РТУ МИРЭА"
+  - family-names: "Novobranova"
+    given-names: "Elizaveta"
+    affiliation: "RTU MIREA"
+  - family-names: "Popova"
+    given-names: "Ekaterina"
+    affiliation: "RTU MIREA"
+  - family-names: "Alyoshkin"
+    given-names: "Anton"
+    affiliation: "RTU MIREA"
+repository-code: "https://github.com/lizaveta4/wego-article"

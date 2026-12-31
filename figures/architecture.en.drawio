@@ -1,0 +1,95 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="054tmRv_woKQfVFJlrd1">
+    <mxGraphModel dx="869" dy="676" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#BBD0EC;fillColor=#EBF3FF;" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Official &lt;br&gt;sources&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#BBD0EC;fillColor=#EBF3FF;" value="&lt;div&gt;&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;The image acquisition&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;font color=&quot;#004c99&quot; face=&quot;Arial&quot; size=&quot;3&quot;&gt;and comparison&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="280" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#6c8ebf;fillColor=light-dark(#B8D4FF,#1D293B);" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;LLM: extraction of&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font face=&quot;Arial&quot; size=&quot;3&quot; style=&quot;color: rgb(0, 76, 153);&quot;&gt;JSON candidates&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="480" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=light-dark(#bbd0ec, #5c79a3);fillColor=light-dark(#EBF3FF,#1D293B);" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Validation&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font color=&quot;#004c99&quot; face=&quot;Arial&quot; size=&quot;3&quot;&gt;and manual approval&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="720" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#6c8ebf;fillColor=#B8D4FF;" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Catalog&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font color=&quot;#004c99&quot; face=&quot;Arial&quot; size=&quot;3&quot;&gt;of approved &lt;br&gt;versions&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="920" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-20" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#BBD0EC;fillColor=#EBF3FF;" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Trip events&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font color=&quot;#004c99&quot; face=&quot;Arial&quot; size=&quot;3&quot;&gt;and traveler information&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="240" x="80" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-21" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-10" value="">
+          <mxGeometry relative="1" x="0.0065" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-23" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeWidth=1;dashPattern=8 8;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#6c8ebf;fillColor=#B8D4FF;" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Deterministic validation&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font color=&quot;#004c99&quot; face=&quot;Arial&quot; size=&quot;3&quot;&gt;Version selection, applicability, conditions, exceptions, and conflicts&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="360" x="400" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#BBD0EC;fillColor=#EBF3FF;" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Results and explanation&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font color=&quot;#004c99&quot; face=&quot;Arial&quot; size=&quot;3&quot;&gt;Statuses, limitations, and recommendations&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="240" x="840" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#BBD0EC;fillColor=#EBF3FF;" value="&lt;font color=&quot;#00007e&quot; face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Results comparison&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font face=&quot;Arial&quot; size=&quot;3&quot; style=&quot;color: rgb(0, 76, 153);&quot;&gt;when switching catalog snapshots&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="360" x="400" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#7EA6E0;" value="&lt;font face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;In the prototype, communication with the LLM is implemented through file-based exchange.&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="1000" x="80" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#000066;" value="&lt;font face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;I. Catalog generation and updating&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="1000" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#000066;" value="&lt;font face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;II. Personalized verification of the trip&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="1000" x="80" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-15" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="250" as="sourcePoint" />
+            <mxPoint x="300" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-16" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="245" as="sourcePoint" />
+            <mxPoint x="480" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-17" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="680" y="245" as="sourcePoint" />
+            <mxPoint x="700" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-18" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="900" y="245" as="sourcePoint" />
+            <mxPoint x="920" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-25" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeWidth=1;dashPattern=8 8;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-10" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2957" as="geometry">
+            <mxPoint x="800" y="580" as="sourcePoint" />
+            <mxPoint x="790" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FRZbBUWB8JPsuH9SrhJb-26" edge="1" parent="1" source="FRZbBUWB8JPsuH9SrhJb-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#003077;" target="FRZbBUWB8JPsuH9SrhJb-9" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1736" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="360" />
+              <mxPoint x="580" y="360" />
+            </Array>
+            <mxPoint x="1005" y="310" as="sourcePoint" />
+            <mxPoint x="620" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

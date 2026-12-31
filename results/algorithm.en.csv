@@ -1,0 +1,7 @@
+﻿Variant,Matches /45,"Share, %",Scenarios with an unjustified conclusion
+A – Version with the latest effective start date,19,42.22,25
+B – Version selected on the trip start date,15,33.33,21
+C1 – Version selected on the event date,29,64.44,9
+C2 – Applicability conditions with binary logic,35,77.78,9
+C3 – Applicability conditions with three-valued logic,42,93.33,1
+C – Full algorithm accounting for itinerary completeness,45,100.00,0
